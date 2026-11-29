@@ -202,6 +202,21 @@ struct ContentView: View {
         // Bluetooth page-turn pedal or keyboard: tempo and start/stop (→ PedalKeys.swift).
         // App Store 이벤트 링크(<번들 ID>://paywall)로 열리면 요금제를 띄운다 (LeeoKit).
         .onOpenURL { url in
+            // 다른 앱(초견)이 넘긴 빠르기 · 박자: <스킴>://handoff/tempo?bpm=90&beats=4
+            // 값만 맞춘다. 소리는 연주자가 "start" 라고 할 때 난다.
+            if url.host?.lowercased() == "handoff" {
+                guard url.path == "/tempo" else { return }
+                let query = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems ?? []
+                func number(_ name: String) -> Int? {
+                    query.first(where: { $0.name == name })?.value.flatMap { Int($0) }
+                }
+                guard let bpm = number("bpm"), (30...260).contains(bpm) else { return }
+                metronome.setTempo(bpm)
+                if let beats = number("beats"), (1...MetronomeEngine.maxBeatsPerMeasure).contains(beats) {
+                    metronome.setBeatsPerMeasure(beats)
+                }
+                return
+            }
             guard LeeoPaywallLink.opensPaywall(url), paywallFeature == nil else { return }
             withAnimation(.easeInOut(duration: 0.3)) { paywallFeature = ProFeature.allCases.first }
         }
