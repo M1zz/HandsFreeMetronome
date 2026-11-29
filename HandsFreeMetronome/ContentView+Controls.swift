@@ -255,9 +255,6 @@ extension ContentView {
                 ContentUnavailableView {
                     Label("No presets yet", systemImage: "square.stack")
                         .font(.headline)
-                } description: {
-                    Text("Save a pattern per song — recalling it also restores its meter and subdivision.")
-                        .font(.footnote)
                 } actions: {
                     savePresetButton
                 }

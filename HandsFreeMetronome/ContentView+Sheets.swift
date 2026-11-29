@@ -27,8 +27,6 @@ extension ContentView {
                         usageRow("mic.fill", "Voice", "Tap Listen to turn voice control on or off.")
                     } header: {
                         Text("On-screen")
-                    } footer: {
-                        Text("Everything here also works by voice — see the commands below.")
                     }
                     .id(helpSections[0])
                     Section("Playback") {
