@@ -377,40 +377,6 @@ struct GiftPage: View {
     }
 }
 
-// MARK: - Developer contact
-
-/// Contact links for the developer, shown at the bottom of the Voice Commands
-/// (help) sheet — the app's only settings-like screen.
-struct DeveloperContactSection: View {
-    let accent: Color
-
-    var body: some View {
-        Section {
-            Link(destination: URL(string: "mailto:leeo@kakao.com")!) {
-                Label("Email the developer", systemImage: "envelope")
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(accent)
-            }
-            .accessibilityInputLabels(["Email", "Email the developer"])
-            Link(destination: URL(string: "https://instagram.com/lee25_ios")!) {
-                Label("Instagram DM (@lee25_ios)", systemImage: "paperplane")
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(accent)
-            }
-            .accessibilityInputLabels(["Instagram", "Instagram DM"])
-        } header: {
-            Text("Contact the Developer")
-        } footer: {
-            VStack(alignment: .leading, spacing: 4) {
-                Text("Bug reports and feature requests are welcome.")
-                // Selectable, for people whose mail app isn't Apple Mail.
-                Text(verbatim: HandsFreeMetronomeSpec.developerEmail)
-                    .textSelection(.enabled)
-            }
-        }
-    }
-}
-
 /// Shared by both faces of the tuner page-turn — mismatched perspectives would
 /// split the cuboid's shared edge mid-roll. Kept subtle: strong perspective
 /// reads as warp, not depth, once the faces are in motion.

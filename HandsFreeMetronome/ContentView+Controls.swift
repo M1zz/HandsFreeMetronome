@@ -380,10 +380,11 @@ extension ContentView {
     var transportBar: some View {
         HStack(spacing: 12) {
             Button { voice.toggle() } label: {
-                // When listening, this is the Mute control (speaker symbol). As each
-                // command lands, its name flashes here for a moment, then it settles
-                // back to "Mute" — press again to toggle listening.
-                let flashing = flashingCommand && voice.isListening && !lastCommandText.isEmpty
+                // When listening, this is the Mute control (speaker symbol). While playing
+                // (the voice strip is hidden), each command's name flashes here for a
+                // moment, then it settles back to "Mute" — press again to toggle listening.
+                // Stopped, the voice strip just above already shows the command.
+                let flashing = flashingCommand && metronome.isPlaying && voice.isListening && !lastCommandText.isEmpty
                 transportLabel(flashing ? lastCommandText
                                         : (voice.isListening ? String(localized: "Mute") : String(localized: "Listen")),
                                icon: flashing ? "checkmark.circle.fill"

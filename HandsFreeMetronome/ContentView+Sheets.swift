@@ -18,7 +18,6 @@ extension ContentView {
                         usageRow("circle.grid.3x3", "Set beats", "Tap the dots to choose the time signature.")
                         usageRow("hand.tap", "Tap tempo", "Tap the big BPM number in rhythm to set the tempo.")
                         usageRow("slider.horizontal.3", "Tempo", "Drag the tempo slider, or tap the − / + buttons.")
-                        usageRow("speaker.wave.2.fill", "Volume", "Say \u{201C}\(voiceWord(.louder))\u{201D} / \u{201C}\(voiceWord(.quieter))\u{201D} / \u{201C}\(voiceWord(.mute))\u{201D}, or \u{201C}\(voiceWord(.volume60))\u{201D}.")
                         usageRow("music.note", "Subdivision", "Tap 1/4, 1/8, Trip, or 1/16. Double-tap the card to open Accents and set every click of the measure high, low, or silent.")
                         usageRow("circle.circle", "Switch view", "Tap the view icon (top-right of the beat card) — bounce → orbit → ring sweep.")
                         usageRow("target", "Timing check", "In orbit view, tap the ring while playing — every click (including subdivisions) is a target. The moving dot leaves a ghost where your tap landed, and coloured counters tally Perfect / Good / Bad until you stop.")
@@ -32,11 +31,6 @@ extension ContentView {
                         Text("Everything here also works by voice — see the commands below.")
                     }
                     .id(helpSections[0])
-                    Section("Help navigation") {
-                        usageRow("questionmark.circle", "Open", "Say \u{201C}\(voiceWord(.help))\u{201D} or tap the ? button.")
-                        usageRow("xmark.circle", "Close", "Say \u{201C}\(voiceWord(.close))\u{201D} / \u{201C}\(voiceWord(.done))\u{201D}, or tap Done.")
-                        usageRow("hand.draw", "Scroll", "Say \u{201C}\(voiceWord(.scrollDown))\u{201D} / \u{201C}\(voiceWord(.scrollUp))\u{201D}, or swipe.")
-                    }
                     Section("Playback") {
                         commandRow("\"\(voiceWord(.start))\" / \"\(voiceWord(.stop))\"", "play / pause")
                         commandRow("\"\(voiceWord(.timer5))\"", "set a practice timer")
@@ -76,8 +70,6 @@ extension ContentView {
                         commandRow("\"\(voiceWord(.eighth))\"", "1/8 notes")
                         commandRow("\"\(voiceWord(.triplet))\"", "triplets")
                         commandRow("\"\(voiceWord(.sixteenth))\"", "1/16 notes")
-                        usageRow("hand.tap", "Double-tap to open Accents",
-                                 "Double-tap the subdivision card to edit the full measure — each cell cycles high → low → silent, and patterns can be saved as named presets.")
                         Button {
                             openAccents()
                         } label: {
@@ -174,7 +166,6 @@ extension ContentView {
                     Text("Support")
                 }
                 UsageStatsSection()
-                DeveloperContactSection(accent: cue)
             }
             .navigationTitle("Settings")
             .manageSubscriptionsSheet(isPresented: $showManageSubscriptions)
