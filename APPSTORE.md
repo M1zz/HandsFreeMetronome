@@ -618,7 +618,7 @@ Not My Tempo: 語音節拍器
 
 ### 키워드
 
-練琴,調音器,BPM,打拍子,速度,吉他,鋼琴,爵士鼓,貝斯,小提琴,大提琴,烏克麗麗,重音,節奏,聲控,免持,拍號,樂團,校音,薩克斯風,電子琴,長笛,豎笛,口琴,拍速,古箏,二胡,小號
+練琴,調音器,BPM,打拍子,速度,吉他,鋼琴,爵士鼓,貝斯,小提琴,大提琴,烏克麗麗,重音,節奏,聲控,免持,拍號,樂團,校音,薩克斯風,電子琴,長笛,豎笛,口琴,拍速,古箏,二胡,小號,木吉他
 
 ### 프로모션 텍스트
 
@@ -1515,7 +1515,7 @@ Ubah tempo tanpa tangan
 
 ### 키워드
 
-bpm,tuner,latihan,gitar,piano,drum,biola,saksofon,terompet,flute,vokal,ukulele,aksen,irama
+bpm,tuner,latihan,gitar,piano,drum,biola,saksofon,terompet,flute,vokal,ukulele,aksen,irama,ketukan
 
 ### 프로모션 텍스트
 
