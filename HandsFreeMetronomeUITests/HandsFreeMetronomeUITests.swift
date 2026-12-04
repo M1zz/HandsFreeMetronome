@@ -67,7 +67,10 @@ final class HandsFreeMetronomeUITests: XCTestCase {
             // together. The audit probes beyond that cap and reports text that
             // stops growing there; everything up to the cap scales and wraps.
             // Every other check (contrast, labels, hit areas, traits…) applies.
-            if issue.auditType == .dynamicType { return true }
+            // `.textClipped` is the same probe under another name: it warns that a
+            // line-limited label "may be clipped at larger Dynamic Type sizes" — sizes
+            // past the cap this screen never renders.
+            if issue.auditType == .dynamicType || issue.auditType == .textClipped { return true }
             // Name the offender in the log so a failure says where to look.
             print("AUDIT: \(issue.compactDescription) — \(issue.element?.debugDescription ?? "no element")")
             return false

@@ -30,6 +30,8 @@ final class SpecPreflightTests: XCTestCase {
         let url = try XCTUnwrap(Bundle(for: Self.self).url(forResource: "Products", withExtension: "storekit")
             ?? Bundle.main.url(forResource: "Products", withExtension: "storekit")
             ?? sourceStoreKitURL())
+        try XCTSkipUnless(FileManager.default.fileExists(atPath: url.path),
+                          "실기기에서는 레포의 원본 파일을 읽을 수 없다 — 시뮬레이터 · 맥에서 본다")
         let text = try String(contentsOf: url, encoding: .utf8)
         for id in [ProStore.yearlyID, ProStore.lifetimeID] {
             XCTAssertTrue(text.contains("\"\(id)\""), "\(id) missing from Products.storekit")

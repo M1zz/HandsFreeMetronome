@@ -440,7 +440,8 @@ extension ContentView {
                 Text("Practice timer")
                     .font(.headline)
                     .foregroundStyle(.primary)
-                    .minimumScaleFactor(0.8)
+                    // 큰 글자에서는 잘리지 않고 다음 줄로 넘어간다.
+                    .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 8)
                 Text(on ? timerText(metronome.practiceTimerRemaining) : String(localized: "Off"))
                     // Running: big enough to read at a glance. Off: just a quiet word.
@@ -450,12 +451,12 @@ extension ContentView {
                     .contentTransition(.numericText(countsDown: true))
                     .foregroundStyle(on ? cue : Color(.label).opacity(0.7))
                     .minimumScaleFactor(0.6)
+                    .lineLimit(1)
                 Image(systemName: "chevron.forward")
                     .font(.body.weight(.semibold))
                     .foregroundStyle(.tertiary)
                     .accessibilityHidden(true)
             }
-            .lineLimit(1)
             .padding(.horizontal, 16)
             .padding(.vertical, 12)
             .frame(maxWidth: .infinity)
