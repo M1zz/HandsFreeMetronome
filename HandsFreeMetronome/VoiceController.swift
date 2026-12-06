@@ -52,7 +52,9 @@ final class VoiceController: ObservableObject {
     /// Swapped by `setLanguage` — English, or the app language's own words.
     private(set) var vocabulary = VoiceVocabulary.current
     private var recognizer = SFSpeechRecognizer(locale: VoiceVocabulary.current.recognizerLocale)
-    private let audioEngine = AVAudioEngine()
+    /// Rebuilt by every `startListening` (→ there): an engine kept from an earlier
+    /// route hands back a stale input format.
+    private var audioEngine = AVAudioEngine()
     /// The live recognition request. Swapped on the main thread (refresh) while
     /// the mic tap reads it on the audio thread — an unguarded strong-property
     /// race there can over-release and crash, so ALL access goes through
@@ -86,10 +88,13 @@ final class VoiceController: ObservableObject {
         // The tap was installed with the OLD format, and restarting with it raises an
         // uncatchable Objective-C exception — so listening is rebuilt from scratch:
         // `start()` reads the new format and reinstalls the tap.
+        // Not filtered by `object:` — the engine is replaced on each start — so
+        // match the CURRENT engine here (the metronome's engine posts this too).
         NotificationCenter.default.addObserver(
-            forName: .AVAudioEngineConfigurationChange, object: audioEngine, queue: .main
-        ) { [weak self] _ in
-            guard let self, self.status == .listening else { return }
+            forName: .AVAudioEngineConfigurationChange, object: nil, queue: .main
+        ) { [weak self] note in
+            guard let self, (note.object as AnyObject?) === self.audioEngine,
+                  self.status == .listening else { return }
             self.stop()
             self.start()
         }
@@ -192,6 +197,14 @@ final class VoiceController: ObservableObject {
         // went in with a stale format and installTap raised (1.0.12 crash,
         // VoiceController.startListening inside AVFAudio).
         AudioSession.waitUntilSettled()
+        // A fresh engine for every listening session. An engine that already built
+        // its input node keeps that node's format: after a headset / Bluetooth / car
+        // route change made while NOT listening (no restart ran then), its
+        // `outputFormat` no longer matches the hardware, and installTap raises the
+        // same AVFAudio exception the settle above guards against (field crash
+        // `VoiceController.startListening` → AVFAudio, 1.0.11–1.0.12). A new engine
+        // reads the input as it is now. stop() already removed the old tap.
+        audioEngine = AVAudioEngine()
         let input = audioEngine.inputNode
         let format = input.outputFormat(forBus: 0)
         // A dead input reports 0 Hz / 0 channels, and installTap raises an
