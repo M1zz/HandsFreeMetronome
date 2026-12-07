@@ -364,3 +364,23 @@ final class PracticeReportTests: XCTestCase {
         XCTAssertTrue(r.walls.isEmpty)
     }
 }
+
+/// Siri 의 "빠르게 · 느리게 · 두 배 · 절반" 은 음성 명령과 같은 걸음이고, 범위는 엔진이 지킨다.
+final class SiriTempoTests: XCTestCase {
+    func testTempoStepsMatchVoiceCommands() {
+        XCTAssertEqual(TempoStepAppEnum.faster.apply(to: 100), 105)
+        XCTAssertEqual(TempoStepAppEnum.slower.apply(to: 100), 95)
+        XCTAssertEqual(TempoStepAppEnum.double.apply(to: 100), 200)
+        XCTAssertEqual(TempoStepAppEnum.half.apply(to: 101), 50)
+    }
+
+    func testSiriTempoIsClampedByTheEngine() {
+        let engine = MetronomeEngine()
+        let saved = engine.bpm
+        defer { engine.setTempo(saved) }
+        engine.setTempo(TempoStepAppEnum.double.apply(to: 200))
+        XCTAssertEqual(engine.bpm, 260)
+        engine.setTempo(TempoStepAppEnum.half.apply(to: 40))
+        XCTAssertEqual(engine.bpm, 30)
+    }
+}
