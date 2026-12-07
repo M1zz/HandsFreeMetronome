@@ -320,16 +320,16 @@ extension ContentView {
     /// Wordless tally: one bubble per verdict colour with its tap count inside.
     var timingStatsReadout: some View {
         HStack(spacing: 10) {
-            statBubble(timingStats.perfect, color: .green, symbol: "checkmark")
+            statBubble(timingStats.perfect, color: .onMark, symbol: "checkmark")
             statBubble(timingStats.good, color: cue, symbol: "circle")
             statBubble(timingStats.bad, color: beatRed, symbol: "xmark")
         }
         .accessibilityHidden(true)   // spoken via the orbit view's accessibilityValue
     }
 
-    /// Text on a solid fill: bright cyan in dark mode needs black, everything else white.
+    /// Text on a solid fill: white in light mode, near-black on the bright dark-mode fills.
     func ink(on fill: Color) -> Color {
-        fill == cue ? .onCue : .white
+        .onCue
     }
 
     func statBubble(_ count: Int, color: Color, symbol: String) -> some View {

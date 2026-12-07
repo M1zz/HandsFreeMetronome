@@ -19,18 +19,15 @@ import UIKit
 ///   gold-vs-red pair collapsed into one yellow-brown there.
 /// • Green stays reserved for "on the mark": in tune, perfect tap.
 ///
-/// Light mode uses a deeper ink of the same hue so small text keeps ≥4.5:1 on white.
+/// Every role is an asset colorset with four looks (light, light high contrast,
+/// dark, dark high contrast): text stays ≥4.5:1 on its background, ≥7:1 in high contrast.
+/// Solid fills of any role carry `onCue` ink — white in light, near-black in dark.
 extension Color {
-    static let cue = Color(UIColor { trait in
-        trait.userInterfaceStyle == .dark
-            ? UIColor(red: 0x22 / 255, green: 0xD3 / 255, blue: 0xEE / 255, alpha: 1)   // #22D3EE
-            : UIColor(red: 0x0A / 255, green: 0x7E / 255, blue: 0xA4 / 255, alpha: 1)   // #0A7EA4
-    })
-
-    /// Text and icons drawn on a solid `cue` fill.
-    static let onCue = Color(UIColor { trait in
-        trait.userInterfaceStyle == .dark ? .black : .white
-    })
-
-    static let beatRed = Color(red: 0.90, green: 0.22, blue: 0.20)
+    static let cue = Color("AccentColor")
+    /// Text and icons drawn on a solid `cue`, `beatRed` or `onMark` fill.
+    static let onCue = Color("OnCue")
+    /// The downbeat, Stop, and "bad" timing.
+    static let beatRed = Color("Downbeat")
+    /// On the mark: in tune, perfect tap.
+    static let onMark = Color("OnMark")
 }

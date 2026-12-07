@@ -290,7 +290,7 @@ extension ContentView {
                     } label: {
                         Image(systemName: "trash")
                             .font(.subheadline)
-                            .foregroundStyle(.red)
+                            .foregroundStyle(beatRed)
                     }
                     .buttonStyle(.plain)
                     .accessibilityLabel("Delete preset \(preset.name)")
@@ -413,7 +413,7 @@ extension ContentView {
             Button { metronome.toggle() } label: {
                 transportLabel(metronome.isPlaying ? String(localized: "Stop") : String(localized: "Start"),
                                icon: metronome.isPlaying ? "stop.fill" : "play.fill",
-                               color: metronome.isPlaying ? .red : cue,
+                               color: metronome.isPlaying ? beatRed : cue,
                                filled: true)
             }
             .buttonStyle(.plain)

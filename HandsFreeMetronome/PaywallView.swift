@@ -477,7 +477,7 @@ private struct ProToolArt: View {
                     .offset(y: 90)
                 Circle()
                     .trim(from: 0.72, to: 0.78)
-                    .stroke(Color.green, style: StrokeStyle(lineWidth: 10, lineCap: .round))
+                    .stroke(Color.onMark, style: StrokeStyle(lineWidth: 10, lineCap: .round))
                     .frame(width: 180, height: 180)
                     .offset(y: 90)
                 Capsule()
@@ -492,7 +492,7 @@ private struct ProToolArt: View {
             .environment(\.layoutDirection, .leftToRight)
             HStack(alignment: .firstTextBaseline, spacing: 4) {
                 Text(verbatim: "A").font(.system(size: 40, weight: .bold, design: .rounded))
-                Text(verbatim: "+3").font(.headline.monospacedDigit()).foregroundStyle(.green)
+                Text(verbatim: "+3").font(.headline.monospacedDigit()).foregroundStyle(Color.onMark)
             }
         }
         .padding(20)

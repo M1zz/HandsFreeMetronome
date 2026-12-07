@@ -197,7 +197,7 @@ extension ContentView {
             HStack(spacing: 12) {
                 Image(systemName: "checkmark.seal.fill")
                     .font(.title2)
-                    .foregroundStyle(.green)
+                    .foregroundStyle(Color.onMark)
                     .accessibilityHidden(true)
                 Text("Pro unlocked — thank you!")
                     .font(.headline)
@@ -532,7 +532,7 @@ extension ContentView {
                     .font(.system(size: noteFontSize, weight: .bold, design: .rounded))
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
-                    .foregroundStyle(inTune ? Color.green : .primary)
+                    .foregroundStyle(inTune ? Color.onMark : .primary)
                     .accessibilityLabel("Note")
                     .accessibilityValue(tunerAccessibilityValue)
                 centsMeter
@@ -542,7 +542,7 @@ extension ContentView {
                     Image(systemName: inTune ? "checkmark.circle.fill"
                                              : (tuner.cents > 0 ? "arrow.up.circle.fill" : "arrow.down.circle.fill"))
                         .font(.title)
-                        .foregroundStyle(inTune ? Color.green : cue)
+                        .foregroundStyle(inTune ? Color.onMark : cue)
                         .accessibilityHidden(true)   // pitch already announced on the note
                 }
                 Text(tuner.frequency > 0 ? frequencyText(tuner.frequency) : String(localized: "Play a note…"))
@@ -630,11 +630,11 @@ extension ContentView {
             ZStack {
                 Capsule().fill(Color(.systemGray5)).frame(height: 8)
                 // Acceptance zone — "in tune" band with start/end markers.
-                Capsule().fill(Color.green.opacity(0.28))
+                Capsule().fill(Color.onMark.opacity(0.28))
                     .frame(width: zoneHalf * 2, height: 16)
                     .position(x: w / 2, y: cy)
                 ForEach([-1.0, 1.0], id: \.self) { side in
-                    Rectangle().fill(Color.green)
+                    Rectangle().fill(Color.onMark)
                         .frame(width: 2.5, height: 20)
                         .position(x: w / 2 + CGFloat(side) * zoneHalf, y: cy)
                 }
@@ -644,7 +644,7 @@ extension ContentView {
                     .position(x: w / 2, y: cy)
                 // Moving indicator.
                 if tuner.frequency > 0 {
-                    Circle().fill(inTune ? Color.green : cue)
+                    Circle().fill(inTune ? Color.onMark : cue)
                         .frame(width: 22, height: 22)
                         .position(x: w / 2 + CGFloat(cents / 50) * half, y: cy)
                         .animation(.easeOut(duration: 0.22), value: tuner.cents)

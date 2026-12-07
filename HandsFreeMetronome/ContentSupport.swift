@@ -127,7 +127,7 @@ enum TimingVerdict {
 
     func color(cue: Color, red: Color) -> Color {
         switch self {
-        case .perfect: return .green
+        case .perfect: return .onMark
         case .good: return cue
         case .bad: return red
         }

@@ -715,7 +715,7 @@ struct ContentView: View {
 
             aaButton(metronome.isPlaying ? "Stop" : "Start",
                      icon: metronome.isPlaying ? "stop.fill" : "play.fill",
-                     tint: metronome.isPlaying ? .red : cue,
+                     tint: metronome.isPlaying ? beatRed : cue,
                      spoken: metronome.isPlaying ? "Stop metronome" : "Start metronome") { metronome.toggle() }
 
             Spacer(minLength: 0)
