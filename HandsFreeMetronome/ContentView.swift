@@ -40,6 +40,8 @@ struct ContentView: View {
     @State var flashOpacity: Double = 0        // whole-screen beat flash (0…~0.2)
     @State var flashIsDownbeat = false         // red flash on beat 1, cue otherwise
     @AppStorage("tempoAsNumber") var tempoAsNumber = false   // big display: term vs. BPM
+    /// 새 짜임 미리 써 보기 (설정 ▸ 앞으로 만들 기능). 기본은 꺼짐 → ContentView+NewLayout.swift
+    @AppStorage(LeeoPreview.key("design.new")) var newDesign = false
     @State var beatAnchor = Date()   // wall-clock moment the current beat fired
     // Which beat visualization is showing. Persisted so it survives relaunch.
     @AppStorage("beatVizMode") var vizModeRaw = BeatVizMode.bounce.rawValue
@@ -96,6 +98,7 @@ struct ContentView: View {
 
     // Dynamic Type: scale the big fixed-size displays with the user's text setting.
     @ScaledMetric(relativeTo: .largeTitle) var bpmFontSize: CGFloat = 52
+    @ScaledMetric(relativeTo: .largeTitle) var bigBpmSize: CGFloat = 120   // 새 짜임: 멀리서 읽는 숫자 하나
     @ScaledMetric(relativeTo: .largeTitle) var standTempoSize: CGFloat = 128   // iPad on a music stand, read from ~1 m
     @ScaledMetric(relativeTo: .largeTitle) var noteFontSize: CGFloat = 96
     @ScaledMetric(relativeTo: .title) var stepIconSize: CGFloat = 30
@@ -110,7 +113,8 @@ struct ContentView: View {
 
     var body: some View {
         ZStack {
-            Color(.systemGroupedBackground).ignoresSafeArea()
+            // 새 짜임에는 카드가 없어 바탕도 맨 바탕이다.
+            Color(usesNewLayout ? .systemBackground : .systemGroupedBackground).ignoresSafeArea()
             // Whole-screen beat flash: peripheral vision is far more sensitive to
             // brightness than to position, so a faint full-bleed pulse keeps the
             // beat readable while the eyes are on sheet music. Kept subtle (≤0.2
@@ -130,7 +134,9 @@ struct ContentView: View {
                     // bottom) and the beat moves to the result side (right / top), so the
                     // pulse sits where the eyes are while the hands work the controls.
                     FoldSplitView {
-                        if vSizeClass == .compact && !fold.isUnfolded {
+                        if usesNewLayout {
+                            newLayout
+                        } else if vSizeClass == .compact && !fold.isUnfolded {
                             landscapeLayout
                         } else if isStand {
                             standLayout
@@ -138,8 +144,11 @@ struct ContentView: View {
                             portraitLayout
                         }
                     } result: {
-                        beatDots
-                            .padding(16)
+                        if usesNewLayout {
+                            newBeat.padding(16)
+                        } else {
+                            beatDots.padding(16)
+                        }
                     }
                 }
             }

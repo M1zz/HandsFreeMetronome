@@ -17,6 +17,8 @@ import LeeoKit
 
 extension HandsFreeMetronomeSpec {
     static var roadmap: [LeeoRoadmapItem] {[
+        // 새 짜임 미리 써 보기 스위치 (기본 꺼짐) → ContentView+NewLayout.swift
+        .newDesign(),
         // MARK: 다음에 만들어요
         .init(id: "a11y.largetext", status: .shipped("1.0.10"),
               title: String(localized: "Even larger text", comment: "Roadmap item: a11y.largetext"),

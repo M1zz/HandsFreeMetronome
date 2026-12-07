@@ -26,6 +26,7 @@
 		A1000011 /* HandsFreeMetronomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001 /* HandsFreeMetronomeApp.swift */; };
 		A1000012 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000002 /* ContentView.swift */; };
 		8C45FDD96EF3E2CF7DF9562C /* ContentView+Beat.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9F83166C2731FEC9975B2CA /* ContentView+Beat.swift */; };
+		D51A7E0126E5A00100C0FFEE /* ContentView+NewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51A7E0226E5A00100C0FFEE /* ContentView+NewLayout.swift */; };
 		C75A6DBFF3F696A64181E398 /* ContentView+Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA087AD80A8E124D8216F08 /* ContentView+Controls.swift */; };
 		87F5DFE7ED81A130240224AD /* ContentView+Sheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 629BBABD24CA0EAA31608F24 /* ContentView+Sheets.swift */; };
 		A1C009C7AE9807C35172A681 /* ContentView+Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C82A2F5B883C578E54F37DC /* ContentView+Logic.swift */; };
@@ -141,6 +142,7 @@
 		A1000001 /* HandsFreeMetronomeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandsFreeMetronomeApp.swift; sourceTree = "<group>"; };
 		A1000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		E9F83166C2731FEC9975B2CA /* ContentView+Beat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Beat.swift"; sourceTree = "<group>"; };
+		D51A7E0226E5A00100C0FFEE /* ContentView+NewLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+NewLayout.swift"; sourceTree = "<group>"; };
 		EAA087AD80A8E124D8216F08 /* ContentView+Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Controls.swift"; sourceTree = "<group>"; };
 		629BBABD24CA0EAA31608F24 /* ContentView+Sheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Sheets.swift"; sourceTree = "<group>"; };
 		5C82A2F5B883C578E54F37DC /* ContentView+Logic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Logic.swift"; sourceTree = "<group>"; };
@@ -300,6 +302,7 @@
 				A1000001 /* HandsFreeMetronomeApp.swift */,
 				A1000002 /* ContentView.swift */,
 				E9F83166C2731FEC9975B2CA /* ContentView+Beat.swift */,
+				D51A7E0226E5A00100C0FFEE /* ContentView+NewLayout.swift */,
 				EAA087AD80A8E124D8216F08 /* ContentView+Controls.swift */,
 				629BBABD24CA0EAA31608F24 /* ContentView+Sheets.swift */,
 				5C82A2F5B883C578E54F37DC /* ContentView+Logic.swift */,
@@ -605,6 +608,7 @@
 				A1000011 /* HandsFreeMetronomeApp.swift in Sources */,
 				A1000012 /* ContentView.swift in Sources */,
 				8C45FDD96EF3E2CF7DF9562C /* ContentView+Beat.swift in Sources */,
+				D51A7E0126E5A00100C0FFEE /* ContentView+NewLayout.swift in Sources */,
 				C75A6DBFF3F696A64181E398 /* ContentView+Controls.swift in Sources */,
 				87F5DFE7ED81A130240224AD /* ContentView+Sheets.swift in Sources */,
 				A1C009C7AE9807C35172A681 /* ContentView+Logic.swift in Sources */,
