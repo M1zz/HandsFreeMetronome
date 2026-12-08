@@ -1,5 +1,189 @@
 # Release Notes — Not My Tempo
 
+## 2026.49.1
+
+### App Store (en, en)
+
+Fixed a crash when turning on listening
+Siri changes tempo with the app closed
+Siri can tell you the current tempo
+Clearer colors that are easier to read
+
+### App Store (ja, ja)
+
+音声認識をオンにすると落ちる問題を修正しました
+Siriに頼めばアプリを開かずにテンポを変えられます
+Siriが今のテンポを教えてくれます
+色のコントラストを上げて見やすくしました
+
+### App Store (de-DE, de-DE)
+
+Absturz beim Start des Zuhörens behoben
+Siri ändert das Tempo, ohne App-Start
+Siri sagt dir das aktuelle Tempo
+Klarere Farben für bessere Lesbarkeit
+
+### App Store (es-ES, es-ES)
+
+Corregido un fallo al activar la escucha
+Siri cambia el tempo sin abrir la app
+Siri te dice el tempo actual
+Colores más nítidos y fáciles de leer
+
+### App Store (es-MX, es-MX)
+
+Corregido un fallo al activar la escucha
+Siri cambia el tempo sin abrir la app
+Siri te dice el tempo actual
+Colores más nítidos y fáciles de leer
+
+### App Store (fr-FR, fr-FR)
+
+Correction d’un plantage à l’écoute
+Siri change le tempo sans ouvrir l’app
+Siri vous indique le tempo actuel
+Des couleurs plus nettes et lisibles
+
+### App Store (zh-Hans, zh-Hans)
+
+修复了开启语音聆听时闪退的问题
+无需打开应用，让 Siri 帮你调整速度
+Siri 可以告诉你当前的速度
+颜色对比更清晰，更易阅读
+
+### App Store (pt-BR, pt-BR)
+
+Corrigida uma falha ao ativar a escuta
+A Siri muda o andamento sem abrir o app
+A Siri informa o andamento atual
+Cores mais nítidas e fáceis de ler
+
+### 앱스토어 (한국어, ko)
+
+음성 듣기를 켤 때 앱이 꺼지던 문제를 고쳤어요
+Siri에게 말하면 앱을 열지 않고 템포를 바꿔요
+Siri가 지금 템포를 알려 줘요
+색이 더 또렷해져 글자가 잘 보여요
+
+### App Store (zh-Hant, zh-Hant)
+
+修正開啟語音聆聽時閃退的問題
+不必打開 App，請 Siri 幫你調整速度
+Siri 可以告訴你目前的速度
+顏色對比更清楚，更容易閱讀
+
+### App Store (Italian, it)
+
+Risolto un crash all’avvio dell’ascolto
+Siri cambia il tempo senza aprire l’app
+Siri ti dice il tempo attuale
+Colori più nitidi e facili da leggere
+
+### App Store (en-GB, en-GB)
+
+Fixed a crash when turning on listening
+Siri changes tempo with the app closed
+Siri can tell you the current tempo
+Clearer colours that are easier to read
+
+### App Store (Russian, ru)
+
+Исправлен сбой при запуске прослушивания
+Siri меняет темп, не открывая приложение
+Siri подскажет текущий темп
+Цвета стали чётче и легче читаются
+
+### App Store (Dutch, nl)
+
+Crash bij start van luisteren verholpen
+Siri past het tempo aan zonder de app
+Siri vertelt je het huidige tempo
+Helderdere, beter leesbare kleuren
+
+### App Store (Polish, pl)
+
+Naprawiono błąd przy włączaniu słuchania
+Poproś Siri o zmianę tempa w tle
+Siri powie Ci, jakie jest teraz tempo
+Wyraźniejsze, czytelniejsze kolory
+
+### App Store (Turkish, tr)
+
+Dinleme açılırken oluşan çökme giderildi
+Siri, uygulama açılmadan tempoyu ayarlar
+Siri size o anki tempoyu söyler
+Daha net ve okunaklı renkler
+
+### App Store (Swedish, sv)
+
+Fixade en krasch när lyssning slogs på
+Siri ändrar tempot utan att öppna appen
+Siri berättar vilket tempo som spelas
+Tydligare färger som är lättare att läsa
+
+### App Store (Danish, da)
+
+Rettede et nedbrud ved start af lytning
+Siri ændrer tempoet uden at åbne appen
+Siri fortæller dig det aktuelle tempo
+Tydeligere farver, der er nemme at læse
+
+### App Store (Norwegian Bokmål, nb)
+
+Fikset en krasj når lytting ble slått på
+Siri endrer tempoet uten å åpne appen
+Siri forteller deg gjeldende tempo
+Tydeligere farger som er lettere å lese
+
+### App Store (Finnish, fi)
+
+Kuuntelun käynnistys ei enää kaada appia
+Siri vaihtaa tempon avaamatta appia
+Siri kertoo nykyisen tempon
+Selkeämmät, helpommin luettavat värit
+
+### App Store (Czech, cs)
+
+Opravili jsme pád při zapnutí poslechu
+Siri změní tempo bez otevření aplikace
+Siri vám řekne aktuální tempo
+Zřetelnější a čitelnější barvy
+
+### App Store (Indonesian, id)
+
+Perbaikan crash saat mulai mendengarkan
+Siri mengubah tempo tanpa membuka app
+Siri memberi tahu tempo saat ini
+Warna lebih jelas dan mudah dibaca
+
+### App Store (Vietnamese, vi)
+
+Đã sửa lỗi thoát ứng dụng khi bật nghe
+Siri đổi nhịp độ mà không cần mở app
+Siri cho bạn biết nhịp độ hiện tại
+Màu sắc rõ hơn và dễ đọc hơn
+
+### App Store (Greek, el)
+
+Διορθώθηκε σφάλμα στην έναρξη ακρόασης
+Το Siri αλλάζει τέμπο χωρίς την εφαρμογή
+Το Siri σάς λέει το τρέχον τέμπο
+Πιο καθαρά και ευανάγνωστα χρώματα
+
+### App Store (Thai, th)
+
+แก้ปัญหาแอปปิดเองเมื่อเปิดการฟังเสียง
+ให้ Siri เปลี่ยนจังหวะโดยไม่ต้องเปิดแอป
+Siri บอกจังหวะปัจจุบันให้คุณได้
+สีชัดขึ้นและอ่านง่ายขึ้น
+
+### App Store (Arabic, ar)
+
+أصلحنا توقف التطبيق عند تشغيل الاستماع
+Siri يغيّر الإيقاع دون فتح التطبيق
+Siri يخبرك بالإيقاع الحالي
+ألوان أوضح وأسهل في القراءة
+
 ## 1.0.14
 
 ### App Store (en, en)
