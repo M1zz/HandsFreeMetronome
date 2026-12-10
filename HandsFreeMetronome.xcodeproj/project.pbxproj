@@ -1091,7 +1091,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.69.0;
+				minimumVersion = 3.72.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
