@@ -321,7 +321,13 @@ struct ContentView: View {
             // exercise the slide-in page; -uitest-paywall goes through it.
             let uitestArgs = ProcessInfo.processInfo.arguments
             // UI tests tap the controls tip popovers would sit on.
-            if uitestArgs.contains("-uitest-notips") { Tips.hideAllTipsForTesting() }
+            if uitestArgs.contains("-uitest-notips") {
+                Tips.hideAllTipsForTesting()
+                // LeeoKit's bottom cards (the Siri phrases, a new-version note) land on
+                // Start / Stop just as TipKit popovers do. Holding the prompt stage keeps
+                // them away for the run; they stay unseen and show on a normal launch.
+                _ = LeeoPromptStage.shared.begin("uitest", .notice)
+            }
             if uitestArgs.contains("-uitest-tuner") || uitestArgs.contains("-uitest-paywall") {
                 Tips.hideAllTipsForTesting()
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
