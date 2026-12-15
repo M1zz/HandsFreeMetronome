@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0CA3A8AF5FE1106ECDB34459 /* PracticeLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E43789AB9DF21888514A4B2 /* PracticeLog.swift */; };
 		20AD40C92E06CF81D30A9880 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A372D671513D27A0DD4B28E8 /* Foundation.framework */; };
 		24546D8309C4C9AE9A4C3187 /* NotMyTempoWatchWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4301708F6901E6246898494A /* NotMyTempoWatchWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		245516F9CF19CB726BC69B61 /* HandsFreeMetronomeRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 119F36266B8695EE44FDBD9E /* HandsFreeMetronomeRoadmap.swift */; };
@@ -14,6 +15,7 @@
 		4B3561E38821E3618B5B3D74 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5C792597780977588B1FF8A5 /* LeeoKit */; };
 		4D69F4473BCE1BB0E7705E3D /* NotMyTempoWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38FD2E0A85FC56EC68ACB00D /* NotMyTempoWatchApp.swift */; };
 		506803D79B3951241A9A7D63 /* WhatsNewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7A4B18BBB9A42BEB9767B23 /* WhatsNewView.swift */; };
+		50B92F0AED0611D4CCCE408C /* ContentSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36C0D9016FF19F49D9147EF8 /* ContentSupport.swift */; };
 		5300980113BE13788779778E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A372D671513D27A0DD4B28E8 /* Foundation.framework */; };
 		5C4755C0D903F21F6E55FE44 /* NotMyTempoWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 8BA722D55AB244F03C471251 /* NotMyTempoWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		670E49A4D704914CCA1C8758 /* WristMetronome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 702B725AC53E17617245A942 /* WristMetronome.swift */; };
@@ -21,18 +23,12 @@
 		6A896E540343E7FF97CBAC6B /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3352ADFF3E467A373977D842 /* OnboardingView.swift */; };
 		7CCD5424009AF04C54233BD0 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = BA89BB79A553C1FA896E81AD /* AppShortcuts.xcstrings */; };
 		819985C0D464F2AA5DF9C188 /* TempoComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F2476DEABA43EF70712A58 /* TempoComplication.swift */; };
+		87F5DFE7ED81A130240224AD /* ContentView+Sheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 629BBABD24CA0EAA31608F24 /* ContentView+Sheets.swift */; };
+		8C45FDD96EF3E2CF7DF9562C /* ContentView+Beat.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9F83166C2731FEC9975B2CA /* ContentView+Beat.swift */; };
 		917A1CC34BA7E954A38C38D6 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 5DD1EC696EC91EC82B800B96 /* Localizable.xcstrings */; };
 		92D950BE619702133C37BF0D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 5DD1EC696EC91EC82B800B96 /* Localizable.xcstrings */; };
 		A1000011 /* HandsFreeMetronomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001 /* HandsFreeMetronomeApp.swift */; };
 		A1000012 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000002 /* ContentView.swift */; };
-		8C45FDD96EF3E2CF7DF9562C /* ContentView+Beat.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9F83166C2731FEC9975B2CA /* ContentView+Beat.swift */; };
-		D51A7E0126E5A00100C0FFEE /* ContentView+NewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51A7E0226E5A00100C0FFEE /* ContentView+NewLayout.swift */; };
-		C75A6DBFF3F696A64181E398 /* ContentView+Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA087AD80A8E124D8216F08 /* ContentView+Controls.swift */; };
-		87F5DFE7ED81A130240224AD /* ContentView+Sheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 629BBABD24CA0EAA31608F24 /* ContentView+Sheets.swift */; };
-		A1C009C7AE9807C35172A681 /* ContentView+Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C82A2F5B883C578E54F37DC /* ContentView+Logic.swift */; };
-		50B92F0AED0611D4CCCE408C /* ContentSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36C0D9016FF19F49D9147EF8 /* ContentSupport.swift */; };
-		AA84FF01E76EE59D0AB74AFA /* PracticeReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49FD8A04532120663C0DB9D7 /* PracticeReportView.swift */; };
-		0CA3A8AF5FE1106ECDB34459 /* PracticeLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E43789AB9DF21888514A4B2 /* PracticeLog.swift */; };
 		A1000013 /* MetronomeEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000003 /* MetronomeEngine.swift */; };
 		A1000014 /* VoiceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000004 /* VoiceController.swift */; };
 		A1000015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1000005 /* Assets.xcassets */; };
@@ -45,14 +41,18 @@
 		A1000F01 /* NoteSignal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000F02 /* NoteSignal.swift */; };
 		A1000F03 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000F04 /* Palette.swift */; };
 		A1B8F2031D454456052595A5 /* WristTempo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BF6919714BA6444BEDA4613 /* WristTempo.swift */; };
+		A1C009C7AE9807C35172A681 /* ContentView+Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C82A2F5B883C578E54F37DC /* ContentView+Logic.swift */; };
 		A5B7CAE583A6D3D8C675B209 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 043867189E703B3B50A9A8FB /* Foundation.framework */; };
+		AA84FF01E76EE59D0AB74AFA /* PracticeReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49FD8A04532120663C0DB9D7 /* PracticeReportView.swift */; };
 		AB0866CD1F227854441AC07D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A04C8D5D5269C68D20C4B1A1 /* PrivacyInfo.xcprivacy */; };
+		B1B7BB5215CDCE44D785BDB7 /* VoiceVocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A20B926E10B548A8852CEF /* VoiceVocabulary.swift */; };
 		B7BE3F9B9E9439C74267E6A9 /* Operations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587DE833F8E9313F80F10675 /* Operations.swift */; };
+		C75A6DBFF3F696A64181E398 /* ContentView+Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA087AD80A8E124D8216F08 /* ContentView+Controls.swift */; };
 		CA9DF93CCFC823CD1718F430 /* WristTempo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BF6919714BA6444BEDA4613 /* WristTempo.swift */; };
 		CC22D8B983C92CE776DDB015 /* HandsFreeMetronomeSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 256D65D08EE9A378F3D56766 /* HandsFreeMetronomeSpec.swift */; };
+		D51A7E0126E5A00100C0FFEE /* ContentView+NewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51A7E0226E5A00100C0FFEE /* ContentView+NewLayout.swift */; };
 		D77BF4D721149A4AD59CD704 /* HandsFreeMetronomeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51B18107DE839F33D532A939 /* HandsFreeMetronomeUITests.swift */; };
 		E1AEC619D6F3AEA6B5595634 /* PedalKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2BF1C2C3492034113AAFE8 /* PedalKeys.swift */; };
-		B1B7BB5215CDCE44D785BDB7 /* VoiceVocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A20B926E10B548A8852CEF /* VoiceVocabulary.swift */; };
 		E79EB1EC92B89DDE40E51E65 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 23AC08324EC0F868B56CD8AD /* Assets.xcassets */; };
 		F451953683C0264C2811DCDA /* MetronomeIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16574F776304B810DD92D44A /* MetronomeIntents.swift */; };
 		FE909E70AAD61B44399F471C /* WristDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 499DAD4D39CB38E1F77BB2FD /* WristDemo.swift */; };
@@ -123,16 +123,20 @@
 		23AC08324EC0F868B56CD8AD /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		256D65D08EE9A378F3D56766 /* HandsFreeMetronomeSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HandsFreeMetronomeSpec.swift; sourceTree = "<group>"; };
 		3352ADFF3E467A373977D842 /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		36C0D9016FF19F49D9147EF8 /* ContentSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentSupport.swift; sourceTree = "<group>"; };
 		38FD2E0A85FC56EC68ACB00D /* NotMyTempoWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NotMyTempoWatchApp.swift; sourceTree = "<group>"; };
 		4301708F6901E6246898494A /* NotMyTempoWatchWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotMyTempoWatchWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		499DAD4D39CB38E1F77BB2FD /* WristDemo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WristDemo.swift; sourceTree = "<group>"; };
+		49FD8A04532120663C0DB9D7 /* PracticeReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeReportView.swift; sourceTree = "<group>"; };
+		4E43789AB9DF21888514A4B2 /* PracticeLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeLog.swift; sourceTree = "<group>"; };
 		51B18107DE839F33D532A939 /* HandsFreeMetronomeUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HandsFreeMetronomeUITests.swift; sourceTree = "<group>"; };
 		587DE833F8E9313F80F10675 /* Operations.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Operations.swift; sourceTree = "<group>"; };
+		5C82A2F5B883C578E54F37DC /* ContentView+Logic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Logic.swift"; sourceTree = "<group>"; };
 		5DD1EC696EC91EC82B800B96 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		5E9407ABD7196CE30569B829 /* NotMyTempoWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = NotMyTempoWatchWidget.entitlements; sourceTree = "<group>"; };
+		629BBABD24CA0EAA31608F24 /* ContentView+Sheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Sheets.swift"; sourceTree = "<group>"; };
 		6C8F7A6E714C5218EC6FC1DD /* HandsFreeMetronomeTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HandsFreeMetronomeTests.swift; sourceTree = "<group>"; };
 		6E2BF1C2C3492034113AAFE8 /* PedalKeys.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PedalKeys.swift; sourceTree = "<group>"; };
-		A1A20B926E10B548A8852CEF /* VoiceVocabulary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VoiceVocabulary.swift; sourceTree = "<group>"; };
 		702B725AC53E17617245A942 /* WristMetronome.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WristMetronome.swift; sourceTree = "<group>"; };
 		8BA722D55AB244F03C471251 /* NotMyTempoWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NotMyTempoWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9BC9C24777FED121C2F9C136 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -141,14 +145,6 @@
 		A04C8D5D5269C68D20C4B1A1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		A1000001 /* HandsFreeMetronomeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandsFreeMetronomeApp.swift; sourceTree = "<group>"; };
 		A1000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		E9F83166C2731FEC9975B2CA /* ContentView+Beat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Beat.swift"; sourceTree = "<group>"; };
-		D51A7E0226E5A00100C0FFEE /* ContentView+NewLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+NewLayout.swift"; sourceTree = "<group>"; };
-		EAA087AD80A8E124D8216F08 /* ContentView+Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Controls.swift"; sourceTree = "<group>"; };
-		629BBABD24CA0EAA31608F24 /* ContentView+Sheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Sheets.swift"; sourceTree = "<group>"; };
-		5C82A2F5B883C578E54F37DC /* ContentView+Logic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Logic.swift"; sourceTree = "<group>"; };
-		36C0D9016FF19F49D9147EF8 /* ContentSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentSupport.swift"; sourceTree = "<group>"; };
-		49FD8A04532120663C0DB9D7 /* PracticeReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PracticeReportView.swift"; sourceTree = "<group>"; };
-		4E43789AB9DF21888514A4B2 /* PracticeLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PracticeLog.swift"; sourceTree = "<group>"; };
 		A1000003 /* MetronomeEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeEngine.swift; sourceTree = "<group>"; };
 		A1000004 /* VoiceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceController.swift; sourceTree = "<group>"; };
 		A1000005 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -187,12 +183,26 @@
 		A1000302 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		A1000F02 /* NoteSignal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteSignal.swift; sourceTree = "<group>"; };
 		A1000F04 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		A1A20B926E10B548A8852CEF /* VoiceVocabulary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VoiceVocabulary.swift; sourceTree = "<group>"; };
 		A372D671513D27A0DD4B28E8 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		B7F2476DEABA43EF70712A58 /* TempoComplication.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TempoComplication.swift; sourceTree = "<group>"; };
 		BA89BB79A553C1FA896E81AD /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
+		D51A7E0226E5A00100C0FFEE /* ContentView+NewLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+NewLayout.swift"; sourceTree = "<group>"; };
 		D7A4B18BBB9A42BEB9767B23 /* WhatsNewView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WhatsNewView.swift; sourceTree = "<group>"; };
+		E9F83166C2731FEC9975B2CA /* ContentView+Beat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Beat.swift"; sourceTree = "<group>"; };
+		EAA087AD80A8E124D8216F08 /* ContentView+Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Controls.swift"; sourceTree = "<group>"; };
 		EFB1C9764327C94ECAA99F25 /* HandsFreeMetronomeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HandsFreeMetronomeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A61B5F44970A5E04715F2542 /* HandsFreeMetronomeUITests/QA */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = HandsFreeMetronomeUITests/QA;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		052D435A5DED4CEB38EBED22 /* Frameworks */ = {
@@ -281,6 +291,7 @@
 				6E9E82D279715357AE331863 /* HandsFreeMetronomeUITests */,
 				1FA9AB49FD32BF8E23F3C6D0 /* NotMyTempoWatch */,
 				CAC69A6867B54604487D5EE5 /* NotMyTempoWatchWidget */,
+				A61B5F44970A5E04715F2542 /* HandsFreeMetronomeUITests/QA */,
 			);
 			sourceTree = "<group>";
 		};
@@ -464,6 +475,9 @@
 			);
 			dependencies = (
 				D178DF1A2F4F91F09ECB48E2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A61B5F44970A5E04715F2542 /* HandsFreeMetronomeUITests/QA */,
 			);
 			name = HandsFreeMetronomeUITests;
 			productName = HandsFreeMetronomeUITests;
