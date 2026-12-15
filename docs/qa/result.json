@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-15",
+  "commit": "f8b98e8",
+  "verdict": "fail",
+  "passed": 26,
+  "failed": 1,
+  "bugs": [
+    {"id": "tap-tempo", "title": "큰 템포 글자를 박자에 맞춰 두드려도 템포가 바뀌지 않는다(탭 템포 동작 안 함)", "severity": "high", "locale": "en-US", "test": "QACoreTests/testTapTempoSetsBPMFromTaps"}
+  ],
+  "notChecked": [
+    "실제 클릭 소리와 첫 박 강세",
+    "음성 인식(영어 · 한국어 명령 언어)과 마이크 권한",
+    "튜너의 실제 음 인식",
+    "연습 타이머 종료 알림음 · 화면 꺼짐 방지",
+    "악기 신호로 시작 · 정지",
+    "무료 상태의 잠금 · 페이월 · 구독 · 평생권 결제(기기가 이미 Pro)",
+    "Apple Watch · iPad(Split View · 블루투스 페달)",
+    "바깥 링크 목적지",
+    "나머지 24개 언어와 ar 오른쪽→왼쪽 배치",
+    "가로 화면 · 큰 글자 · 다크 모드"
+  ],
+  "suspects": [
+    {"id": "listen-overrides-voicecontrol", "title": "iOS 음성 제어 모드에서 Listen 을 누르면 앱 마이크가 켜진다", "severity": "medium", "locale": "en-US", "test": "QAButtonsTests/testListenButtonInVoiceControlMode"},
+    {"id": "store-says-english-only", "title": "스토어 문구는 음성 명령이 영어뿐이라는데 앱은 한국어 명령 언어를 고를 수 있다", "severity": "medium", "locale": "ko", "test": "QALocalizationTests/testKorean"},
+    {"id": "accent-default-all-high", "title": "악센트 편집기 기본값이 모든 박 High tone 이라 첫 박 강세가 편집기에 안 보인다", "severity": "low", "locale": "en-US", "test": "QACoreTests/testAccentEditorCyclesHighLowSilent"},
+    {"id": "tuner-pitch-a11y-labels", "title": "튜너 기준음 −/+ 의 VoiceOver 이름이 Remove / Add", "severity": "low", "locale": "en-US", "test": "QAButtonsTests/testTunerReferencePitchButtons"},
+    {"id": "pro-entry-hidden", "title": "연습 모드 · 악센트 · 튜너의 입구가 메인 화면에 보이지 않는다", "severity": "low", "locale": "en-US", "test": "QACoreTests/testPracticeModeRaisesTempoWhilePlaying"}
+  ],
+  "device": "iPhone 16 Plus (실기기, 00008140-001143310113001C)",
+  "locales": ["ko", "en-US"],
+  "failures": [
+    {"feature": "탭 템포", "what": "큰 템포 글자를 약 100 BPM 간격으로 6번씩(멈춤 · 연주 중) 두드렸는데 템포가 244 그대로다", "test": "QACoreTests/testTapTempoSetsBPMFromTaps", "locale": "en-US"}
+  ]
+}
