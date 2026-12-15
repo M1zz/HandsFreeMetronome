@@ -1,8 +1,6 @@
 {
   "identifier" : "3A6D2F40-1B7E-4C2A-9E5D-8F0A1B2C3D4E",
-  "nonRenewingSubscriptions" : [
-
-  ],
+  "nonRenewingSubscriptions" : [],
   "products" : [
     {
       "displayPrice" : "9.99",
@@ -103,26 +101,38 @@
       "productID" : "com.leeo.HandsFreeMetronome.tip.large",
       "referenceName" : "Tip Large",
       "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "2.49",
+      "familyShareable" : false,
+      "internalID" : "gift_pro_year",
+      "localizations" : [
+        {
+          "description" : "A gift of 낫마템포 Pro 1 year for someone else.",
+          "displayName" : "Gift Pro 1 Year",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "다른 사람에게 보내는 낫마템포 Pro 1년 선물",
+          "displayName" : "Pro 1년 선물",
+          "locale" : "ko"
+        }
+      ],
+      "productID" : "com.leeo.HandsFreeMetronome.gift.pro.yearly",
+      "referenceName" : "Gift pro.yearly",
+      "type" : "Consumable"
     }
   ],
-  "settings" : {
-
-  },
+  "settings" : {},
   "subscriptionGroups" : [
     {
       "id" : "7E2B9C14-6A5D-4F3E-B8A1-0D2C4E6F8A9B",
-      "localizations" : [
-
-      ],
+      "localizations" : [],
       "name" : "Pro",
       "subscriptions" : [
         {
-          "adHocOffers" : [
-
-          ],
-          "codeOffers" : [
-
-          ],
+          "adHocOffers" : [],
+          "codeOffers" : [],
           "displayPrice" : "2.99",
           "familyShareable" : false,
           "groupNumber" : 1,

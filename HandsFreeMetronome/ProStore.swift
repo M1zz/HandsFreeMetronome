@@ -62,6 +62,9 @@ final class ProStore: ObservableObject {
     /// Pro 선물(소모성). 받는 사람은 `lifetimeID` 를 산 것과 같아진다.
     /// ⚠️ `allProductIDs` 에 넣지 않는다. 넣으면 선물을 산 사람 자신이 Pro 가 된다.
     nonisolated static let giftID = "com.leeo.HandsFreeMetronome.gift.pro"
+    /// Pro 1년 선물(소모성). 받는 사람은 연 구독(`yearlyID`)의 1년 무료를 App Store 오퍼 코드로 받는다.
+    /// 값은 연 구독보다 20% 싸다(2026-12-15 결정). ⚠️ 이것도 `allProductIDs` 에 넣지 않는다.
+    nonisolated static let yearlyGiftID = "com.leeo.HandsFreeMetronome.gift.pro.yearly"
     /// 팁(소모성, 작은 것부터). 기능을 열지 않는다.
     /// ⚠️ 이것도 `allProductIDs` 에 넣지 않는다. 넣으면 팁을 낸 사람이 Pro 가 된다.
     nonisolated static let tipIDs = ["com.leeo.HandsFreeMetronome.tip.small",
@@ -158,6 +161,8 @@ final class ProStore: ObservableObject {
     /// Pro 선물하기 엔진. 상품은 앱이 뜬 뒤에 오고 이 파사드는 그 변화를 알리지 않으므로,
     /// 화면은 이 객체를 따로 관찰한다(`GiftRow` · `GiftPage`).
     var gift: LeeoGiftStore? { store.gift }
+    /// 선물 엔진 전부(평생 + 1년), Spec 에 적은 순서.
+    var gifts: [LeeoGiftStore] { store.gifts }
 
     /// 팁 엔진. 선물처럼 화면이 따로 관찰한다(`TipRow` · `LeeoTipAskSlot`).
     var tipJar: LeeoTipJar? { store.tipJar }

@@ -318,14 +318,17 @@ struct TipRow: View {
 }
 
 /// 설정의 선물하기 한 줄. 보낼 선물이 있거나 받은 코드를 넣을 수 있을 때만 선다.
+/// 상품은 Spec 에 적은 순서대로 오므로 첫 선물(평생)과 마지막 선물(1년)을 지켜본다.
 struct GiftRow: View {
     @ObservedObject var gift: LeeoGiftStore
+    @ObservedObject var last: LeeoGiftStore
+    let gifts: [LeeoGiftStore]
     let isPro: Bool
 
     var body: some View {
-        if GiftPage.sends(gift) || GiftPage.receives(gift, isPro: isPro) {
+        if !GiftPage.senders(gifts).isEmpty || GiftPage.receives(gift, isPro: isPro) {
             NavigationLink {
-                GiftPage(gift: gift, isPro: isPro)
+                GiftPage(gift: gift, gifts: gifts, isPro: isPro)
             } label: {
                 Label(LeeoGiftText.sendEntry, systemImage: "gift.fill")
             }
@@ -333,9 +336,10 @@ struct GiftRow: View {
     }
 }
 
-/// 선물 화면: 누르면 바로 Pro 선물을 사는 화면. 받은 코드 넣기는 맨 아래 링크(아직 Pro 가 아닌 사람만).
+/// 선물 화면: 1년 · 평생 중 골라 바로 사는 화면(`LeeoGiftPickerView`). 받은 코드 넣기는 맨 아래 링크(아직 Pro 가 아닌 사람만).
 struct GiftPage: View {
     @ObservedObject var gift: LeeoGiftStore
+    let gifts: [LeeoGiftStore]
     let isPro: Bool
     /// 선물이 안 될 때의 문의 창(결제 번호 · 코드가 붙는다) — 막힌 사람을 놓치지 않게.
     @State private var showSupport = false
@@ -345,6 +349,13 @@ struct GiftPage: View {
         gift.isAvailable || gift.pendingCount > 0 || !gift.sentGifts.isEmpty
     }
 
+    /// 보낼 수 있는 선물, 짧은 것부터: 1년 · 평생. 처음 골라 둔 줄은 맨 끝이다.
+    static func senders(_ gifts: [LeeoGiftStore]) -> [LeeoGiftStore] {
+        let terms: [LeeoGiftTerm] = [.month, .year, .lifetime]
+        return gifts.filter(sends)
+            .sorted { (terms.firstIndex(of: $0.config.term) ?? 0) < (terms.firstIndex(of: $1.config.term) ?? 0) }
+    }
+
     /// 이미 Pro 인 사람은 받을 것이 없다 — 받은 적이 있으면 그 기록을 볼 수 있게만 남긴다.
     static func receives(_ gift: LeeoGiftStore, isPro: Bool) -> Bool {
         gift.canRedeem && (!isPro || gift.redeemed != nil)
@@ -352,10 +363,11 @@ struct GiftPage: View {
 
     var body: some View {
         // 클립키보드처럼 가운데 목록 없이 바로 선물 화면으로. 받은 코드 넣기는 그 화면 맨 아래 링크로.
+        let senders = Self.senders(gifts)
         Group {
-            if Self.sends(gift) {
-                LeeoGiftView<HandsFreeMetronomeSpec>(gift: gift, showsRedeemLink: Self.receives(gift, isPro: isPro),
-                                                     onContactSupport: { showSupport = true })
+            if !senders.isEmpty {
+                LeeoGiftPickerView<HandsFreeMetronomeSpec>(gifts: senders, showsRedeemLink: Self.receives(gift, isPro: isPro),
+                                                           onContactSupport: { showSupport = true })
             } else {
                 // 보낼 선물은 없고 받을 코드만 넣을 수 있을 때
                 LeeoGiftRedeemView<HandsFreeMetronomeSpec>(gift: gift, onContactSupport: { showSupport = true })
@@ -365,7 +377,7 @@ struct GiftPage: View {
         .navigationBarTitleDisplayMode(.inline)
         .sheet(isPresented: $showSupport) {
             NavigationStack {
-                LeeoFeedbackView<HandsFreeMetronomeSpec>(initialType: .bug, extraInfo: gift.supportLines,
+                LeeoFeedbackView<HandsFreeMetronomeSpec>(initialType: .bug, extraInfo: gifts.flatMap(\.supportLines),
                                                          initialCategory: .purchase)
                     .toolbar {
                         ToolbarItem(placement: .confirmationAction) {

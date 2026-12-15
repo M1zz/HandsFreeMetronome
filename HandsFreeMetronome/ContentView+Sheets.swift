@@ -183,7 +183,9 @@ extension ContentView {
             proRows
             if let tipJar = pro.tipJar { TipRow(tipJar: tipJar) }
             // Pro 선물 보내기 · 받은 코드 넣기는 한 줄, 누르면 선물 화면(→ GiftPage)
-            if let gift = pro.gift { GiftRow(gift: gift, isPro: pro.isPro) }
+            if let gift = pro.gift, let last = pro.gifts.last {
+                GiftRow(gift: gift, last: last, gifts: pro.gifts, isPro: pro.isPro)
+            }
             // 산 사람은 되돌릴 구매가 없다. 나머지는 칸 끝에 복원을 둔다.
             if !pro.isPro { restoreRow }
         } header: {

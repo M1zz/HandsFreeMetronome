@@ -39,6 +39,13 @@ enum HandsFreeMetronomeSpec: LeeoAppSpec {
                 grantsProductID: ProStore.lifetimeID,
                 containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
                 sellsGifts: true),
+            // Pro 1년 선물: 받는 사람은 연 구독 1년을 받는다.
+            moreGifts: [LeeoGiftConfig(
+                productID: ProStore.yearlyGiftID,
+                grantsProductID: ProStore.yearlyID,
+                containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                sellsGifts: true,
+                term: .year)],
             // 개발자 응원하기(팁). 이미 Pro 를 가진 사람이 조금 더 내고 싶을 때. 기능을 열지 않는다.
             tipJar: LeeoTipJarConfig(productIDs: ProStore.tipIDs)))
 }
