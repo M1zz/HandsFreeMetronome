@@ -148,6 +148,7 @@ extension ContentView {
                 if NoteSignalDetector.isAvailable { noteSignalSection }
                 Section {
                     LeeoSupportSection<HandsFreeMetronomeSpec>(showFamily: false)
+                    LeeoShareAppLink<HandsFreeMetronomeSpec>()
                     // 앞으로 만들 기능 — 원본은 HandsFreeMetronomeRoadmap.swift
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     Button { reopenWhatsNew() } label: {
