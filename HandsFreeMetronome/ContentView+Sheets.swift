@@ -147,7 +147,7 @@ extension ContentView {
                 // Can be switched off remotely (→ NotMyTempoFlag.instrumentSignal).
                 if NoteSignalDetector.isAvailable { noteSignalSection }
                 Section {
-                    LeeoSupportSection<HandsFreeMetronomeSpec>()
+                    LeeoSupportSection<HandsFreeMetronomeSpec>(showFamily: false)
                     // 앞으로 만들 기능 — 원본은 HandsFreeMetronomeRoadmap.swift
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     Button { reopenWhatsNew() } label: {
