@@ -13,8 +13,12 @@
       · 피드백 → LeeoSupportSection ▸ LeeoFeedbackView. 사용자가 직접 쓴 글과
         버그 신고에 붙는 기기 상태(남은 저장 공간 등, 보내기 전에 화면에 보인다).
 
+      · 오디오 → VoiceController. 기기 안 음성 인식을 지원하지 않는 기기에서는 음성 명령 소리가
+        Apple 의 음성 인식(SFSpeechRecognizer)으로 가서 처리된다. 개발자는 소리를 받지 않고 앱도 저장하지 않는다.
+        (2026-12-18 신고에 넣음)
+
     수집하지 않는 것
-      · 마이크 소리·음성. 음성 명령은 기기(또는 Apple 음성 인식)에서 단어로만 쓰이고 저장·전송하지 않는다.
+      · 템포 감지 · 튜너가 듣는 소리(기기 안에서만 분석), 녹음 파일(만들지 않는다).
       · 메트로놈 설정·프리셋(기기에만 저장), 위치, 연락처, 광고 식별자. 추적(ATT) 없음.
 -->
 <plist version="1.0">
@@ -26,6 +30,19 @@
 
     <key>NSPrivacyCollectedDataTypes</key>
     <array>
+        <!-- 오디오: 음성 명령 소리. 기기 안 인식을 못 하는 기기에서만 Apple 음성 인식으로 간다. -->
+        <dict>
+            <key>NSPrivacyCollectedDataType</key>
+            <string>NSPrivacyCollectedDataTypeAudioData</string>
+            <key>NSPrivacyCollectedDataTypeLinked</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypeTracking</key>
+            <false/>
+            <key>NSPrivacyCollectedDataTypePurposes</key>
+            <array>
+                <string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string>
+            </array>
+        </dict>
         <!-- 제품 상호작용: 실행·주요 행동 이벤트 이름과 횟수. 익명 설치 ID 로만 묶인다. -->
         <dict>
             <key>NSPrivacyCollectedDataType</key>
