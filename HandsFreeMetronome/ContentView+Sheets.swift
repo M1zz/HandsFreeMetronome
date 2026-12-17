@@ -189,7 +189,7 @@ extension ContentView {
             // 산 사람은 되돌릴 구매가 없다. 나머지는 칸 끝에 복원을 둔다.
             if !pro.isPro { restoreRow }
         } header: {
-            Text("Plan & support")
+            Text(LeeoTipText.planSection)
         }
     }
 
