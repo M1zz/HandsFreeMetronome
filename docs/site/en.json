@@ -13,7 +13,7 @@
     "mic": "Talk to it",
     "micOn": "Listening. Try saying “faster”",
     "micNone": "This browser can't recognize speech. Tap a phrase instead.",
-    "note": "This web demo uses your browser's speech recognition. The app recognizes speech on your device."
+    "note": "This web demo uses your browser's speech recognition. The app uses Apple's speech recognition, on your device where supported."
   },
   "problem": {
     "title": "Ever lost the groove just to nudge the tempo?",
@@ -172,7 +172,7 @@
       },
       {
         "q": "Is my voice sent anywhere?",
-        "a": "No. Speech is recognized on your device and never recorded, stored or uploaded. The metronome, voice control and tuner all work offline."
+        "a": "The app never records or saves your voice, and the developer never receives it. Commands are recognized on your device when it supports that; on devices that don't, Apple's speech recognition processes the audio under Apple's privacy policy. The metronome and tuner work offline."
       },
       {
         "q": "How do I cancel the subscription?",

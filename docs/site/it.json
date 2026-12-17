@@ -13,7 +13,7 @@
     "mic": "Parlagli",
     "micOn": "In ascolto. Prova a dire “faster”",
     "micNone": "Questo browser non riconosce la voce. Tocca una delle frasi.",
-    "note": "Questa demo web usa il riconoscimento vocale del browser. L’app riconosce la voce direttamente sul dispositivo."
+    "note": "Questa demo web usa il riconoscimento vocale del browser. L’app usa quello di Apple, direttamente sul dispositivo quando è supportato."
   },
   "problem": {
     "title": "Hai mai perso il groove solo per ritoccare il tempo?",
@@ -172,7 +172,7 @@
       },
       {
         "q": "La mia voce viene inviata da qualche parte?",
-        "a": "No. La voce viene riconosciuta direttamente sul dispositivo e non viene mai registrata, salvata o inviata. Metronomo, controllo vocale e accordatore funzionano anche offline."
+        "a": "L’app non registra né salva mai la tua voce, e lo sviluppatore non la riceve mai. I comandi vengono riconosciuti sul dispositivo quando questo lo supporta; altrimenti il riconoscimento vocale di Apple elabora l’audio secondo l’informativa sulla privacy di Apple. Metronomo e accordatore funzionano anche offline."
       },
       {
         "q": "Come disdico l’abbonamento?",

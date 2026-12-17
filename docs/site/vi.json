@@ -13,7 +13,7 @@
     "mic": "Nói qua micrô",
     "micOn": "Đang nghe. Thử nói “faster” xem",
     "micNone": "Trình duyệt này không hỗ trợ nhận dạng giọng nói. Bạn hãy bấm nút để thử.",
-    "note": "Bản thử trên web dùng tính năng nhận dạng giọng nói của trình duyệt. Trong ứng dụng, giọng nói được nhận dạng ngay trên thiết bị."
+    "note": "Bản thử trên web dùng tính năng nhận dạng giọng nói của trình duyệt. Ứng dụng dùng tính năng nhận dạng giọng nói của Apple, ngay trên thiết bị nếu thiết bị hỗ trợ."
   },
   "problem": {
     "title": "Chỉ muốn chỉnh tốc độ một chút mà mất luôn cảm hứng?",
@@ -127,7 +127,7 @@
       },
       {
         "q": "Giọng nói của tôi có bị gửi đi đâu không?",
-        "a": "Không. Giọng nói được nhận dạng ngay trên thiết bị, không ghi âm, không lưu trữ, không gửi đi. Máy gõ nhịp, điều khiển bằng giọng nói và máy lên dây đều dùng được khi không có mạng."
+        "a": "Ứng dụng không bao giờ ghi âm hay lưu giọng nói của bạn, và nhà phát triển không bao giờ nhận được. Lệnh được nhận dạng ngay trên thiết bị nếu thiết bị hỗ trợ; nếu không, dịch vụ nhận dạng giọng nói của Apple xử lý âm thanh theo chính sách quyền riêng tư của Apple. Máy gõ nhịp và máy lên dây đều dùng được khi không có mạng."
       },
       {
         "q": "Hủy gói đăng ký thế nào?",

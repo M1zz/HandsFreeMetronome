@@ -13,7 +13,7 @@
     "mic": "Praat ertegen",
     "micOn": "Luistert. Zeg eens “faster”",
     "micNone": "Deze browser herkent geen spraak. Tik dan op een commando.",
-    "note": "Deze webdemo gebruikt de spraakherkenning van je browser. De app herkent spraak op je apparaat zelf."
+    "note": "Deze webdemo gebruikt de spraakherkenning van je browser. De app gebruikt die van Apple, op je apparaat zelf als het dat ondersteunt."
   },
   "problem": {
     "title": "Ooit de groove kwijtgeraakt alleen om het tempo bij te stellen?",
@@ -98,7 +98,7 @@
       {"q": "Het tempo is de helft of het dubbele.", "a": "Zeg `double` of `half` om het te corrigeren."},
       {"q": "Hoe gebruik ik de tuner?", "a": "Zeg `tune` of tik op de golfknop op de tempokaart. Speel een noot: komt de indicator in de groene zone, dan ben je zuiver. Zeg `close` om te sluiten."},
       {"q": "Ik gebruik al Spraakbediening van iOS.", "a": "Zet de eigen microfoon van de app uit en bedien hem met de namen van de knoppen. Elke knop heeft een VoiceOver-label."},
-      {"q": "Wordt mijn stem ergens naartoe gestuurd?", "a": "Nee. Spraak wordt op je apparaat herkend en nooit opgenomen, bewaard of verstuurd. De metronoom, spraakbediening en tuner werken ook zonder internet."},
+      {"q": "Wordt mijn stem ergens naartoe gestuurd?", "a": "De app neemt je stem nooit op en bewaart die niet, en de ontwikkelaar ontvangt die nooit. Commando’s worden op je apparaat herkend als het dat ondersteunt; anders verwerkt de spraakherkenning van Apple de audio, volgens het privacybeleid van Apple. De metronoom en de tuner werken ook zonder internet."},
       {"q": "Hoe zeg ik mijn abonnement op?", "a": "Via Instellingen > Apple Account > Abonnementen. Het jaarabonnement wordt automatisch verlengd, tenzij je het minstens 24 uur voor het einde van de periode opzegt. Levenslang betaal je één keer."}
     ]
   },

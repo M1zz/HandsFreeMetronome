@@ -13,7 +13,7 @@
     "mic": "Mluvit do mikrofonu",
     "micOn": "Poslouchám. Řekněte „faster“",
     "micNone": "Tento prohlížeč neumí rozpoznávat řeč. Klepněte na některou frázi.",
-    "note": "Webová ukázka používá rozpoznávání řeči v prohlížeči. Aplikace rozpoznává řeč přímo v zařízení."
+    "note": "Webová ukázka používá rozpoznávání řeči v prohlížeči. Aplikace používá rozpoznávání řeči od Applu – přímo v zařízení, pokud to zařízení podporuje."
   },
   "problem": {
     "title": "Ztratili jste groove jen kvůli malé změně tempa?",
@@ -127,7 +127,7 @@
       },
       {
         "q": "Posílá se můj hlas někam?",
-        "a": "Ne. Řeč se rozpoznává v zařízení a nikdy se nenahrává, neukládá ani neodesílá. Metronom, hlasové ovládání i ladička fungují bez internetu."
+        "a": "Aplikace váš hlas nikdy nenahrává ani neukládá a vývojář ho nikdy nedostane. Příkazy se rozpoznávají ve vašem zařízení, pokud to podporuje; jinak zvuk zpracovává rozpoznávání řeči od Applu podle zásad ochrany osobních údajů společnosti Apple. Metronom i ladička fungují bez internetu."
       },
       {
         "q": "Jak zrušit předplatné?",

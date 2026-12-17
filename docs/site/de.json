@@ -13,7 +13,7 @@
     "mic": "Mit dem Mikrofon sprechen",
     "micOn": "Hört zu. Sag mal „faster“",
     "micNone": "Dieser Browser erkennt keine Sprache. Tippe stattdessen auf einen Befehl.",
-    "note": "Diese Web-Demo nutzt die Spracherkennung deines Browsers. Die App erkennt Sprache direkt auf deinem Gerät."
+    "note": "Diese Web-Demo nutzt die Spracherkennung deines Browsers. Die App nutzt die Spracherkennung von Apple – auf deinem Gerät, wenn es das unterstützt."
   },
   "problem": {
     "title": "Schon mal den Groove verloren, nur um das Tempo anzupassen?",
@@ -98,7 +98,7 @@
       {"q": "Das Tempo ist halb oder doppelt so schnell.", "a": "Sag `double` oder `half`, um es zu korrigieren."},
       {"q": "Wie benutze ich das Stimmgerät?", "a": "Sag `tune` oder tippe auf die Wellenform-Taste auf der Tempo-Karte. Spiel einen Ton: Landet die Anzeige im grünen Bereich, bist du gestimmt. Mit `close` schließt du es wieder."},
       {"q": "Ich nutze schon die iOS-Sprachsteuerung.", "a": "Schalte das Mikrofon der App aus und steuere sie über die Namen der Tasten. Alle Bedienelemente haben VoiceOver-Beschriftungen."},
-      {"q": "Wird meine Stimme irgendwohin geschickt?", "a": "Nein. Sprache wird direkt auf deinem Gerät erkannt und weder aufgenommen noch gespeichert oder hochgeladen. Metronom, Sprachsteuerung und Stimmgerät funktionieren auch ohne Internet."},
+      {"q": "Wird meine Stimme irgendwohin geschickt?", "a": "Die App nimmt deine Stimme nie auf und speichert sie nicht, und der Entwickler erhält sie nie. Befehle werden auf deinem Gerät erkannt, wenn es das unterstützt; auf anderen Geräten verarbeitet die Spracherkennung von Apple den Ton gemäß der Datenschutzrichtlinie von Apple. Metronom und Stimmgerät funktionieren auch ohne Internet."},
       {"q": "Wie kündige ich das Abo?", "a": "Unter Einstellungen > Apple Account > Abonnements. Das Jahresabo verlängert sich automatisch, wenn du nicht spätestens 24 Stunden vor Ende des Zeitraums kündigst. Der Kauf auf Lebenszeit wird nur einmal berechnet."}
     ]
   },

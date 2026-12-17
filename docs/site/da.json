@@ -13,7 +13,7 @@
     "mic": "Tal til den",
     "micOn": "Lytter. Prøv at sige “faster”",
     "micNone": "Denne browser kan ikke genkende tale. Tryk på en kommando i stedet.",
-    "note": "Webdemoen bruger browserens talegenkendelse. Appen genkender tale direkte på din enhed."
+    "note": "Webdemoen bruger browserens talegenkendelse. Appen bruger Apples talegenkendelse, direkte på enheden, når den understøtter det."
   },
   "problem": {
     "title": "Har du mistet grooven bare for at justere tempoet?",
@@ -98,7 +98,7 @@
       {"q": "Tempoet blev det halve eller det dobbelte.", "a": "Sig `double` eller `half` for at rette det."},
       {"q": "Hvordan bruger jeg stemmeapparatet?", "a": "Sig `tune`, eller tryk på bølgeknappen på tempokortet. Spil en tone: Når indikatoren kommer ind i den grønne zone, er du stemt rent. Sig `close` for at lukke."},
       {"q": "Jeg bruger allerede Stemmestyring i iOS.", "a": "Slå appens egen mikrofon fra, og styr den med knappernes navne. Alle knapper har VoiceOver-etiketter."},
-      {"q": "Bliver min stemme sendt nogen steder hen?", "a": "Nej. Tale genkendes på din enhed og bliver aldrig optaget, gemt eller sendt videre. Metronomen, stemmestyringen og stemmeapparatet virker uden internet."},
+      {"q": "Bliver min stemme sendt nogen steder hen?", "a": "Appen optager eller gemmer aldrig din stemme, og udvikleren modtager den aldrig. Kommandoer genkendes på din enhed, når den understøtter det; ellers behandler Apples talegenkendelse lyden i henhold til Apples anonymitetspolitik. Metronomen og stemmeapparatet virker uden internet."},
       {"q": "Hvordan opsiger jeg abonnementet?", "a": "I Indstillinger > Apple-konto > Abonnementer. Det årlige abonnement fornyes automatisk, medmindre du opsiger det mindst 24 timer før periodens udløb. Køb for evigt betales én gang."}
     ]
   },

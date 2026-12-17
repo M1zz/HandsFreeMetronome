@@ -23,7 +23,7 @@ iPhone
 두 손은 악기에 두고, 템포는 말로 바꾸는 메트로놈입니다.  
 start라고 말하면 시작하고, faster라고 말하면 빨라집니다. 화면을 누를 필요가 없습니다.
 
-연주 중에 템포를 바꾸려고 손을 떼면 흐름이 끊깁니다. 낫마템포는 앱이 직접 마이크로 듣고 기기 안에서 음성을 알아듣기 때문에, iOS 음성 제어나 손쉬운 사용 설정을 켜지 않아도 바로 쓸 수 있습니다. 음성 명령은 영어 단어로 말합니다.
+연주 중에 템포를 바꾸려고 손을 떼면 흐름이 끊깁니다. 낫마템포는 앱이 직접 마이크로 듣고 명령을 알아듣기 때문에, iOS 음성 제어나 손쉬운 사용 설정을 켜지 않아도 바로 쓸 수 있습니다. 음성 명령은 영어 단어로 말합니다.
 
 #### iPad와 Apple Watch
 
@@ -74,7 +74,7 @@ start라고 말하면 시작하고, faster라고 말하면 빨라집니다. 화�
 A metronome you run with your voice, so your hands never leave the instrument.  
 Say "start" to begin, "faster" to speed up. No tapping, no stopping mid-phrase.
 
-The app listens through its own microphone and recognizes speech on your device, so it works right away. There is no need to turn on iOS Voice Control or any Accessibility setting.
+The app listens through its own microphone and understands your commands, so it works right away. There is no need to turn on iOS Voice Control or any Accessibility setting.
 
 #### ON IPAD AND APPLE WATCH
 
@@ -136,7 +136,7 @@ The app listens through its own microphone and recognizes speech on your device,
 
 A metronome you control entirely by voice while playing an instrument — no screen
 taps, and **no need to enable iOS system Voice Control or any Accessibility setting**.
-The app listens through its own microphone using on-device speech recognition.
+The app listens through its own microphone using Apple's speech recognition (on-device when the device supports it).
 
 ## Open & run
 1. Unzip, then open `HandsFreeMetronome.xcodeproj` in Xcode 16+.
@@ -180,7 +180,8 @@ hear where the beat is while playing all sixteen notes per measure.
   (no audio files needed); a high-priority dispatch timer keeps the beat. The timer
   ticks at the subdivision rate and picks one of three accent levels (measure
   downbeat / beat / subdivision) based on the position within the 4/4 measure.
-- `VoiceController` — SFSpeechRecognizer with `requiresOnDeviceRecognition = true`,
+- `VoiceController` — SFSpeechRecognizer, on-device when the device supports it
+  (`requiresOnDeviceRecognition = supportsOnDeviceRecognition`), Apple's server recognition otherwise;
   continuously re-listens so it keeps working between songs.
 - Audio session uses `.playAndRecord` + `.mixWithOthers` so the click and the mic
   coexist. Use earphones to keep the click out of the mic for best accuracy.

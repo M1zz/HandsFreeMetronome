@@ -13,7 +13,7 @@
     "mic": "Mikrofona söyleyin",
     "micOn": "Dinliyor. “faster” demeyi deneyin",
     "micNone": "Bu tarayıcı konuşma tanımıyor. Bunun yerine bir ifadeye dokunun.",
-    "note": "Bu web denemesi tarayıcınızın konuşma tanımasını kullanır. Uygulama konuşmayı cihazınızda tanır."
+    "note": "Bu web denemesi tarayıcınızın konuşma tanımasını kullanır. Uygulama ise Apple’ın konuşma tanımasını kullanır; cihazınız destekliyorsa tanıma cihazda yapılır."
   },
   "problem": {
     "title": "Tempoyu biraz değiştireyim derken akışı kaybettiniz mi?",
@@ -127,7 +127,7 @@
       },
       {
         "q": "Sesim bir yere gönderiliyor mu?",
-        "a": "Hayır. Konuşma cihazınızda tanınır; asla kaydedilmez, saklanmaz veya gönderilmez. Metronom, sesli denetim ve akort aleti internet olmadan çalışır."
+        "a": "Uygulama sesinizi asla kaydetmez ve saklamaz; geliştirici de sesinizi hiçbir zaman almaz. Komutlar, cihazınız destekliyorsa cihazda tanınır; desteklemeyen cihazlarda sesi Apple’ın konuşma tanıma hizmeti, Apple’ın gizlilik politikası kapsamında işler. Metronom ve akort aleti internet olmadan çalışır."
       },
       {
         "q": "Aboneliği nasıl iptal ederim?",

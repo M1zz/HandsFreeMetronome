@@ -27,7 +27,7 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 두 손은 악기에 두고, 템포는 말로 바꾸는 메트로놈입니다.
 start라고 말하면 시작하고, faster라고 말하면 빨라집니다. 화면을 누를 필요가 없습니다.
 
-연주 중에 템포를 바꾸려고 손을 떼면 흐름이 끊깁니다. 낫마템포는 앱이 직접 마이크로 듣고 기기 안에서 음성을 알아듣기 때문에, iOS 음성 제어나 손쉬운 사용 설정을 켜지 않아도 바로 쓸 수 있습니다. 음성 명령은 영어 단어로 말합니다.
+연주 중에 템포를 바꾸려고 손을 떼면 흐름이 끊깁니다. 낫마템포는 앱이 직접 마이크로 듣고 명령을 알아듣기 때문에, iOS 음성 제어나 손쉬운 사용 설정을 켜지 않아도 바로 쓸 수 있습니다. 음성 명령은 영어 단어로 말합니다.
 
 iPad와 Apple Watch
 iPad는 보면대 위에 세워 두세요. 1미터 밖에서도 박자와 템포가 크게 보이고, 악보 앱과 Split View로 나란히 띄워도 박이 그대로 보입니다. 블루투스 페이지 넘김 페달로 템포를 바꾸고 시작하거나 멈춥니다.
@@ -99,7 +99,7 @@ A metronome you control by voice. Say "start," "faster," or "tempo 120" while yo
 A metronome you run with your voice, so your hands never leave the instrument.
 Say "start" to begin, "faster" to speed up. No tapping, no stopping mid-phrase.
 
-The app listens through its own microphone and recognizes speech on your device, so it works right away. There is no need to turn on iOS Voice Control or any Accessibility setting.
+The app listens through its own microphone and understands your commands, so it works right away. There is no need to turn on iOS Voice Control or any Accessibility setting.
 
 ON IPAD AND APPLE WATCH
 On iPad, stand it on your music stand: the beat and tempo are big enough to read from a metre away, and the beat stays in view next to your score app in Split View. A Bluetooth page-turn pedal changes the tempo and starts or stops the click.
@@ -171,7 +171,7 @@ Not My Tempo: 声で操作するメトロノーム
 両手は楽器に置いたまま、テンポは声で変えるメトロノームです。
 「start」と言えば始まり、「faster」と言えば速くなります。画面に触れる必要はありません。
 
-演奏中にテンポを変えようと手を離すと、流れが止まってしまいます。Not My Tempoはアプリ自身のマイクで聞き取り、端末上で音声を認識するので、iOSの音声コントロールやアクセシビリティの設定をオンにしなくてもすぐに使えます。音声コマンドは英語で話します。
+演奏中にテンポを変えようと手を離すと、流れが止まってしまいます。Not My Tempoはアプリ自身がマイクで聞き取ってコマンドを認識するので、iOSの音声コントロールやアクセシビリティの設定をオンにしなくてもすぐに使えます。音声コマンドは英語で話します。
 
 iPadとApple Watch
 iPadは譜面台に立てて。1メートル離れても拍とテンポが大きく見え、楽譜アプリとSplit Viewで並べても拍が見えたままです。Bluetoothのページめくりペダルでテンポを変え、スタート・ストップもできます。
@@ -244,7 +244,7 @@ Beide Hände bleiben am Instrument. Sag auf Englisch „start“, „faster“ o
 Ein Metronom, das du mit deiner Stimme steuerst, damit deine Hände am Instrument bleiben.
 Sag „start“ zum Loslegen, „faster“ für mehr Tempo. Kein Antippen, kein Abbrechen mitten in der Phrase.
 
-Die App hört über ihr eigenes Mikrofon zu und erkennt Sprache direkt auf deinem Gerät, deshalb funktioniert sie sofort. Du musst weder die iOS-Sprachsteuerung noch andere Bedienungshilfen einschalten.
+Die App hört über ihr eigenes Mikrofon zu und versteht deine Befehle selbst, deshalb funktioniert sie sofort. Du musst weder die iOS-Sprachsteuerung noch andere Bedienungshilfen einschalten.
 
 AUF DEM IPAD UND DER APPLE WATCH
 Stell das iPad auf den Notenständer: Takt und Tempo sind so groß, dass du sie aus einem Meter liest, und der Takt bleibt neben deiner Noten-App in Split View sichtbar. Ein Bluetooth-Blätterpedal ändert das Tempo und startet oder stoppt den Klick.
@@ -322,7 +322,7 @@ Mantén las dos manos en el instrumento. Di “start”, “faster” o “tempo
 Un metrónomo que manejas con la voz, para que tus manos no se separen del instrumento.
 Di “start” para empezar y “faster” para acelerar. Sin tocar la pantalla, sin cortar la frase.
 
-La app escucha con su propio micrófono y reconoce la voz en el propio iPhone, así que funciona al momento. No hace falta activar Control por voz de iOS ni ningún ajuste de accesibilidad.
+La app escucha con su propio micrófono y entiende tus comandos por sí misma, así que funciona al momento. No hace falta activar Control por voz de iOS ni ningún ajuste de accesibilidad.
 
 EN IPAD Y APPLE WATCH
 En el iPad, ponlo en el atril: el pulso y el tempo se leen a un metro, y el pulso sigue a la vista junto a tu app de partituras en Split View. Un pedal Bluetooth de pasar página cambia el tempo e inicia o detiene el clic.
@@ -401,7 +401,7 @@ Tus dos manos se quedan en el instrumento. Di “start”, “faster” o “tem
 Un metrónomo que controlas con tu voz, para que tus manos nunca dejen el instrumento.
 Di “start” para arrancar y “faster” para subir la velocidad. Sin tocar el celular, sin cortar la frase.
 
-La app escucha con su propio micrófono y reconoce la voz directamente en tu iPhone, así que funciona de inmediato. No necesitas activar Control por voz de iOS ni ninguna opción de accesibilidad.
+La app escucha con su propio micrófono y entiende tus comandos por sí sola, así que funciona de inmediato. No necesitas activar Control por voz de iOS ni ninguna opción de accesibilidad.
 
 EN IPAD Y APPLE WATCH
 En el iPad, ponlo en el atril: el pulso y el tempo se leen a un metro, y el pulso sigue a la vista junto a tu app de partituras en Split View. Un pedal Bluetooth de pasar página cambia el tempo e inicia o detiene el clic.
@@ -480,7 +480,7 @@ Garde les deux mains sur ton instrument. Dis « start », « faster » ou «
 Un métronome qui t’obéit à la voix, pour que tes mains ne quittent jamais l’instrument.
 Dis « start » pour lancer, « faster » pour accélérer. Pas besoin de toucher l’écran ni de t’arrêter en pleine phrase.
 
-L’app écoute avec son propre micro et reconnaît ta voix directement sur l’appareil : elle marche tout de suite, sans activer le Contrôle vocal d’iOS ni aucun réglage d’accessibilité. Les commandes vocales se disent en anglais, avec quelques mots simples.
+L’app écoute avec son propre micro et comprend elle-même tes commandes : elle marche tout de suite, sans activer le Contrôle vocal d’iOS ni aucun réglage d’accessibilité. Les commandes vocales se disent en anglais, avec quelques mots simples.
 
 SUR IPAD ET APPLE WATCH
 Sur iPad, pose-le sur le pupitre : la pulsation et le tempo se lisent à un mètre, et la pulsation reste visible à côté de ton app de partitions en Split View. Une pédale tourne-page Bluetooth change le tempo et lance ou arrête le clic.
@@ -554,7 +554,7 @@ Not My Tempo: 语音节拍器
 用嘴控制的节拍器，双手始终留在乐器上。
 说“start”开始，说“faster”加快。不用点屏幕，也不用停下正在弹的乐句。
 
-演奏途中想改速度，手一离开乐器，节奏就断了。Not My Tempo 用自己的麦克风聆听，在设备上完成语音识别，打开就能用，无需开启 iOS 语音控制或任何辅助功能设置。语音指令需用英文单词说出。
+演奏途中想改速度，手一离开乐器，节奏就断了。Not My Tempo 用自己的麦克风聆听并识别你的指令，打开就能用，无需开启 iOS 语音控制或任何辅助功能设置。语音指令需用英文单词说出。
 
 iPad 与 Apple Watch
 iPad 立在谱架上，一米外也能看清节拍和速度；与乐谱 App 分屏并排时，节拍依然看得见。用蓝牙翻页踏板就能调速、开始或停止。
@@ -629,7 +629,7 @@ Not My Tempo: 語音節拍器
 用嘴巴控制的節拍器，雙手始終留在樂器上。
 說「start」開始，說「faster」加快。不用點螢幕，也不必停下正在彈的樂句。
 
-演奏到一半想改速度，手一離開樂器，節奏就斷了。Not My Tempo 使用自己的麥克風聆聽，並在裝置上完成語音辨識，開啟就能用，不需要開啟 iOS 語音控制或任何輔助使用設定。語音指令需用英文單字說出。
+演奏到一半想改速度，手一離開樂器，節奏就斷了。Not My Tempo 使用自己的麥克風聆聽並辨識你的指令，開啟就能用，不需要開啟 iOS 語音控制或任何輔助使用設定。語音指令需用英文單字說出。
 
 iPad 與 Apple Watch
 iPad 立在譜架上，一公尺外也能看清節拍和速度；與樂譜 App 分割畫面並排時，節拍依然看得見。用藍牙翻頁踏板就能調速、開始或停止。
@@ -704,7 +704,7 @@ Tieni le mani sullo strumento. Dì “start”, “faster” o “tempo 120” e
 Un metronomo che controlli con la voce, così le mani non lasciano mai lo strumento.
 Dì “start” per partire, “faster” per accelerare. Niente tocchi, niente interruzioni a metà frase.
 
-Cambiare tempo mentre suoni di solito significa staccare le mani dallo strumento e perdere il filo. Not My Tempo ascolta con il proprio microfono e riconosce la voce direttamente sul dispositivo, quindi funziona subito, senza attivare il Controllo vocale di iOS né alcuna impostazione di accessibilità. I comandi si dicono con parole inglesi.
+Cambiare tempo mentre suoni di solito significa staccare le mani dallo strumento e perdere il filo. Not My Tempo ascolta con il proprio microfono e riconosce da solo i tuoi comandi, quindi funziona subito, senza attivare il Controllo vocale di iOS né alcuna impostazione di accessibilità. I comandi si dicono con parole inglesi.
 
 SU IPAD E APPLE WATCH
 Su iPad, mettilo sul leggio: battito e tempo si leggono a un metro, e il battito resta visibile accanto alla tua app di spartiti in Split View. Un pedale voltapagina Bluetooth cambia il tempo e avvia o ferma il clic.
@@ -779,7 +779,7 @@ A metronome you control by voice. Say "start," "faster," or "tempo 120" while yo
 A metronome you run with your voice, so your hands never leave the instrument.
 Say "start" to begin, "faster" to speed up. No tapping, no stopping mid-phrase.
 
-The app listens through its own microphone and recognises speech on your device, so it works right away. There is no need to turn on iOS Voice Control or any Accessibility setting.
+The app listens through its own microphone and understands your commands, so it works right away. There is no need to turn on iOS Voice Control or any Accessibility setting.
 
 ON IPAD AND APPLE WATCH
 On iPad, stand it on your music stand: the beat and tempo are big enough to read from a metre away, and the beat stays in view next to your score app in Split View. A Bluetooth page-turn pedal changes the tempo and starts or stops the click.
@@ -851,7 +851,7 @@ bpm,тюнер,тренировка,гитара,пианино,барабаны
 Метроном, которым вы управляете голосом, — руки не отрываются от инструмента.
 Скажите «start», чтобы начать, и «faster», чтобы ускориться. Никаких нажатий и остановок посреди фразы.
 
-Менять темп во время игры обычно значит отпускать инструмент и терять нить. Not My Tempo слушает через собственный микрофон и распознаёт речь прямо на устройстве, поэтому работает сразу — без «Управления голосом» iOS и настроек универсального доступа. Команды произносятся английскими словами.
+Менять темп во время игры обычно значит отпускать инструмент и терять нить. Not My Tempo слушает через собственный микрофон и сам распознаёт ваши команды, поэтому работает сразу — без «Управления голосом» iOS и настроек универсального доступа. Команды произносятся английскими словами.
 
 НА IPAD И APPLE WATCH
 Поставьте iPad на пюпитр: доли и темп видны с метра, а рядом с приложением для нот в Split View доли остаются на виду. Bluetooth-педаль перелистывания меняет темп, запускает и останавливает метроном.
@@ -926,7 +926,7 @@ Houd je handen op je instrument. Zeg “start”, “faster” of “tempo 120�
 Een metronoom die je met je stem bedient, zodat je handen op je instrument blijven.
 Zeg “start” om te beginnen, “faster” om te versnellen. Geen getik, nooit meer stoppen midden in een frase.
 
-Het tempo aanpassen terwijl je speelt betekent meestal je instrument loslaten en de draad kwijtraken. Not My Tempo luistert via zijn eigen microfoon en herkent spraak op je apparaat, dus het werkt meteen, zonder Spraakbediening van iOS of een toegankelijkheidsinstelling aan te zetten. De commando’s zijn Engelse woorden.
+Het tempo aanpassen terwijl je speelt betekent meestal je instrument loslaten en de draad kwijtraken. Not My Tempo luistert via zijn eigen microfoon en herkent zelf je commando’s, dus het werkt meteen, zonder Spraakbediening van iOS of een toegankelijkheidsinstelling aan te zetten. De commando’s zijn Engelse woorden.
 
 OP IPAD EN APPLE WATCH
 Zet je iPad op de muziekstandaard: tel en tempo zijn op een meter afstand te lezen, en de tel blijft zichtbaar naast je bladmuziekapp in Split View. Een bluetooth-bladeromslagpedaal wijzigt het tempo en start of stopt de klik.
@@ -1001,7 +1001,7 @@ Ręce zostają na instrumencie. Powiedz „start”, „faster” lub „tempo 1
 Metronom, którym sterujesz głosem, więc ręce nigdy nie opuszczają instrumentu.
 Powiedz „start”, aby zacząć, i „faster”, aby przyspieszyć. Bez stukania, bez przerywania frazy.
 
-Zmiana tempa w trakcie gry zwykle oznacza oderwanie rąk od instrumentu i zgubienie wątku. Not My Tempo słucha przez własny mikrofon i rozpoznaje mowę na urządzeniu, więc działa od razu — bez włączania Sterowania głosowego iOS ani ustawień dostępności. Polecenia wypowiada się po angielsku.
+Zmiana tempa w trakcie gry zwykle oznacza oderwanie rąk od instrumentu i zgubienie wątku. Not My Tempo słucha przez własny mikrofon i sam rozpoznaje Twoje polecenia, więc działa od razu — bez włączania Sterowania głosowego iOS ani ustawień dostępności. Polecenia wypowiada się po angielsku.
 
 NA IPADZIE I APPLE WATCH
 Postaw iPada na pulpicie: puls i tempo przeczytasz z metra, a puls zostaje widoczny obok aplikacji z nutami w Split View. Pedał Bluetooth do przewracania stron zmienia tempo oraz uruchamia i zatrzymuje klik.
@@ -1076,7 +1076,7 @@ Elleriniz enstrümanınızda kalsın. “start”, “faster” veya “tempo 12
 Sesinizle yönettiğiniz bir metronom; elleriniz enstrümanınızdan hiç ayrılmaz.
 Başlamak için “start”, hızlanmak için “faster” deyin. Dokunmak yok, cümlenin ortasında durmak yok.
 
-Çalarken temposu değiştirmek genellikle elinizi enstrümandan çekip akışı kaybetmek demektir. Not My Tempo kendi mikrofonuyla dinler ve konuşmayı cihazınızda tanır; bu yüzden iOS Sesle Denetim’i veya herhangi bir erişilebilirlik ayarını açmadan hemen çalışır. Komutlar İngilizce sözcüklerle söylenir.
+Çalarken temposu değiştirmek genellikle elinizi enstrümandan çekip akışı kaybetmek demektir. Not My Tempo kendi mikrofonuyla dinler ve komutlarınızı kendisi tanır; bu yüzden iOS Sesle Denetim’i veya herhangi bir erişilebilirlik ayarını açmadan hemen çalışır. Komutlar İngilizce sözcüklerle söylenir.
 
 IPAD VE APPLE WATCH'TA
 iPad'i nota sehpasına koyun: vuruş ve tempo bir metre öteden okunur, nota uygulamanızla Split View'da yan yana açtığınızda da vuruş görünür kalır. Bluetooth sayfa çevirme pedalı tempoyu değiştirir, tıklamayı başlatır ya da durdurur.
@@ -1151,7 +1151,7 @@ Ha händerna kvar på instrumentet. Säg ”start”, ”faster” eller ”temp
 En metronom du styr med rösten, så att händerna aldrig lämnar instrumentet.
 Säg ”start” för att börja och ”faster” för att öka farten. Inga tryck, inga avbrott mitt i frasen.
 
-Att ändra tempot medan du spelar betyder oftast att släppa instrumentet och tappa tråden. Not My Tempo lyssnar med sin egen mikrofon och känner igen tal på din enhet, så den fungerar direkt – utan att du behöver slå på röststyrning i iOS eller någon tillgänglighetsinställning. Kommandona säger du på engelska.
+Att ändra tempot medan du spelar betyder oftast att släppa instrumentet och tappa tråden. Not My Tempo lyssnar med sin egen mikrofon och känner själv igen dina kommandon, så den fungerar direkt – utan att du behöver slå på röststyrning i iOS eller någon tillgänglighetsinställning. Kommandona säger du på engelska.
 
 PÅ IPAD OCH APPLE WATCH
 Ställ iPad på notstället: slag och tempo syns på en meters håll, och slaget syns kvar bredvid notappen i Split View. En Bluetooth-bladvändarpedal ändrar tempot och startar eller stoppar klicket.
@@ -1226,7 +1226,7 @@ Hold hænderne på instrumentet. Sig “start”, “faster” eller “tempo 12
 En metronom, du styrer med stemmen, så hænderne aldrig forlader instrumentet.
 Sig “start” for at begynde og “faster” for at speede op. Ingen tryk, ingen afbrydelser midt i frasen.
 
-At ændre tempoet, mens du spiller, betyder som regel at slippe instrumentet og miste tråden. Not My Tempo lytter med sin egen mikrofon og genkender tale på din enhed, så den virker med det samme – uden at du skal slå Stemmestyring i iOS eller en tilgængelighedsindstilling til. Kommandoerne siger du på engelsk.
+At ændre tempoet, mens du spiller, betyder som regel at slippe instrumentet og miste tråden. Not My Tempo lytter med sin egen mikrofon og genkender selv dine kommandoer, så den virker med det samme – uden at du skal slå Stemmestyring i iOS eller en tilgængelighedsindstilling til. Kommandoerne siger du på engelsk.
 
 PÅ IPAD OG APPLE WATCH
 Stil iPad på nodestativet: slag og tempo kan læses på en meters afstand, og slaget bliver ved med at være synligt ved siden af din node-app i Split View. En Bluetooth-bladvenderpedal skifter tempo og starter eller stopper klikket.
@@ -1301,7 +1301,7 @@ Ha hendene på instrumentet. Si «start», «faster» eller «tempo 120», så f
 En metronom du styrer med stemmen, slik at hendene aldri forlater instrumentet.
 Si «start» for å begynne og «faster» for å øke farten. Ingen trykking, ingen stopp midt i frasen.
 
-Å endre tempoet mens du spiller betyr vanligvis å slippe instrumentet og miste tråden. Not My Tempo lytter med sin egen mikrofon og gjenkjenner tale på enheten din, så den fungerer med en gang – uten at du må slå på Stemmestyring i iOS eller en tilgjengelighetsinnstilling. Kommandoene sier du på engelsk.
+Å endre tempoet mens du spiller betyr vanligvis å slippe instrumentet og miste tråden. Not My Tempo lytter med sin egen mikrofon og gjenkjenner selv kommandoene dine, så den fungerer med en gang – uten at du må slå på Stemmestyring i iOS eller en tilgjengelighetsinnstilling. Kommandoene sier du på engelsk.
 
 PÅ IPAD OG APPLE WATCH
 Sett iPad på notestativet: slag og tempo kan leses på en meters avstand, og slaget er synlig ved siden av note-appen i Split View. En Bluetooth-bladvenderpedal endrer tempoet og starter eller stopper klikket.
@@ -1376,7 +1376,7 @@ Pidä kädet soittimella. Sano ”start”, ”faster” tai ”tempo 120”, ni
 Metronomi, jota ohjaat äänellä, joten kätesi pysyvät soittimella.
 Sano ”start” aloittaaksesi ja ”faster” kiihdyttääksesi. Ei napauttelua, ei pysähtelyä kesken fraasin.
 
-Tempon vaihtaminen soiton aikana tarkoittaa yleensä käsien irrottamista soittimesta ja langan kadottamista. Not My Tempo kuuntelee omalla mikrofonillaan ja tunnistaa puheen laitteellasi, joten se toimii heti – iOS:n Ääniohjausta tai mitään saavutettavuusasetusta ei tarvitse ottaa käyttöön. Komennot sanotaan englanniksi.
+Tempon vaihtaminen soiton aikana tarkoittaa yleensä käsien irrottamista soittimesta ja langan kadottamista. Not My Tempo kuuntelee omalla mikrofonillaan ja tunnistaa komentosi itse, joten se toimii heti – iOS:n Ääniohjausta tai mitään saavutettavuusasetusta ei tarvitse ottaa käyttöön. Komennot sanotaan englanniksi.
 
 IPADILLA JA APPLE WATCHILLA
 Nosta iPad nuottitelineelle: syke ja tempo näkyvät metrin päähän, ja syke pysyy näkyvissä nuottisovelluksen vieressä Split Viewssä. Bluetooth-sivunkääntöpoljin vaihtaa tempoa ja käynnistää tai pysäyttää naksutuksen.
@@ -1451,7 +1451,7 @@ Ruce nechte na nástroji. Řekněte „start“, „faster“ nebo „tempo 120�
 Metronom, který ovládáte hlasem, takže ruce nikdy neopustí nástroj.
 Řekněte „start“ a začnete, „faster“ a zrychlíte. Žádné klepání, žádné přerušování uprostřed fráze.
 
-Změna tempa za hraní obvykle znamená pustit nástroj a ztratit nit. Not My Tempo poslouchá vlastním mikrofonem a řeč rozpoznává přímo ve vašem zařízení, takže funguje hned – bez zapínání Ovládání hlasem v iOS či nastavení zpřístupnění. Příkazy se říkají anglicky.
+Změna tempa za hraní obvykle znamená pustit nástroj a ztratit nit. Not My Tempo poslouchá vlastním mikrofonem a vašim příkazům rozumí rovnou, takže funguje hned – bez zapínání Ovládání hlasem v iOS či nastavení zpřístupnění. Příkazy se říkají anglicky.
 
 NA IPADU A APPLE WATCH
 Postavte iPad na notový stojan: dobu i tempo přečtete z metru a doba zůstane vidět i vedle aplikace s notami ve Split View. Bluetooth pedál pro otáčení stránek mění tempo a spouští či zastavuje klikání.
@@ -1526,7 +1526,7 @@ Biarkan kedua tangan tetap di instrumen. Ucapkan “start”, “faster”, atau
 Metronom yang kamu kendalikan dengan suara, jadi tanganmu tidak perlu lepas dari instrumen.
 Ucapkan “start” untuk memulai, “faster” untuk mempercepat. Tanpa mengetuk, tanpa berhenti di tengah frase.
 
-Mengubah tempo saat bermain biasanya berarti melepas instrumen dan kehilangan alur. Not My Tempo mendengarkan lewat mikrofonnya sendiri dan mengenali ucapan langsung di perangkatmu, jadi langsung berfungsi — tanpa perlu menyalakan Kontrol Suara iOS atau pengaturan aksesibilitas apa pun. Perintah diucapkan dalam kata bahasa Inggris.
+Mengubah tempo saat bermain biasanya berarti melepas instrumen dan kehilangan alur. Not My Tempo mendengarkan lewat mikrofonnya sendiri dan mengenali sendiri perintahmu, jadi langsung berfungsi — tanpa perlu menyalakan Kontrol Suara iOS atau pengaturan aksesibilitas apa pun. Perintah diucapkan dalam kata bahasa Inggris.
 
 DI IPAD DAN APPLE WATCH
 Taruh iPad di stand partitur: ketukan dan tempo terbaca dari jarak satu meter, dan ketukan tetap terlihat di samping app partiturmu dalam Split View. Pedal pembalik halaman Bluetooth mengubah tempo serta memulai atau menghentikan klik.
@@ -1601,7 +1601,7 @@ Giữ hai tay trên nhạc cụ. Nói “start”, “faster” hoặc “tempo 
 Máy gõ nhịp bạn điều khiển bằng giọng nói, để đôi tay không bao giờ rời nhạc cụ.
 Nói “start” để bắt đầu, “faster” để nhanh hơn. Không cần chạm, không phải dừng giữa câu nhạc.
 
-Đổi tốc độ khi đang chơi thường nghĩa là phải rời tay khỏi nhạc cụ và mất mạch. Not My Tempo nghe bằng micrô riêng và nhận dạng giọng nói ngay trên thiết bị, nên dùng được ngay — không cần bật Điều khiển bằng giọng nói của iOS hay bất kỳ cài đặt trợ năng nào. Các lệnh được nói bằng từ tiếng Anh.
+Đổi tốc độ khi đang chơi thường nghĩa là phải rời tay khỏi nhạc cụ và mất mạch. Not My Tempo nghe bằng micrô riêng và tự nhận ra lệnh của bạn, nên dùng được ngay — không cần bật Điều khiển bằng giọng nói của iOS hay bất kỳ cài đặt trợ năng nào. Các lệnh được nói bằng từ tiếng Anh.
 
 TRÊN IPAD VÀ APPLE WATCH
 Đặt iPad lên giá nhạc: nhịp và tốc độ đọc được từ xa một mét, và nhịp vẫn hiện bên cạnh ứng dụng bản nhạc khi dùng Split View. Bàn đạp lật trang Bluetooth đổi tốc độ, bắt đầu hoặc dừng tiếng gõ.
@@ -1676,7 +1676,7 @@ bpm,κουρδιστήρι,εξάσκηση,κιθάρα,πιάνο,ντραμς
 Ένας μετρονόμος που ελέγχετε με τη φωνή σας, ώστε τα χέρια σας να μη φεύγουν ποτέ από το όργανο.
 Πείτε «start» για να ξεκινήσετε, «faster» για να επιταχύνετε. Χωρίς πατήματα, χωρίς διακοπές στη μέση της φράσης.
 
-Η αλλαγή ταχύτητας ενώ παίζετε συνήθως σημαίνει ότι αφήνετε το όργανο και χάνετε το νήμα. Το Not My Tempo ακούει από το δικό του μικρόφωνο και αναγνωρίζει την ομιλία στη συσκευή σας, οπότε λειτουργεί αμέσως — χωρίς να χρειάζεται να ενεργοποιήσετε τον Έλεγχο φωνής του iOS ή κάποια ρύθμιση προσβασιμότητας. Οι εντολές λέγονται στα αγγλικά.
+Η αλλαγή ταχύτητας ενώ παίζετε συνήθως σημαίνει ότι αφήνετε το όργανο και χάνετε το νήμα. Το Not My Tempo ακούει από το δικό του μικρόφωνο και αναγνωρίζει μόνο του τις εντολές σας, οπότε λειτουργεί αμέσως — χωρίς να χρειάζεται να ενεργοποιήσετε τον Έλεγχο φωνής του iOS ή κάποια ρύθμιση προσβασιμότητας. Οι εντολές λέγονται στα αγγλικά.
 
 ΣΤΟ IPAD ΚΑΙ ΣΤΟ APPLE WATCH
 Στήστε το iPad στο αναλόγιο: ο παλμός και η ταχύτητα διαβάζονται από ένα μέτρο, και ο παλμός μένει ορατός δίπλα στην εφαρμογή παρτιτούρας σε Split View. Ένα πεντάλ γυρίσματος σελίδας Bluetooth αλλάζει την ταχύτητα και ξεκινά ή σταματά τον χτύπο.
@@ -1751,7 +1751,7 @@ bpm,เครื่องตั้งสาย,ซ้อม,กีตาร์,�
 เมโทรนอมที่ควบคุมด้วยเสียง มือจึงไม่ต้องละจากเครื่องดนตรี
 พูดว่า “start” เพื่อเริ่ม “faster” เพื่อเร่งความเร็ว ไม่ต้องแตะ ไม่ต้องหยุดกลางวลีเพลง
 
-การเปลี่ยนความเร็วระหว่างเล่นมักหมายถึงต้องละมือจากเครื่องดนตรีและเสียสมาธิ Not My Tempo ฟังผ่านไมค์ของตัวเองและรู้จำเสียงพูดบนอุปกรณ์ของคุณ จึงใช้ได้ทันที โดยไม่ต้องเปิดการควบคุมด้วยเสียงของ iOS หรือการตั้งค่าการช่วยการเข้าถึงใด ๆ คำสั่งใช้คำภาษาอังกฤษ
+การเปลี่ยนความเร็วระหว่างเล่นมักหมายถึงต้องละมือจากเครื่องดนตรีและเสียสมาธิ Not My Tempo ฟังผ่านไมค์ของตัวเองและเข้าใจคำสั่งของคุณได้เอง จึงใช้ได้ทันที โดยไม่ต้องเปิดการควบคุมด้วยเสียงของ iOS หรือการตั้งค่าการช่วยการเข้าถึงใด ๆ คำสั่งใช้คำภาษาอังกฤษ
 
 บน iPad และ Apple Watch
 ตั้ง iPad บนแท่นวางโน้ต จังหวะและความเร็วตัวใหญ่ อ่านได้จากระยะหนึ่งเมตร และยังเห็นจังหวะอยู่ข้างแอปโน้ตเพลงใน Split View แป้นเหยียบพลิกหน้าแบบบลูทูธใช้เปลี่ยนความเร็ว เริ่มหรือหยุดเสียงคลิกได้
@@ -1826,7 +1826,7 @@ Suas duas mãos ficam no instrumento. Diga “start”, “faster” ou “tempo
 Um metrônomo que você comanda pela voz, sem tirar as mãos do instrumento.
 Diga “start” para começar e “faster” para acelerar. Nada de parar no meio da frase para mexer no celular.
 
-O app escuta pelo próprio microfone e reconhece a fala no seu aparelho, então funciona na hora. Não precisa ativar o Controle por Voz do iOS nem nenhum ajuste de Acessibilidade.
+O app escuta pelo próprio microfone e entende seus comandos sozinho, então funciona na hora. Não precisa ativar o Controle por Voz do iOS nem nenhum ajuste de Acessibilidade.
 
 NO IPAD E NO APPLE WATCH
 No iPad, coloque-o na estante de partitura: pulsação e andamento são lidos a um metro, e a pulsação continua à vista ao lado do seu app de partituras no Split View. Um pedal Bluetooth de virar página muda o andamento e inicia ou para o clique.

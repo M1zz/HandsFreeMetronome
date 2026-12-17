@@ -13,7 +13,7 @@
     "mic": "Falar com ele",
     "micOn": "Ouvindo. Tente dizer “faster”",
     "micNone": "Este navegador não reconhece fala. Toque em uma das frases.",
-    "note": "Esta demonstração na web usa o reconhecimento de fala do navegador. O app reconhece a fala no próprio aparelho."
+    "note": "Esta demonstração na web usa o reconhecimento de fala do navegador. O app usa o reconhecimento de fala da Apple, no próprio aparelho quando há suporte."
   },
   "problem": {
     "title": "Já perdeu o groove só para mexer no andamento?",
@@ -172,7 +172,7 @@
       },
       {
         "q": "Minha voz é enviada para algum lugar?",
-        "a": "Não. A fala é reconhecida no próprio aparelho e nunca é gravada, armazenada nem enviada. O metrônomo, o controle por voz e o afinador funcionam sem internet."
+        "a": "O app nunca grava nem salva sua voz, e o desenvolvedor nunca a recebe. Os comandos são reconhecidos no próprio aparelho quando ele tem suporte; nos demais, o reconhecimento de fala da Apple processa o áudio de acordo com a política de privacidade da Apple. O metrônomo e o afinador funcionam sem internet."
       },
       {
         "q": "Como cancelo a assinatura?",

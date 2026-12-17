@@ -13,7 +13,7 @@
     "mic": "Coba lewat mikrofon",
     "micOn": "Mendengarkan. Coba ucapkan “faster”",
     "micNone": "Browser ini tidak mendukung pengenalan suara. Ketuk tombolnya saja.",
-    "note": "Demo web ini memakai pengenalan suara dari browser. Di aplikasi, ucapan dikenali langsung di perangkatmu."
+    "note": "Demo web ini memakai pengenalan suara dari browser. Aplikasi memakai pengenalan ucapan Apple, langsung di perangkatmu jika didukung."
   },
   "problem": {
     "title": "Pernah kehilangan rasa permainan cuma gara-gara mau ubah tempo?",
@@ -127,7 +127,7 @@
       },
       {
         "q": "Apakah suara saya dikirim ke suatu tempat?",
-        "a": "Tidak. Ucapan dikenali di perangkatmu dan tidak pernah direkam, disimpan, atau diunggah. Metronom, kontrol suara, dan tuner tetap berfungsi tanpa internet."
+        "a": "Aplikasi tidak pernah merekam atau menyimpan suaramu, dan pengembang tidak pernah menerimanya. Perintah dikenali di perangkatmu jika didukung; jika tidak, pengenalan ucapan Apple memproses audionya sesuai kebijakan privasi Apple. Metronom dan tuner tetap berfungsi tanpa internet."
       },
       {
         "q": "Bagaimana cara membatalkan langganan?",

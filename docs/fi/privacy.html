@@ -63,23 +63,22 @@
     </nav>
 
     <h1>Tietosuojakäytäntö</h1>
-    <p class="sub">Not My Tempo · Päivitetty viimeksi: 15. lokakuuta 2026</p>
+    <p class="sub">Not My Tempo · Päivitetty viimeksi: 18. joulukuuta 2026</p>
 
     <div class="card">
       <p><strong>Not My Tempo ei kerää henkilötietoja.</strong>
          Ei tilejä, ei seurantaa, ei mainoksia eikä kolmannen osapuolen SDK:ita.
          Sovellus lähettää nimettömiä käyttötilastoja (esimerkiksi kuinka moni laite sitä käyttää)
          ja kaatumisraportteja, jotka voit poistaa käytöstä. Muuta ei poistu laitteeltasi,
-         ellet itse lähetä meille palautetta tai osta Proa Applen kautta.</p>
+         ellet itse lähetä meille palautetta tai osta Proa Applen kautta.
+         Ainoa poikkeus ovat äänikomennot laitteilla, jotka eivät tue laitteella tapahtuvaa puheentunnistusta; tästä kerrotaan alempana.</p>
     </div>
 
     <h2>Mikrofoni ja puhe</h2>
     <p>Sovellus käyttää laitteen mikrofonia kolmeen asiaan: äänikomentojen tunnistamiseen, lähellä soivan musiikin tempon tunnistamiseen ja kromaattiseen vireenmittaajaan.</p>
     <ul>
-      <li>Puheentunnistus tapahtuu <strong>laitteella</strong>
-          (<em>requiresOnDeviceRecognition</em>). Ääni käsitellään paikallisesti, eikä sitä
-          lähetetä Applelle eikä meille.</li>
-      <li>Ääntä analysoidaan vain reaaliajassa, eikä sitä <strong>koskaan nauhoiteta, tallenneta tai ladata</strong>.</li>
+      <li>Äänikomennot tunnistetaan <strong>laitteella</strong>, jos laite tukee sitä. Muilla laitteilla komentojesi äänen käsittelee <strong>Applen puheentunnistus</strong> <a href="https://www.apple.com/legal/privacy/">Applen tietosuojakäytännön</a> mukaisesti.</li>
+      <li>Tempon tunnistus ja vireenmittaaja analysoivat ääntä laitteella reaaliajassa. Sovellus <strong>ei koskaan nauhoita tai tallenna ääntä</strong>, eikä kehittäjä saa sitä koskaan.</li>
     </ul>
 
     <h2>Nimettömät käyttötilastot</h2>

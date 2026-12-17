@@ -1,4 +1,4 @@
 "CFBundleDisplayName" = "Not My Tempo";
 "CFBundleName" = "Not My Tempo";
 "NSMicrophoneUsageDescription" = "Metronom sesli komutlarınızı (“start” ve “faster” gibi) dinler ve yakınlarda çaldığınız müziğin temposunu algılayabilir; böylece ekrana dokunmadan yönetirsiniz.";
-"NSSpeechRecognitionUsageDescription" = "Konuşma tanıma, eller serbest sesli komutları anlamak için kullanılır. Tanıma doğrudan cihazınızda gerçekleşir.";
+"NSSpeechRecognitionUsageDescription" = "Konuşma tanıma, eller serbest sesli komutları anlamak için kullanılır. Cihazınız destekliyorsa tanıma cihazda yapılır; desteklemiyorsa Apple’ın konuşma tanıma hizmeti devreye girer.";

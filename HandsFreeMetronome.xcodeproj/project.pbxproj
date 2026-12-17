@@ -922,7 +922,7 @@
 				INFOPLIST_FILE = HandsFreeMetronome/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Not My Tempo";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This metronome listens for your voice commands (like \"start\" and \"faster\") and can detect the tempo of music you play nearby, so you can control it without touching the screen.";
-				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speech recognition is used to understand hands-free voice commands. Recognition runs on-device.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speech recognition is used to understand hands-free voice commands. It runs on your device when supported; otherwise Apple processes the audio.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
@@ -956,7 +956,7 @@
 				INFOPLIST_FILE = HandsFreeMetronome/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Not My Tempo";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This metronome listens for your voice commands (like \"start\" and \"faster\") and can detect the tempo of music you play nearby, so you can control it without touching the screen.";
-				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speech recognition is used to understand hands-free voice commands. Recognition runs on-device.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speech recognition is used to understand hands-free voice commands. It runs on your device when supported; otherwise Apple processes the audio.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;

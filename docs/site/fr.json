@@ -13,7 +13,7 @@
     "mic": "Lui parler",
     "micOn": "À l’écoute. Essaie de dire « faster »",
     "micNone": "Ce navigateur ne reconnaît pas la voix. Touche plutôt une phrase.",
-    "note": "Cette démo web utilise la reconnaissance vocale du navigateur. L’app, elle, reconnaît ta voix directement sur l’appareil."
+    "note": "Cette démo web utilise la reconnaissance vocale du navigateur. L’app, elle, utilise celle d’Apple, directement sur l’appareil quand il le permet."
   },
   "problem": {
     "title": "Déjà perdu le groove juste pour retoucher le tempo ?",
@@ -172,7 +172,7 @@
       },
       {
         "q": "Ma voix est-elle envoyée quelque part ?",
-        "a": "Non. La voix est reconnue directement sur l’appareil, sans jamais être enregistrée, stockée ni envoyée. Le métronome, la commande vocale et l’accordeur fonctionnent hors connexion."
+        "a": "L’app n’enregistre et ne conserve jamais ta voix, et le développeur ne la reçoit jamais. Les commandes sont reconnues sur l’appareil quand il le permet ; sinon, la reconnaissance vocale d’Apple traite le son, conformément à la politique de confidentialité d’Apple. Le métronome et l’accordeur fonctionnent hors connexion."
       },
       {
         "q": "Comment résilier l’abonnement ?",

@@ -13,7 +13,7 @@
     "mic": "Powiedz do mikrofonu",
     "micOn": "Słucham. Powiedz „faster”",
     "micNone": "Ta przeglądarka nie rozpoznaje mowy. Stuknij którąś frazę.",
-    "note": "Wersja w przeglądarce korzysta z jej rozpoznawania mowy. Aplikacja rozpoznaje mowę na urządzeniu."
+    "note": "Wersja w przeglądarce korzysta z jej rozpoznawania mowy. Aplikacja korzysta z rozpoznawania mowy Apple — na urządzeniu, jeśli to obsługuje."
   },
   "problem": {
     "title": "Zgubiłeś groove tylko po to, żeby trochę zmienić tempo?",
@@ -127,7 +127,7 @@
       },
       {
         "q": "Czy mój głos jest gdzieś wysyłany?",
-        "a": "Nie. Mowa jest rozpoznawana na urządzeniu i nigdy nie jest nagrywana, zapisywana ani wysyłana. Metronom, sterowanie głosem i tuner działają bez internetu."
+        "a": "Aplikacja nigdy nie nagrywa ani nie zapisuje Twojego głosu, a deweloper nigdy go nie otrzymuje. Polecenia są rozpoznawane na urządzeniu, jeśli to obsługuje; na pozostałych dźwięk przetwarza usługa rozpoznawania mowy Apple, zgodnie z polityką prywatności Apple. Metronom i tuner działają bez internetu."
       },
       {
         "q": "Jak anulować subskrypcję?",

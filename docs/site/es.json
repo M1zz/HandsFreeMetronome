@@ -13,7 +13,7 @@
     "mic": "Hablarle",
     "micOn": "Escuchando. Prueba a decir “faster”",
     "micNone": "Este navegador no reconoce la voz. Toca una de las frases.",
-    "note": "Esta demo web usa el reconocimiento de voz del navegador. La app reconoce la voz en el propio dispositivo."
+    "note": "Esta demo web usa el reconocimiento de voz del navegador. La app usa el reconocimiento de voz de Apple, en el propio dispositivo si este lo admite."
   },
   "problem": {
     "title": "¿Alguna vez has perdido el groove solo por tocar el tempo?",
@@ -172,7 +172,7 @@
       },
       {
         "q": "¿Se envía mi voz a algún sitio?",
-        "a": "No. La voz se reconoce en el propio dispositivo y nunca se graba, se guarda ni se envía. El metrónomo, el control por voz y el afinador funcionan sin conexión."
+        "a": "La app nunca graba ni guarda tu voz, y el desarrollador nunca la recibe. Los comandos se reconocen en el propio dispositivo cuando este lo admite; en los que no, el reconocimiento de voz de Apple procesa el audio conforme a la política de privacidad de Apple. El metrónomo y el afinador funcionan sin conexión."
       },
       {
         "q": "¿Cómo cancelo la suscripción?",

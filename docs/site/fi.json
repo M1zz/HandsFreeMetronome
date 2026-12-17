@@ -13,7 +13,7 @@
     "mic": "Puhu sille",
     "micOn": "Kuuntelee. Sano vaikka ”faster”",
     "micNone": "Tämä selain ei tunnista puhetta. Napauta komentoa sen sijaan.",
-    "note": "Verkkokokeilu käyttää selaimesi puheentunnistusta. Sovellus tunnistaa puheen suoraan laitteellasi."
+    "note": "Verkkokokeilu käyttää selaimesi puheentunnistusta. Sovellus käyttää Applen puheentunnistusta – suoraan laitteellasi, jos laite tukee sitä."
   },
   "problem": {
     "title": "Katosiko soiton tuntuma vain siksi, että piti säätää tempoa?",
@@ -98,7 +98,7 @@
       {"q": "Tempo on puolet tai kaksinkertainen.", "a": "Korjaa sanomalla `double` tai `half`."},
       {"q": "Miten käytän vireenmittaajaa?", "a": "Sano `tune` tai napauta aaltopainiketta tempokortissa. Soita nuotti: kun osoitin siirtyy vihreälle alueelle, soitin on vireessä. Poistu sanomalla `close`."},
       {"q": "Käytän jo iOS:n Ääniohjausta.", "a": "Sammuta sovelluksen oma mikrofoni ja ohjaa sitä painikkeiden nimillä. Jokaisessa säätimessä on VoiceOver-selite."},
-      {"q": "Lähteekö ääneni jonnekin?", "a": "Ei. Puhe tunnistetaan laitteellasi, eikä sitä nauhoiteta, tallenneta tai lähetetä minnekään. Metronomi, ääniohjaus ja vireenmittaaja toimivat ilman verkkoyhteyttä."},
+      {"q": "Lähteekö ääneni jonnekin?", "a": "Sovellus ei koskaan nauhoita tai tallenna ääntäsi, eikä kehittäjä saa sitä koskaan. Komennot tunnistetaan laitteellasi, jos laite tukee sitä; muuten äänen käsittelee Applen puheentunnistus Applen tietosuojakäytännön mukaisesti. Metronomi ja vireenmittaaja toimivat ilman verkkoyhteyttä."},
       {"q": "Miten peruutan tilauksen?", "a": "Kohdassa Asetukset > Apple-tili > Tilaukset. Vuositilaus uusiutuu automaattisesti, ellei sitä peruuteta vähintään 24 tuntia ennen jakson päättymistä. Ikuinen osto maksetaan vain kerran."}
     ]
   },
