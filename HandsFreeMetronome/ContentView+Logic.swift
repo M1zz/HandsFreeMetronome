@@ -52,13 +52,14 @@ extension ContentView {
     /// Tap-tempo: tapping the big BPM number in rhythm sets the tempo from the
     /// average gap between taps. A long pause (>2s) starts a fresh measurement.
     /// Uses the monotonic uptime clock so it's immune to wall-clock changes.
-    func tapTempo() {
+    /// `fromTap` is the first tap in a row that may change the tempo.
+    func tapTempo(fromTap: Int = 2) {
         let now = ProcessInfo.processInfo.systemUptime
         if let last = tapTimes.last, now - last > 2.0 { tapTimes.removeAll() }
         tapTimes.append(now)
         if tapTimes.count > 6 { tapTimes.removeFirst(tapTimes.count - 6) }
         haptic.impactOccurred(intensity: 0.5)
-        guard tapTimes.count >= 2 else { return }
+        guard tapTimes.count >= fromTap else { return }
         let gaps = zip(tapTimes.dropFirst(), tapTimes).map { $0 - $1 }
         let avg = gaps.reduce(0, +) / Double(gaps.count)
         let bpm = 60.0 / max(avg, 0.001)          // ≥1 ms gap — Int() must never see inf/NaN

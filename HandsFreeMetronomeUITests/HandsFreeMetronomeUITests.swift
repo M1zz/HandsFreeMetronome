@@ -55,6 +55,26 @@ final class HandsFreeMetronomeUITests: XCTestCase {
         XCTAssertTrue(app.buttons["Start metronome"].waitForExistence(timeout: 5))
     }
 
+    /// Tapping the big tempo in rhythm sets the tempo; one or two taps only flip
+    /// the display between the tempo name and the number.
+    func testTappingBigTempoInRhythmSetsTempo() {
+        let app = launch()
+        let slider = app.sliders.firstMatch
+        XCTAssertTrue(slider.waitForExistence(timeout: 10))
+        slider.adjust(toNormalizedSliderPosition: 1)
+        let before = slider.value as? String
+        let big = app.buttons.matching(identifier: "Tempo").firstMatch.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+
+        big.tap()
+        big.tap()
+        XCTAssertEqual(slider.value as? String, before, "Flipping the display must not change the tempo")
+
+        sleep(3)   // a pause starts a fresh measurement
+        for _ in 0..<6 { big.tap() }
+        let changed = NSPredicate(format: "value != %@", before ?? "")
+        wait(for: [expectation(for: changed, evaluatedWith: slider)], timeout: 5)
+    }
+
     /// Apple's accessibility audit on the main screen (contrast, labels, hit
     /// targets, Dynamic Type clipping…).
     func testMainScreenPassesAccessibilityAudit() throws {

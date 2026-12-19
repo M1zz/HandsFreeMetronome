@@ -12,7 +12,8 @@ extension ContentView {
     var tempoCard: some View {
         VStack(spacing: 10) {
             // The big display shows the Italian tempo term (Largo, Moderato…) by
-            // default; tap to flip it to the raw BPM number and back.
+            // default; tap to flip it to the raw BPM number and back, or keep
+            // tapping in rhythm to set the tempo.
             Text(tempoAsNumber ? "\(metronome.bpm)" : MetronomeEngine.tempoName(for: metronome.bpm))
                 .font(.system(size: isStand ? standTempoSize : bpmFontSize, weight: .bold, design: .rounded))
                 .lineLimit(1)
@@ -22,6 +23,10 @@ extension ContentView {
                 .scaleEffect(beatScale)
                 .contentShape(Rectangle())
                 .onTapGesture {
+                    // One tap flips the display, a second flips it back; from the third
+                    // tap in a row it is a rhythm, so it only sets the tempo.
+                    tapTempo(fromTap: 3)
+                    guard tapTimes.count < 3 else { return }
                     withAnimation(.easeInOut(duration: 0.2)) { tempoAsNumber.toggle() }
                     TempoDisplayTip().invalidate(reason: .actionPerformed)
                 }
