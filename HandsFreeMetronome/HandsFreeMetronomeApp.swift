@@ -2,10 +2,15 @@ import SwiftUI
 import TipKit
 import os
 import LeeoKit
+import UserNotifications
 
 @main
 struct HandsFreeMetronomeApp: App {
+    @Environment(\.scenePhase) private var scenePhase
+
     init() {
+        // 정한 연습 시간 알림을 누르면 그 빠르기로 연다 (→ ComebackReminder.swift).
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
         // 백업 금고는 무엇보다 먼저 — 예약된 복원을 설정(UserDefaults) · TipKit 저장소가 열리기 전에 적용한다.
         // 아래 Telemetry.start() 의 bootstrap 이 다시 부르지만, 한 번만 켜진다.
         LeeoVault.start(HandsFreeMetronomeSpec.self)
@@ -39,6 +44,10 @@ struct HandsFreeMetronomeApp: App {
                 .leeoCelebrations(appName: HandsFreeMetronomeSpec.displayName)
                 // iPhone Duo: measures the fold and keeps sheets and alerts off it (LeeoKit Fold).
                 .foldAware()
+        }
+        // 뒤로 갈 때 알림 본문을 오늘 기록으로 다시 쓴다.
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .background { ComebackReminder.refresh() }
         }
     }
 }

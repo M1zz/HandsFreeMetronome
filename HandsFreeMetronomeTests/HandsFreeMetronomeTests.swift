@@ -384,3 +384,17 @@ final class SiriTempoTests: XCTestCase {
         XCTAssertEqual(engine.bpm, 30)
     }
 }
+
+/// 정한 연습 시간 알림은 오늘 그 시각이 지났으면 내일 그 시각에 울린다.
+final class ComebackReminderTests: XCTestCase {
+    func testNextFireIsTodayOrTomorrowAtTheChosenTime() {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(identifier: "Asia/Seoul")!
+        let morning = calendar.date(from: DateComponents(year: 2026, month: 12, day: 18, hour: 8))!
+        let evening = calendar.date(from: DateComponents(year: 2026, month: 12, day: 18, hour: 21))!
+        XCTAssertEqual(ComebackReminder.nextFire(after: morning, minutes: 19 * 60 + 30, calendar: calendar),
+                       calendar.date(from: DateComponents(year: 2026, month: 12, day: 18, hour: 19, minute: 30)))
+        XCTAssertEqual(ComebackReminder.nextFire(after: evening, minutes: 19 * 60 + 30, calendar: calendar),
+                       calendar.date(from: DateComponents(year: 2026, month: 12, day: 19, hour: 19, minute: 30)))
+    }
+}

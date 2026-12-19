@@ -62,7 +62,7 @@ extension HandsFreeMetronomeSpec {
         .init(id: "backup", status: .planned,
               title: String(localized: "Back up your presets", comment: "Roadmap item: backup"),
               detail: String(localized: "Save your accent presets to a file and bring them back anytime.", comment: "Roadmap item detail: backup")),
-        .init(id: "notifications", status: .planned,
+        .init(id: "notifications", status: .building,
               title: String(localized: "Practice reminders", comment: "Roadmap item: notifications"),
               detail: String(localized: "Get a gentle reminder at the time you choose to practice.", comment: "Roadmap item detail: notifications")),
         .init(id: "fold", status: .shipped("1.0.11"),

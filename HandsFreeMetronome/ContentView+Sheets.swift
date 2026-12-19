@@ -144,6 +144,10 @@ extension ContentView {
                 } header: {
                     Text("Accessibility")
                 }
+                // 정한 연습 시간에 다시 부르는 알림 — 무료 (→ ComebackReminder.swift).
+                Section {
+                    ComebackReminderRows(title: "Practice reminder")
+                }
                 // Can be switched off remotely (→ NotMyTempoFlag.instrumentSignal).
                 if NoteSignalDetector.isAvailable { noteSignalSection }
                 Section {

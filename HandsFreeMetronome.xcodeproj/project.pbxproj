@@ -41,6 +41,7 @@
 		A1000311 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000301 /* PaywallView.swift */; };
 		A1000F01 /* NoteSignal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000F02 /* NoteSignal.swift */; };
 		A1000F03 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000F04 /* Palette.swift */; };
+		68FFF0A9967FE473A333F42E /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA6E824344B6D4532C9DA3A /* ComebackReminder.swift */; };
 		A1B8F2031D454456052595A5 /* WristTempo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BF6919714BA6444BEDA4613 /* WristTempo.swift */; };
 		A1C009C7AE9807C35172A681 /* ContentView+Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C82A2F5B883C578E54F37DC /* ContentView+Logic.swift */; };
 		A5B7CAE583A6D3D8C675B209 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 043867189E703B3B50A9A8FB /* Foundation.framework */; };
@@ -185,6 +186,7 @@
 		A1000302 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		A1000F02 /* NoteSignal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteSignal.swift; sourceTree = "<group>"; };
 		A1000F04 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		9AA6E824344B6D4532C9DA3A /* ComebackReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
 		A1A20B926E10B548A8852CEF /* VoiceVocabulary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VoiceVocabulary.swift; sourceTree = "<group>"; };
 		A372D671513D27A0DD4B28E8 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		B7F2476DEABA43EF70712A58 /* TempoComplication.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TempoComplication.swift; sourceTree = "<group>"; };
@@ -327,6 +329,7 @@
 				A1000105 /* TunerEngine.swift */,
 				A1000F02 /* NoteSignal.swift */,
 				A1000F04 /* Palette.swift */,
+				9AA6E824344B6D4532C9DA3A /* ComebackReminder.swift */,
 				A1000300 /* ProStore.swift */,
 				A1000301 /* PaywallView.swift */,
 				A1000302 /* Products.storekit */,
@@ -638,6 +641,7 @@
 				A1000104 /* TunerEngine.swift in Sources */,
 				A1000F01 /* NoteSignal.swift in Sources */,
 				A1000F03 /* Palette.swift in Sources */,
+				68FFF0A9967FE473A333F42E /* ComebackReminder.swift in Sources */,
 				A1000310 /* ProStore.swift in Sources */,
 				A1000311 /* PaywallView.swift in Sources */,
 				CC22D8B983C92CE776DDB015 /* HandsFreeMetronomeSpec.swift in Sources */,
