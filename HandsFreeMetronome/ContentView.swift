@@ -1,3 +1,4 @@
+import CoreSpotlight
 import SwiftUI
 import UIKit
 import AppIntents
@@ -208,6 +209,12 @@ struct ContentView: View {
         }
         // Support Dynamic Type, but cap growth so the single-screen layout holds.
         .dynamicTypeSize(...DynamicTypeSize.accessibility2)
+        // 이름 붙여 둔 박 패턴을 아이폰 검색에 싣고, 검색에서 누르면 그 패턴으로 맞춘다 (→ PresetSpotlight.swift).
+        .task(id: metronome.accentPresets) { await PresetSpotlight.index(metronome.accentPresets) }
+        .onContinueUserActivity(CSSearchableItemActionType) { activity in
+            guard let preset = PresetSpotlight.preset(from: activity, in: metronome.accentPresets) else { return }
+            metronome.applyAccentPreset(preset)
+        }
         // Bluetooth page-turn pedal or keyboard: tempo and start/stop (→ PedalKeys.swift).
         // App Store 이벤트 링크(<번들 ID>://paywall)로 열리면 요금제를 띄운다 (LeeoKit).
         .onOpenURL { url in

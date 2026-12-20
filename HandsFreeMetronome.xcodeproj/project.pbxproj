@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0969D218859631E236C6BE55 /* PresetSpotlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B9FA1350C2385539B9A7DD /* PresetSpotlight.swift */; };
 		0CA3A8AF5FE1106ECDB34459 /* PracticeLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E43789AB9DF21888514A4B2 /* PracticeLog.swift */; };
 		20AD40C92E06CF81D30A9880 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A372D671513D27A0DD4B28E8 /* Foundation.framework */; };
 		24546D8309C4C9AE9A4C3187 /* NotMyTempoWatchWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4301708F6901E6246898494A /* NotMyTempoWatchWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -20,6 +21,7 @@
 		5C4755C0D903F21F6E55FE44 /* NotMyTempoWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 8BA722D55AB244F03C471251 /* NotMyTempoWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		670E49A4D704914CCA1C8758 /* WristMetronome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 702B725AC53E17617245A942 /* WristMetronome.swift */; };
 		67E78858EA0DCFC0A13EA9B0 /* HandsFreeMetronomeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8F7A6E714C5218EC6FC1DD /* HandsFreeMetronomeTests.swift */; };
+		68FFF0A9967FE473A333F42E /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA6E824344B6D4532C9DA3A /* ComebackReminder.swift */; };
 		6A896E540343E7FF97CBAC6B /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3352ADFF3E467A373977D842 /* OnboardingView.swift */; };
 		7CCD5424009AF04C54233BD0 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = BA89BB79A553C1FA896E81AD /* AppShortcuts.xcstrings */; };
 		819985C0D464F2AA5DF9C188 /* TempoComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F2476DEABA43EF70712A58 /* TempoComplication.swift */; };
@@ -32,7 +34,6 @@
 		A1000013 /* MetronomeEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000003 /* MetronomeEngine.swift */; };
 		A1000014 /* VoiceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000004 /* VoiceController.swift */; };
 		A1000015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1000005 /* Assets.xcassets */; };
-		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		A1000016 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1000006 /* Preview Assets.xcassets */; };
 		A1000103 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A1000102 /* InfoPlist.strings */; };
 		A1000104 /* TunerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000105 /* TunerEngine.swift */; };
@@ -41,9 +42,9 @@
 		A1000311 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000301 /* PaywallView.swift */; };
 		A1000F01 /* NoteSignal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000F02 /* NoteSignal.swift */; };
 		A1000F03 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000F04 /* Palette.swift */; };
-		68FFF0A9967FE473A333F42E /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA6E824344B6D4532C9DA3A /* ComebackReminder.swift */; };
 		A1B8F2031D454456052595A5 /* WristTempo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BF6919714BA6444BEDA4613 /* WristTempo.swift */; };
 		A1C009C7AE9807C35172A681 /* ContentView+Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C82A2F5B883C578E54F37DC /* ContentView+Logic.swift */; };
+		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		A5B7CAE583A6D3D8C675B209 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 043867189E703B3B50A9A8FB /* Foundation.framework */; };
 		AA84FF01E76EE59D0AB74AFA /* PracticeReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49FD8A04532120663C0DB9D7 /* PracticeReportView.swift */; };
 		AB0866CD1F227854441AC07D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A04C8D5D5269C68D20C4B1A1 /* PrivacyInfo.xcprivacy */; };
@@ -140,7 +141,9 @@
 		6C8F7A6E714C5218EC6FC1DD /* HandsFreeMetronomeTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HandsFreeMetronomeTests.swift; sourceTree = "<group>"; };
 		6E2BF1C2C3492034113AAFE8 /* PedalKeys.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PedalKeys.swift; sourceTree = "<group>"; };
 		702B725AC53E17617245A942 /* WristMetronome.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WristMetronome.swift; sourceTree = "<group>"; };
+		73B9FA1350C2385539B9A7DD /* PresetSpotlight.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PresetSpotlight.swift; sourceTree = "<group>"; };
 		8BA722D55AB244F03C471251 /* NotMyTempoWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NotMyTempoWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9AA6E824344B6D4532C9DA3A /* ComebackReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
 		9BC9C24777FED121C2F9C136 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		9BF6919714BA6444BEDA4613 /* WristTempo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WristTempo.swift; sourceTree = "<group>"; };
 		9FE74E3A12EC052C15F7D848 /* NotMyTempoWatch.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = NotMyTempoWatch.entitlements; sourceTree = "<group>"; };
@@ -150,7 +153,6 @@
 		A1000003 /* MetronomeEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeEngine.swift; sourceTree = "<group>"; };
 		A1000004 /* VoiceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceController.swift; sourceTree = "<group>"; };
 		A1000005 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		A1000006 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Content/Preview Assets.xcassets"; sourceTree = "<group>"; };
 		A1000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A1000010 /* HandsFreeMetronome.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HandsFreeMetronome.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -186,8 +188,8 @@
 		A1000302 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		A1000F02 /* NoteSignal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteSignal.swift; sourceTree = "<group>"; };
 		A1000F04 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
-		9AA6E824344B6D4532C9DA3A /* ComebackReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
 		A1A20B926E10B548A8852CEF /* VoiceVocabulary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VoiceVocabulary.swift; sourceTree = "<group>"; };
+		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		A372D671513D27A0DD4B28E8 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		B7F2476DEABA43EF70712A58 /* TempoComplication.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TempoComplication.swift; sourceTree = "<group>"; };
 		BA89BB79A553C1FA896E81AD /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
@@ -349,6 +351,7 @@
 				BA89BB79A553C1FA896E81AD /* AppShortcuts.xcstrings */,
 				6E2BF1C2C3492034113AAFE8 /* PedalKeys.swift */,
 				A1A20B926E10B548A8852CEF /* VoiceVocabulary.swift */,
+				73B9FA1350C2385539B9A7DD /* PresetSpotlight.swift */,
 			);
 			path = HandsFreeMetronome;
 			sourceTree = "<group>";
@@ -652,6 +655,7 @@
 				F451953683C0264C2811DCDA /* MetronomeIntents.swift in Sources */,
 				E1AEC619D6F3AEA6B5595634 /* PedalKeys.swift in Sources */,
 				B1B7BB5215CDCE44D785BDB7 /* VoiceVocabulary.swift in Sources */,
+				0969D218859631E236C6BE55 /* PresetSpotlight.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1113,7 +1117,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.92.0;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

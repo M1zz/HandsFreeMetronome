@@ -1,3 +1,4 @@
+import CoreSpotlight
 import XCTest
 import LeeoKit
 @testable import HandsFreeMetronome
@@ -396,5 +397,21 @@ final class ComebackReminderTests: XCTestCase {
                        calendar.date(from: DateComponents(year: 2026, month: 12, day: 18, hour: 19, minute: 30)))
         XCTAssertEqual(ComebackReminder.nextFire(after: evening, minutes: 19 * 60 + 30, calendar: calendar),
                        calendar.date(from: DateComponents(year: 2026, month: 12, day: 19, hour: 19, minute: 30)))
+    }
+}
+
+/// 아이폰 검색에서 저장한 박 패턴 찾기 (→ PresetSpotlight.swift)
+final class PresetSpotlightTests: XCTestCase {
+    func testPresetIsFoundByNameAndOpensItself() {
+        let presets = [AccentPreset(name: "Bossa Nova", beats: 4, sub: 2, levels: [2, 0, 1, 0, 1, 0, 1, 0]),
+                       AccentPreset(name: "Money", beats: 7, sub: 1, levels: [2, 1, 1, 1, 1, 1, 1])]
+        let item = PresetSpotlight.item(for: presets[1])
+        XCTAssertEqual(item.attributeSet.title, "Money")
+        XCTAssertTrue(item.attributeSet.contentDescription?.hasPrefix("7/4") == true)
+
+        let activity = NSUserActivity(activityType: CSSearchableItemActionType)
+        activity.userInfo = [CSSearchableItemActivityIdentifier: item.uniqueIdentifier]
+        XCTAssertEqual(PresetSpotlight.preset(from: activity, in: presets), presets[1])
+        XCTAssertNil(PresetSpotlight.preset(from: activity, in: [presets[0]]))
     }
 }
