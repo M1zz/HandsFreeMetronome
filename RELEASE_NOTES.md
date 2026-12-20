@@ -72,7 +72,7 @@ Mais estável e fluido no geral
 可以在設定裡把 App 推薦給朋友
 整體更穩定、更流暢
 
-### App Store (it)
+### App Store (Italian)
 
 Tocca il numero del tempo per impostare la velocità
 Un promemoria quando è ora di esercitarsi
@@ -86,98 +86,98 @@ Get a reminder when it is time to practice
 Tell a friend about the app from Settings
 Smoother and more reliable overall
 
-### App Store (ru)
+### App Store (Russian)
 
 Постучите по числу темпа, чтобы задать скорость
 Напоминание, когда пора заниматься
 Расскажите другу о приложении в настройках
 Приложение стало стабильнее и плавнее
 
-### App Store (nl)
+### App Store (Dutch)
 
 Tik op het tempogetal om de snelheid te bepalen
 Een herinnering als het tijd is om te oefenen
 Raad de app aan bij een vriend via Instellingen
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Stukaj w liczbę tempa, aby ustawić prędkość
 Przypomnienie, gdy pora ćwiczyć
 Poleć aplikację znajomemu w ustawieniach
 Stabilniejsze i płynniejsze działanie
 
-### App Store (tr)
+### App Store (Turkish)
 
 Tempo sayısına dokunarak hızı belirleyin
 Çalışma zamanı gelince hatırlatır
 Ayarlardan uygulamayı bir arkadaşınıza önerin
 Daha kararlı ve akıcı çalışma
 
-### App Store (sv)
+### App Store (Swedish)
 
 Tryck på temposiffran i takt för att ställa in
 En påminnelse när det är dags att öva
 Tipsa en vän om appen i inställningarna
 Stabilare och smidigare överlag
 
-### App Store (da)
+### App Store (Danish)
 
 Tryk på tempotallet for at sætte farten
 En påmindelse når det er tid til at øve
 Anbefal appen til en ven i indstillingerne
 Generelt mere stabil og smidig
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Trykk på tempotallet for å sette farten
 En påminnelse når det er tid for å øve
 Tips en venn om appen i innstillingene
 Mer stabil og jevnere i bruk
 
-### App Store (fi)
+### App Store (Finnish)
 
 Napauta tempolukua ja aseta nopeus
 Muistutus, kun on aika harjoitella
 Suosittele sovellusta ystävälle asetuksista
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (cs)
+### App Store (Czech)
 
 Ťukáním na číslo nastavíte tempo
 Připomínka, když je čas cvičit
 Doporučte aplikaci příteli v nastavení
 Celkově stabilnější a plynulejší
 
-### App Store (id)
+### App Store (Indonesian)
 
 Ketuk angka tempo untuk mengatur kecepatan
 Pengingat saat waktunya berlatih
 Kenalkan aplikasi ke teman lewat Pengaturan
 Lebih stabil dan lancar
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Gõ vào số nhịp để đặt tốc độ
 Nhắc bạn khi đến giờ luyện tập
 Giới thiệu ứng dụng cho bạn bè trong Cài đặt
 Ổn định và mượt mà hơn
 
-### App Store (el)
+### App Store (Greek)
 
 Χτυπήστε τον αριθμό για να ορίσετε το τέμπο
 Υπενθύμιση όταν είναι ώρα για εξάσκηση
 Προτείνετε την εφαρμογή σε φίλο από τις ρυθμίσεις
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (th)
+### App Store (Thai)
 
 แตะตัวเลขจังหวะเพื่อกำหนดความเร็ว
 เตือนเมื่อถึงเวลาฝึกซ้อม
 แนะนำแอปให้เพื่อนได้จากการตั้งค่า
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (ar)
+### App Store (Arabic)
 
 انقر على رقم الإيقاع لضبط السرعة
 تذكير عندما يحين وقت التمرين
