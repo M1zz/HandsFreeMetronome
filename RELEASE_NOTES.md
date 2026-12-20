@@ -1,5 +1,189 @@
 # Release Notes — Not My Tempo
 
+## 2026.52.1
+
+### App Store (en)
+
+Tap the tempo number to set your speed
+Get a reminder when it is time to practice
+Tell a friend about the app from Settings
+Smoother and more reliable overall
+
+### App Store (ja)
+
+テンポの数字をたたくと速さが決まります
+決めた時刻に練習をお知らせします
+設定から友だちにアプリを紹介できます
+全体の安定性と動きを改善しました
+
+### App Store (de-DE)
+
+Tippe auf die Tempozahl, um das Tempo zu setzen
+Eine Erinnerung, wenn es Zeit zum Üben ist
+Empfiehl die App in den Einstellungen weiter
+Insgesamt stabiler und flüssiger
+
+### App Store (es-ES)
+
+Toca el número del tempo para marcar la velocidad
+Un aviso cuando toca practicar
+Recomienda la app a un amigo desde Ajustes
+Más estable y fluida en general
+
+### App Store (es-MX)
+
+Toca el número del tempo para marcar la velocidad
+Un aviso cuando toca practicar
+Recomienda la app a un amigo desde Ajustes
+Más estable y fluida en general
+
+### App Store (fr-FR)
+
+Tapez sur le chiffre pour régler le tempo
+Un rappel à l'heure de travailler
+Recommandez l'app à un ami depuis les réglages
+Plus stable et plus fluide
+
+### App Store (zh-Hans)
+
+轻敲速度数字就能定下节拍
+在设定的时间提醒你练习
+可以在设置里把应用推荐给朋友
+整体更稳定、更流畅
+
+### App Store (pt-BR)
+
+Toque no número para marcar o andamento
+Um lembrete na hora de praticar
+Indique o app a um amigo nos Ajustes
+Mais estável e fluido no geral
+
+### 앱스토어 (한국어)
+
+템포 숫자를 두드리면 빠르기가 잡혀요
+정한 시각에 연습할 때라고 알려 드려요
+설정에서 친구에게 앱을 소개할 수 있어요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (zh-Hant)
+
+輕敲速度數字就能定下節拍
+在設定的時間提醒你練習
+可以在設定裡把 App 推薦給朋友
+整體更穩定、更流暢
+
+### App Store (it)
+
+Tocca il numero del tempo per impostare la velocità
+Un promemoria quando è ora di esercitarsi
+Consiglia l'app a un amico dalle impostazioni
+Più stabile e fluida in generale
+
+### App Store (en-GB)
+
+Tap the tempo number to set your speed
+Get a reminder when it is time to practice
+Tell a friend about the app from Settings
+Smoother and more reliable overall
+
+### App Store (ru)
+
+Постучите по числу темпа, чтобы задать скорость
+Напоминание, когда пора заниматься
+Расскажите другу о приложении в настройках
+Приложение стало стабильнее и плавнее
+
+### App Store (nl)
+
+Tik op het tempogetal om de snelheid te bepalen
+Een herinnering als het tijd is om te oefenen
+Raad de app aan bij een vriend via Instellingen
+Stabieler en soepeler in gebruik
+
+### App Store (pl)
+
+Stukaj w liczbę tempa, aby ustawić prędkość
+Przypomnienie, gdy pora ćwiczyć
+Poleć aplikację znajomemu w ustawieniach
+Stabilniejsze i płynniejsze działanie
+
+### App Store (tr)
+
+Tempo sayısına dokunarak hızı belirleyin
+Çalışma zamanı gelince hatırlatır
+Ayarlardan uygulamayı bir arkadaşınıza önerin
+Daha kararlı ve akıcı çalışma
+
+### App Store (sv)
+
+Tryck på temposiffran i takt för att ställa in
+En påminnelse när det är dags att öva
+Tipsa en vän om appen i inställningarna
+Stabilare och smidigare överlag
+
+### App Store (da)
+
+Tryk på tempotallet for at sætte farten
+En påmindelse når det er tid til at øve
+Anbefal appen til en ven i indstillingerne
+Generelt mere stabil og smidig
+
+### App Store (nb)
+
+Trykk på tempotallet for å sette farten
+En påminnelse når det er tid for å øve
+Tips en venn om appen i innstillingene
+Mer stabil og jevnere i bruk
+
+### App Store (fi)
+
+Napauta tempolukua ja aseta nopeus
+Muistutus, kun on aika harjoitella
+Suosittele sovellusta ystävälle asetuksista
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (cs)
+
+Ťukáním na číslo nastavíte tempo
+Připomínka, když je čas cvičit
+Doporučte aplikaci příteli v nastavení
+Celkově stabilnější a plynulejší
+
+### App Store (id)
+
+Ketuk angka tempo untuk mengatur kecepatan
+Pengingat saat waktunya berlatih
+Kenalkan aplikasi ke teman lewat Pengaturan
+Lebih stabil dan lancar
+
+### App Store (vi)
+
+Gõ vào số nhịp để đặt tốc độ
+Nhắc bạn khi đến giờ luyện tập
+Giới thiệu ứng dụng cho bạn bè trong Cài đặt
+Ổn định và mượt mà hơn
+
+### App Store (el)
+
+Χτυπήστε τον αριθμό για να ορίσετε το τέμπο
+Υπενθύμιση όταν είναι ώρα για εξάσκηση
+Προτείνετε την εφαρμογή σε φίλο από τις ρυθμίσεις
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (th)
+
+แตะตัวเลขจังหวะเพื่อกำหนดความเร็ว
+เตือนเมื่อถึงเวลาฝึกซ้อม
+แนะนำแอปให้เพื่อนได้จากการตั้งค่า
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (ar)
+
+انقر على رقم الإيقاع لضبط السرعة
+تذكير عندما يحين وقت التمرين
+أخبر صديقًا عن التطبيق من الإعدادات
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.50.2
 
 ### App Store (en, en)
