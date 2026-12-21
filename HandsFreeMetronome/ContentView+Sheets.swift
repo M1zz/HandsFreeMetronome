@@ -186,6 +186,8 @@ extension ContentView {
     var planSection: some View {
         Section {
             proRows
+            // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
+            LeeoMemberCardRow<HandsFreeMetronomeSpec>()
             if let tipJar = pro.tipJar { TipRow(tipJar: tipJar) }
             // Pro 선물 보내기 · 받은 코드 넣기는 한 줄, 누르면 선물 화면(→ GiftPage)
             if let gift = pro.gift, let last = pro.gifts.last {
