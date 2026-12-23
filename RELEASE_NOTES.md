@@ -1,5 +1,163 @@
 # Release Notes — Not My Tempo
 
+## 2026.52.2
+
+### App Store (en)
+
+Tap your Pro plan to see your member card
+Reply to our answers right in the app
+No questions while you are getting set up
+
+### App Store (ja)
+
+Proの行を開くと会員カードが見られます
+開発者からの返信にアプリ内で返せます
+初回の案内中は質問を表示しません
+
+### App Store (de-DE)
+
+Tippe auf dein Pro und sieh deine Mitgliedskarte
+Antworte uns direkt in der App
+Keine Fragen mehr während der Einführung
+
+### App Store (es-ES)
+
+Toca tu plan Pro para ver tu carné de miembro
+Contesta a nuestras respuestas desde la app
+Sin preguntas mientras conoces la app
+
+### App Store (es-MX)
+
+Toca tu plan Pro para ver tu tarjeta de miembro
+Contesta a nuestras respuestas desde la app
+Sin preguntas mientras conoces la app
+
+### App Store (fr-FR)
+
+Touchez votre offre Pro pour voir votre carte
+Répondez à nos messages depuis l'app
+Plus de questions pendant la prise en main
+
+### App Store (zh-Hans)
+
+点按 Pro 一栏即可查看会员卡
+可以直接在应用里回复我们的答复
+初次引导时不再弹出提问
+
+### App Store (pt-BR)
+
+Toque no seu plano Pro para ver seu cartão
+Responda às nossas mensagens direto no app
+Sem perguntas durante a apresentação inicial
+
+### 앱스토어 (한국어)
+
+Pro 줄을 누르면 내 회원 카드가 보여요
+개발자 답장에 앱에서 바로 답할 수 있어요
+처음 안내를 보는 동안에는 묻지 않아요
+
+### App Store (zh-Hant)
+
+點一下 Pro 那一列就能看到會員卡
+可以直接在 App 裡回覆我們的答覆
+初次導覽時不再跳出提問
+
+### App Store (Italian)
+
+Tocca il tuo piano Pro per vedere la tessera
+Rispondi ai nostri messaggi direttamente nell'app
+Niente domande durante l'introduzione
+
+### App Store (en-GB)
+
+Tap your Pro plan to see your member card
+Reply to our answers right in the app
+No questions while you are getting set up
+
+### App Store (Russian)
+
+Нажмите на свой Pro, чтобы открыть карту
+Отвечайте на наши письма прямо в приложении
+Никаких вопросов во время знакомства
+
+### App Store (Dutch)
+
+Tik op je Pro-abonnement voor je ledenkaart
+Reageer in de app op onze antwoorden
+Geen vragen meer tijdens de introductie
+
+### App Store (Polish)
+
+Stuknij swój plan Pro, by zobaczyć kartę
+Odpisuj na nasze odpowiedzi w aplikacji
+Żadnych pytań podczas wprowadzenia
+
+### App Store (Turkish)
+
+Üye kartını görmek için Pro planına dokun
+Yanıtlarımıza uygulamadan karşılık ver
+İlk tanıtım sırasında artık soru yok
+
+### App Store (Swedish)
+
+Tryck på din Pro-plan och se ditt medlemskort
+Svara på våra svar direkt i appen
+Inga frågor under introduktionen
+
+### App Store (Danish)
+
+Tryk på din Pro-plan og se dit medlemskort
+Skriv tilbage til os direkte i appen
+Ingen spørgsmål under introduktionen
+
+### App Store (Norwegian Bokmål)
+
+Trykk på Pro-planen for å se medlemskortet
+Svar oss direkte i appen
+Ingen spørsmål under introduksjonen
+
+### App Store (Finnish)
+
+Avaa jäsenkorttisi napauttamalla Pro-riviä
+Vastaa viesteihimme suoraan sovelluksessa
+Ei kysymyksiä alkuesittelyn aikana
+
+### App Store (Czech)
+
+Klepněte na svůj Pro a uvidíte členskou kartu
+Odpovídejte nám přímo v aplikaci
+Žádné otázky během úvodního průvodce
+
+### App Store (Indonesian)
+
+Ketuk paket Pro untuk melihat kartu anggota
+Balas jawaban kami langsung di aplikasi
+Tidak ada pertanyaan saat pengenalan awal
+
+### App Store (Vietnamese)
+
+Chạm vào gói Pro để xem thẻ thành viên
+Trả lời phản hồi của chúng tôi ngay trong app
+Không hỏi gì khi bạn đang xem hướng dẫn đầu
+
+### App Store (Greek)
+
+Πατήστε το Pro για να δείτε την κάρτα μέλους
+Απαντήστε μας απευθείας μέσα στην εφαρμογή
+Καμία ερώτηση κατά την αρχική ξενάγηση
+
+### App Store (Thai)
+
+แตะแพ็กเกจ Pro เพื่อดูบัตรสมาชิกของคุณ
+ตอบกลับข้อความของเราได้ในแอป
+ไม่มีคำถามแทรกระหว่างแนะนำการใช้งาน
+
+### App Store (Arabic)
+
+اضغط على خطة Pro لعرض بطاقة عضويتك
+رد على إجاباتنا من داخل التطبيق مباشرة
+لا أسئلة أثناء التعرف على التطبيق
+
 ## 2026.52.1
 
 ### App Store (en)

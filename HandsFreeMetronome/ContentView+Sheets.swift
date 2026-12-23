@@ -186,8 +186,6 @@ extension ContentView {
     var planSection: some View {
         Section {
             proRows
-            // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
-            LeeoMemberCardRow<HandsFreeMetronomeSpec>()
             if let tipJar = pro.tipJar { TipRow(tipJar: tipJar) }
             // Pro 선물 보내기 · 받은 코드 넣기는 한 줄, 누르면 선물 화면(→ GiftPage)
             if let gift = pro.gift, let last = pro.gifts.last {
@@ -203,15 +201,18 @@ extension ContentView {
     @ViewBuilder
     private var proRows: some View {
         if pro.isPro {
-            HStack(spacing: 12) {
-                Image(systemName: "checkmark.seal.fill")
-                    .font(.title2)
-                    .foregroundStyle(Color.onMark)
-                    .accessibilityHidden(true)
-                Text("Pro unlocked — thank you!")
-                    .font(.headline)
+            // 산 사람은 눌러서 내 회원 카드로 들어간다
+            LeeoPlanLink<HandsFreeMetronomeSpec> {
+                HStack(spacing: 12) {
+                    Image(systemName: "checkmark.seal.fill")
+                        .font(.title2)
+                        .foregroundStyle(Color.onMark)
+                        .accessibilityHidden(true)
+                    Text("Pro unlocked — thank you!")
+                        .font(.headline)
+                }
+                .accessibilityElement(children: .combine)
             }
-            .accessibilityElement(children: .combine)
             // 구독에 묶였다고 느끼는 사람이 늘 나갈 길.
             if pro.isSubscribed {
                 Button { showManageSubscriptions = true } label: {
