@@ -188,7 +188,9 @@ struct PaywallView: View {
 
     @ViewBuilder
     private var options: some View {
-        if store.products.isEmpty {
+        if store.isPro {
+            EmptyView()
+        } else if store.products.isEmpty {
             plansStatus
         } else {
             VStack(spacing: 10) {
@@ -261,7 +263,12 @@ struct PaywallView: View {
 
     private var purchaseBar: some View {
         VStack(spacing: 10) {
-            buyButton
+            // Opened again from the member card: nothing left to sell.
+            if store.isPro {
+                Label("Pro unlocked — thank you!", systemImage: "checkmark.seal.fill").font(.headline)
+            } else {
+                buyButton
+            }
             if let error = store.lastError {
                 Text(error)
                     .font(.footnote)
@@ -496,5 +503,25 @@ private struct ProToolArt: View {
             }
         }
         .padding(20)
+    }
+}
+
+// MARK: - 회원 카드 화면 (→ LeeoPlanLink)
+
+extension LeeoPlan {
+    static var metronomePro: LeeoPlan {
+        LeeoPlan(id: "pro", name: "Pro", features: ProFeature.allCases.map {
+            .init(icon: $0.icon, title: $0.title, detail: $0.detail)
+        })
+    }
+}
+
+/// 회원 카드 화면의 '요금제 보기'. 페이월은 닫기를 주인에게 맡기므로, 시트로 띄울 때는 여기서 닫는다.
+struct PlansSheet: View {
+    let store: ProStore
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        PaywallView(store: store, feature: .practice) { dismiss() }
     }
 }

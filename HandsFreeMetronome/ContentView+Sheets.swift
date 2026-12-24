@@ -202,7 +202,7 @@ extension ContentView {
     private var proRows: some View {
         if pro.isPro {
             // 산 사람은 눌러서 내 회원 카드로 들어간다
-            LeeoPlanLink<HandsFreeMetronomeSpec> {
+            LeeoPlanLink<HandsFreeMetronomeSpec>(.metronomePro) {
                 HStack(spacing: 12) {
                     Image(systemName: "checkmark.seal.fill")
                         .font(.title2)
@@ -212,6 +212,8 @@ extension ContentView {
                         .font(.headline)
                 }
                 .accessibilityElement(children: .combine)
+            } plans: {
+                PlansSheet(store: pro)
             }
             // 구독에 묶였다고 느끼는 사람이 늘 나갈 길.
             if pro.isSubscribed {
