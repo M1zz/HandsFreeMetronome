@@ -17974,7 +17974,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżet na ekranie początkowym"
+            "value" : "Widżet na ekranie głównym"
           }
         },
         "pt-BR" : {
@@ -41712,7 +41712,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uruchom klik prosto z ekranu początkowego, bez otwierania aplikacji."
+            "value" : "Uruchom klik prosto z ekranu głównego, bez otwierania aplikacji."
           }
         },
         "pt-BR" : {
