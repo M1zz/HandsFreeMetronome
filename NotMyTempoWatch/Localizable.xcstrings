@@ -428,7 +428,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ταχύτητα"
+            "value" : "Τέμπο"
           }
         },
         "th" : {
@@ -752,31 +752,31 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Handgelenk-Takt bis %lld BPM"
+            "value" : "Vibration am Handgelenk bis %lld BPM"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toques en la muñeca hasta %lld BPM"
+            "value" : "Vibración en la muñeca hasta %lld BPM"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "手腕轻触最快 %lld BPM"
+            "value" : "手腕振动最快 %lld BPM"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toques no pulso até %lld BPM"
+            "value" : "Vibrações no pulso até %lld BPM"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tapotements jusqu’à %lld BPM"
+            "value" : "Vibrations jusqu’à %lld BPM"
           }
         },
         "ko" : {
@@ -788,13 +788,13 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "手腕輕觸最快 %lld BPM"
+            "value" : "手腕震動最快 %lld BPM"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tocchi al polso fino a %lld BPM"
+            "value" : "Vibrazioni al polso fino a %lld BPM"
           }
         },
         "en-GB" : {
@@ -812,49 +812,49 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Polstikjes tot %lld BPM"
+            "value" : "Tikjes op je pols tot %lld BPM"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stuknięcia do %lld BPM"
+            "value" : "Wibracje do %lld BPM"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bilek dokunuşları en fazla %lld BPM"
+            "value" : "Bilek titreşimi en fazla %lld BPM"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Handledsslag upp till %lld BPM"
+            "value" : "Knackningar på handleden upp till %lld BPM"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slag på håndleddet op til %lld BPM"
+            "value" : "Vibrationer på håndleddet op til %lld BPM"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slag på håndleddet opptil %lld BPM"
+            "value" : "Vibrasjoner på håndleddet opptil %lld BPM"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rannenapautukset enintään %lld BPM"
+            "value" : "Rannevärinä enintään %lld BPM"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ťukání na zápěstí do %lld BPM"
+            "value" : "Vibrace na zápěstí do %lld BPM"
           }
         },
         "id" : {
@@ -872,19 +872,19 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χτυπήματα καρπού έως %lld BPM"
+            "value" : "Δονήσεις στον καρπό έως %lld BPM"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ข้อมือสั่นได้ถึง %lld BPM"
+            "value" : "สั่นที่ข้อมือได้สูงสุด %lld BPM"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "نقرات المعصم حتى %lld BPM"
+            "value" : "اهتزازات المعصم حتى %lld BPM"
           }
         }
       }
@@ -942,7 +942,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld battiti per battuta"
+            "value" : "Movimenti per battuta: %lld"
           }
         },
         "en-GB" : {
@@ -954,7 +954,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld долей в такте"
+            "value" : "Долей в такте: %lld"
           }
         },
         "nl" : {
@@ -966,7 +966,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld miar w takcie"
+            "value" : "Uderzenia w takcie: %lld"
           }
         },
         "tr" : {
@@ -1002,7 +1002,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld dob v taktu"
+            "value" : "Počet dob v taktu: %lld"
           }
         },
         "id" : {
@@ -1020,7 +1020,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld χρόνοι ανά μέτρο"
+            "value" : "%lld χτύποι ανά μέτρο"
           }
         },
         "th" : {
@@ -1126,7 +1126,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cambia il numero di battiti"
+            "value" : "Cambia il numero di movimenti"
           }
         },
         "en-GB" : {
@@ -1150,7 +1150,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zmienia liczbę miar"
+            "value" : "Zmienia liczbę uderzeń"
           }
         },
         "tr" : {
@@ -1168,7 +1168,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skifter antallet af slag"
+            "value" : "Ændrer antallet af slag"
           }
         },
         "nb" : {
@@ -1204,7 +1204,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αλλάζει τον αριθμό των χρόνων"
+            "value" : "Αλλάζει τον αριθμό των χτύπων"
           }
         },
         "th" : {
@@ -1226,7 +1226,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "タップで手首の拍をスタート"
+            "value" : "タップで手首の振動を開始"
           }
         },
         "de" : {
@@ -1256,13 +1256,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Touchez pour démarrer au poignet"
+            "value" : "Touche pour démarrer au poignet"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "눌러서 손목으로 시작"
+            "value" : "눌러서 손목 진동 시작"
           }
         },
         "zh-Hant" : {
@@ -1274,7 +1274,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tocca per iniziare al polso"
+            "value" : "Tocca per avviarlo al polso"
           }
         },
         "en-GB" : {
@@ -1304,7 +1304,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bilekte başlatmak için dokun"
+            "value" : "Bileğinizde başlatmak için dokunun"
           }
         },
         "sv" : {
@@ -1316,13 +1316,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tryk for at starte"
+            "value" : "Tryk for at starte på håndleddet"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trykk for å starte"
+            "value" : "Trykk for å starte på håndleddet"
           }
         },
         "fi" : {
@@ -1334,7 +1334,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klepnutím spustíte"
+            "value" : "Klepnutím spustíte na zápěstí"
           }
         },
         "id" : {
@@ -1346,13 +1346,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chạm để bắt đầu"
+            "value" : "Chạm để bắt đầu trên cổ tay"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πατήστε για έναρξη"
+            "value" : "Πατήστε για έναρξη στον καρπό"
           }
         },
         "th" : {
@@ -1500,7 +1500,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Τελευταία ταχύτητα"
+            "value" : "Τελευταίο τέμπο"
           }
         },
         "th" : {
@@ -1534,25 +1534,25 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Muestra tu último tempo. Tócalo para empezar los toques en la muñeca."
+            "value" : "Muestra tu último tempo. Tócalo para iniciar la vibración en la muñeca."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "显示上次的速度。轻点即开始手腕轻触。"
+            "value" : "显示上次的速度。轻点即开始手腕振动。"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mostra seu último andamento. Toque para começar os toques no pulso."
+            "value" : "Mostra seu último andamento. Toque para começar as vibrações no pulso."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Affiche votre dernier tempo. Touchez pour lancer les tapotements au poignet."
+            "value" : "Affiche ton dernier tempo. Touche pour lancer les vibrations au poignet."
           }
         },
         "ko" : {
@@ -1564,13 +1564,13 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "顯示上次的速度。輕點即開始手腕輕觸。"
+            "value" : "顯示上次的速度。輕點即開始手腕震動。"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mostra l’ultimo tempo. Tocca per avviare i tocchi al polso."
+            "value" : "Mostra l’ultimo tempo. Tocca per avviare la vibrazione al polso."
           }
         },
         "en-GB" : {
@@ -1588,49 +1588,49 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toont je laatste tempo. Tik om de polstikjes te starten."
+            "value" : "Toont je laatste tempo. Tik om de tikjes op je pols te starten."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pokazuje ostatnie tempo. Stuknij, aby uruchomić stuknięcia na nadgarstku."
+            "value" : "Pokazuje ostatnie tempo. Stuknij, aby włączyć wibracje na nadgarstku."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Son temponu gösterir. Bilek dokunuşlarını başlatmak için dokun."
+            "value" : "Son temponuzu gösterir. Bilek titreşimini başlatmak için dokunun."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Visar ditt senaste tempo. Tryck för att starta slagen på handleden."
+            "value" : "Visar ditt senaste tempo. Tryck för att starta knackningarna på handleden."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viser dit seneste tempo. Tryk for at starte slagene på håndleddet."
+            "value" : "Viser dit seneste tempo. Tryk for at starte vibrationerne på håndleddet."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viser siste tempo. Trykk for å starte slagene på håndleddet."
+            "value" : "Viser siste tempo. Trykk for å starte vibrasjonene på håndleddet."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Näyttää viimeisimmän tempon. Aloita rannenapautukset napauttamalla."
+            "value" : "Näyttää viimeisimmän tempon. Aloita rannevärinä napauttamalla."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zobrazí poslední tempo. Klepnutím spustíte ťukání na zápěstí."
+            "value" : "Zobrazí poslední tempo. Klepnutím spustíte vibrace na zápěstí."
           }
         },
         "id" : {
@@ -1648,7 +1648,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δείχνει την τελευταία ταχύτητα. Πατήστε για να ξεκινήσουν τα χτυπήματα στον καρπό."
+            "value" : "Δείχνει το τελευταίο τέμπο. Πατήστε για να ξεκινήσουν οι δονήσεις στον καρπό."
           }
         },
         "th" : {
@@ -1660,7 +1660,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يعرض آخر إيقاع استخدمته. اضغط لتبدأ نقرات المعصم."
+            "value" : "يعرض آخر إيقاع استخدمته. اضغط لتبدأ اهتزازات المعصم."
           }
         }
       }
