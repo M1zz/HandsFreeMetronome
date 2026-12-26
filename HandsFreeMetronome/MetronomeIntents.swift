@@ -138,31 +138,31 @@ struct MetronomeShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: StartMetronomeIntent(),
-            phrases: ["Start \(.applicationName)", "Start the metronome in \(.applicationName)"],
+            phrases: ["Turn on the metronome in \(.applicationName)", "Start \(.applicationName)", "Start the metronome in \(.applicationName)"],
             shortTitle: "Start Metronome",
             systemImageName: "metronome"
         )
         AppShortcut(
             intent: SetTempoIntent(),
-            phrases: ["Set the tempo in \(.applicationName)", "Change tempo in \(.applicationName)"],
+            phrases: ["Set a new tempo in \(.applicationName)", "Set the tempo in \(.applicationName)", "Change tempo in \(.applicationName)"],
             shortTitle: "Set Tempo",
             systemImageName: "dial.medium"
         )
         AppShortcut(
             intent: AdjustTempoIntent(),
-            phrases: ["\(\.$step) in \(.applicationName)", "Make \(.applicationName) \(\.$step)"],
+            phrases: ["Go \(\.$step) in \(.applicationName)", "\(\.$step) in \(.applicationName)", "Make \(.applicationName) \(\.$step)"],
             shortTitle: "Change Tempo",
             systemImageName: "plusminus"
         )
         AppShortcut(
             intent: CurrentTempoIntent(),
-            phrases: ["What's the tempo in \(.applicationName)", "Current tempo in \(.applicationName)"],
+            phrases: ["What tempo is \(.applicationName) at", "What's the tempo in \(.applicationName)", "Current tempo in \(.applicationName)"],
             shortTitle: "Current Tempo",
             systemImageName: "speaker.wave.2"
         )
         AppShortcut(
             intent: StopMetronomeIntent(),
-            phrases: ["Stop \(.applicationName)", "Stop the metronome in \(.applicationName)"],
+            phrases: ["Turn off the metronome in \(.applicationName)", "Stop \(.applicationName)", "Stop the metronome in \(.applicationName)"],
             shortTitle: "Stop Metronome",
             systemImageName: "stop.fill"
         )

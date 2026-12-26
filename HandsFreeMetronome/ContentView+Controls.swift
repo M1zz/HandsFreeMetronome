@@ -80,7 +80,7 @@ extension ContentView {
     var subdivisionCard: some View {
         let options: [(seg: Int, value: Int, label: String, name: String)] =
             [(1, 1, "1/4", String(localized: "Quarter notes")), (2, 2, "1/8", String(localized: "Eighth notes")),
-             (3, 3, "Trip", String(localized: "Triplets")), (4, 4, "1/16", String(localized: "Sixteenth notes"))]
+             (3, 3, "1/8T", String(localized: "Triplets")), (4, 4, "1/16", String(localized: "Sixteenth notes"))]
         return HStack(spacing: 8) {
             ForEach(options, id: \.value) { opt in
                 let selected = metronome.subdivision == opt.value
