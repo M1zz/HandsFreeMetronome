@@ -157,8 +157,16 @@ extension ContentView {
     func requirePro(_ feature: ProFeature) -> Bool {
         if pro.allows(feature) { return true }
         closePanels()
-        withAnimation(.easeInOut(duration: 0.3)) { paywallFeature = feature }
+        openPaywall(feature, reason: feature.rawValue)
         return false
+    }
+
+    /// Every real way into the paywall goes through here, so the statistics
+    /// say where it was opened from: a locked tool (its name), "settings",
+    /// "report" (the row under a finished practice), "link" or "sale".
+    func openPaywall(_ feature: ProFeature, reason: String) {
+        LeeoAnalyticsCenter.track(.paywallShown(reason: reason))
+        withAnimation(.easeInOut(duration: 0.3)) { paywallFeature = feature }
     }
 
     /// "close" also dismisses the tip on screen — a hands-free app can't make you
