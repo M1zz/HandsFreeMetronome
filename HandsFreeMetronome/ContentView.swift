@@ -235,13 +235,13 @@ struct ContentView: View {
                 }
                 return
             }
-            guard LeeoPaywallLink.opensPaywall(url), paywallFeature == nil else { return }
-            withAnimation(.easeInOut(duration: 0.3)) { paywallFeature = ProFeature.allCases.first }
+            guard LeeoPaywallLink.opensPaywall(url), paywallFeature == nil, let first = ProFeature.allCases.first else { return }
+            openPaywall(first, reason: "link")
         }
         // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 같은 요금제를 연다 (LeeoKit).
         .leeoSaleBanner {
-            guard paywallFeature == nil else { return }
-            withAnimation(.easeInOut(duration: 0.3)) { paywallFeature = ProFeature.allCases.first }
+            guard paywallFeature == nil, let first = ProFeature.allCases.first else { return }
+            openPaywall(first, reason: "sale")
         }
         .pedalKeys(enabled: !showOnboarding && !showWhatsNew && paywallFeature == nil
                     && panel != .tuner && panel != .commands && panel != .settings,

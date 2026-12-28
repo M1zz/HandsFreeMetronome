@@ -225,7 +225,7 @@ extension ContentView {
         } else {
             Button {
                 panel = nil
-                withAnimation(.easeInOut(duration: 0.3)) { paywallFeature = .practice }
+                openPaywall(.practice, reason: "settings")
             } label: {
                 HStack(spacing: 12) {
                     Image(systemName: "sparkles")
@@ -472,7 +472,13 @@ extension ContentView {
     var reportSheet: some View {
         NavigationStack {
             if let run = metronome.finishedRun {
-                PracticeReportView(session: run, onUseTempo: useTempo)
+                // Right after a finished run is when "raise it for me" makes sense:
+                // someone without Pro sees one quiet row for Practice mode.
+                PracticeReportView(session: run, onUseTempo: useTempo,
+                                   onPracticeMode: pro.allows(.practice) ? nil : {
+                                       panel = nil
+                                       openPaywall(.practice, reason: "report")
+                                   })
                     .navigationTitle("Today’s practice")
                     .navigationBarTitleDisplayMode(.inline)
                     .toolbar {

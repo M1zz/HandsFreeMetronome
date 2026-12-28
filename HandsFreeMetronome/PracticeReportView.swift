@@ -9,6 +9,9 @@ struct PracticeReportView: View {
     @ObservedObject var log: PracticeLog = .shared
     /// "Set this tempo" — the owner applies it.
     let onUseTempo: (Int) -> Void
+    /// Set only for someone without Pro, on the report of a run that just ended:
+    /// one row that says what Practice mode would do next time, and opens the paywall.
+    var onPracticeMode: (() -> Void)? = nil
 
     private let cue = Color.cue
     /// Chart value names — read by VoiceOver's audio graph, the same in every language.
@@ -40,6 +43,32 @@ struct PracticeReportView: View {
                     Label("Set this tempo", systemImage: "metronome")
                 }
                 .tint(cue)
+            }
+            if let onPracticeMode {
+                Section {
+                    Button(action: onPracticeMode) {
+                        HStack(alignment: .top, spacing: 12) {
+                            Image(systemName: ProFeature.practice.icon)
+                                .font(.title3)
+                                .foregroundStyle(cue)
+                                .accessibilityHidden(true)
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(ProFeature.practice.title)
+                                    .font(.body.weight(.semibold))
+                                    .foregroundStyle(Color.primary)
+                                Text(ProFeature.practice.detail)
+                                    .font(.body)
+                                    .foregroundStyle(Color.secondary)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                            Spacer(minLength: 8)
+                            Text(verbatim: "Pro")
+                                .font(.body.weight(.semibold))
+                                .foregroundStyle(cue)
+                        }
+                    }
+                    .accessibilityElement(children: .combine)
+                }
             }
         }
         // Save stays in reach at the bottom, however long the report runs.
