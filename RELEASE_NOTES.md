@@ -1,5 +1,163 @@
 # Release Notes — Not My Tempo
 
+## 2026.53.1
+
+### App Store (en)
+
+Ask Siri in more natural ways
+Practice reports now show the mode
+Wording reads more naturally throughout
+
+### App Store (ja)
+
+Siriにもっと自然な言い方で頼めます
+練習レポートに練習モードが表示されます
+表示の言葉をより自然に整えました
+
+### App Store (de-DE)
+
+Bitte Siri mit natürlicheren Sätzen
+Übungsbericht zeigt jetzt den Übungsmodus
+Texte in der App klingen jetzt natürlicher
+
+### App Store (es-ES)
+
+Pídeselo a Siri con frases más naturales
+El informe de práctica muestra el modo
+Los textos ahora suenan más naturales
+
+### App Store (es-MX)
+
+Pídeselo a Siri con frases más naturales
+El informe de práctica muestra el modo
+Los textos ahora suenan más naturales
+
+### App Store (fr-FR)
+
+Parlez à Siri plus naturellement
+Le rapport d'exercice indique le mode
+Des textes plus naturels dans toute l'app
+
+### App Store (zh-Hans)
+
+可以用更自然的说法让 Siri 帮忙
+练习报告现在会显示练习模式
+界面文字更自然、更好读
+
+### App Store (pt-BR)
+
+Peça à Siri com frases mais naturais
+O relatório de prática mostra o modo
+Textos mais naturais em todo o app
+
+### 앱스토어 (한국어)
+
+Siri에게 더 편한 말로 부탁할 수 있어요
+연습 보고서에 연습 모드가 함께 나와요
+문구를 더 자연스럽게 다듬었어요
+
+### App Store (zh-Hant)
+
+可以用更自然的說法請 Siri 幫忙
+練習報告現在會顯示練習模式
+介面文字更自然、更好讀
+
+### App Store (Italian)
+
+Chiedi a Siri con frasi più naturali
+Il report di pratica mostra la modalità
+Testi più naturali in tutta l'app
+
+### App Store (en-GB)
+
+Ask Siri in more natural ways
+Practice reports now show the mode
+Wording reads more naturally throughout
+
+### App Store (Russian)
+
+Просите Siri более естественными фразами
+В отчёте о занятии указан режим практики
+Тексты в приложении стали естественнее
+
+### App Store (Dutch)
+
+Vraag het Siri met natuurlijkere zinnen
+Oefenrapport toont nu de oefenmodus
+Teksten in de app lezen nu natuurlijker
+
+### App Store (Polish)
+
+Poproś Siri bardziej naturalnymi słowami
+Raport z ćwiczeń pokazuje teraz tryb
+Teksty w aplikacji brzmią naturalniej
+
+### App Store (Turkish)
+
+Siri'den daha doğal cümlelerle isteyin
+Çalışma raporu artık modu da gösteriyor
+Uygulamadaki metinler artık daha doğal
+
+### App Store (Swedish)
+
+Be Siri med mer naturliga fraser
+Övningsrapporten visar nu övningsläget
+Texterna i appen låter mer naturliga
+
+### App Store (Danish)
+
+Spørg Siri med mere naturlige sætninger
+Øverapporten viser nu øvetilstanden
+Teksterne i appen lyder mere naturlige
+
+### App Store (Norwegian Bokmål)
+
+Spør Siri med mer naturlige setninger
+Øvingsrapporten viser nå øvingsmodusen
+Tekstene i appen er mer naturlige
+
+### App Store (Finnish)
+
+Pyydä Siriltä luontevammilla lauseilla
+Harjoitusraportti näyttää harjoitustilan
+Sovelluksen tekstit ovat luontevampia
+
+### App Store (Czech)
+
+Řekněte si Siri přirozenějšími větami
+Přehled cvičení nově ukazuje režim
+Texty v aplikaci znějí přirozeněji
+
+### App Store (Indonesian)
+
+Minta ke Siri dengan kalimat lebih alami
+Laporan latihan kini menampilkan modenya
+Teks di aplikasi kini terasa lebih alami
+
+### App Store (Vietnamese)
+
+Nhờ Siri bằng những câu nói tự nhiên hơn
+Báo cáo luyện tập hiển thị chế độ tập
+Câu chữ trong ứng dụng tự nhiên hơn
+
+### App Store (Greek)
+
+Μιλήστε στο Siri με πιο φυσικές φράσεις
+Η αναφορά εξάσκησης δείχνει τη λειτουργία
+Πιο φυσικά κείμενα σε όλη την εφαρμογή
+
+### App Store (Thai)
+
+สั่ง Siri ด้วยคำพูดที่เป็นธรรมชาติขึ้น
+รายงานการฝึกแสดงโหมดการฝึกด้วย
+ปรับข้อความในแอปให้อ่านเป็นธรรมชาติขึ้น
+
+### App Store (Arabic)
+
+اطلب من Siri بعبارات أكثر طبيعية
+تقرير التمرين يعرض الآن وضع التمرين
+نصوص التطبيق أصبحت أكثر سلاسة
+
 ## 2026.52.2
 
 ### App Store (en)
