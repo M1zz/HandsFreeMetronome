@@ -22,28 +22,14 @@ struct PracticeReportView: View {
         List {
             Section {
                 chart
-                    .frame(height: 200)
+                    // Low enough that the first screen ends on a whole card, not a row cut by Save.
+                    .frame(height: 180)
                     .padding(.vertical, 8)
             } header: {
                 Text(session.date.formatted(date: .abbreviated, time: .shortened)
                      + " · " + duration(session.seconds))
             }
-            Section {
-                row("Tempo", value: "\(report.startBPM) → \(report.endBPM) BPM")
-                row("Top speed", value: "\(report.peakBPM) BPM",
-                    detail: String(localized: "Held for \(duration(report.peakSeconds))", locale: .app))
-                flow
-            }
-            Section {
-                row("Next time", value: String(localized: "Start at \(report.nextStart) BPM", locale: .app),
-                    detail: adviceText)
-                Button {
-                    onUseTempo(report.nextStart)
-                } label: {
-                    Label("Set this tempo", systemImage: "metronome")
-                }
-                .tint(cue)
-            }
+            // Right under the chart, so it shows without scrolling when the report opens.
             if let onPracticeMode {
                 Section {
                     Button(action: onPracticeMode) {
@@ -70,6 +56,22 @@ struct PracticeReportView: View {
                     .accessibilityElement(children: .combine)
                 }
             }
+            Section {
+                row("Tempo", value: "\(report.startBPM) → \(report.endBPM) BPM")
+                row("Top speed", value: "\(report.peakBPM) BPM",
+                    detail: String(localized: "Held for \(duration(report.peakSeconds))", locale: .app))
+                flow
+            }
+            Section {
+                row("Next time", value: String(localized: "Start at \(report.nextStart) BPM", locale: .app),
+                    detail: adviceText)
+                Button {
+                    onUseTempo(report.nextStart)
+                } label: {
+                    Label("Set this tempo", systemImage: "metronome")
+                }
+                .tint(cue)
+            }
         }
         // Save stays in reach at the bottom, however long the report runs.
         .safeAreaInset(edge: .bottom) { saveButton }
@@ -91,7 +93,8 @@ struct PracticeReportView: View {
         .disabled(saved)
         .accessibilityInputLabels(["Save"])
         .padding(.horizontal, 20)
-        .padding(.bottom, 8)
+        // Room above too, so a row scrolling past doesn't sit half under the button.
+        .padding(.vertical, 8)
         .background(Color(.systemGroupedBackground))
     }
 
