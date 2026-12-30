@@ -256,10 +256,12 @@ extension ContentView {
                 Label("Restore Purchases", systemImage: "arrow.clockwise")
                     .foregroundStyle(.secondary)
                 Spacer(minLength: 0)
-                if pro.isRestoring { ProgressView() }
+                LeeoPhaseIcon(pro.isRestoring ? .loading : .idle)
             }
         }
         .disabled(pro.isRestoring)
+        // 찾지 못했다는 글이 아래에 뜰 때 이 줄을 살짝 흔든다.
+        .leeoShake(trigger: pro.lastError, when: pro.lastError != nil && !pro.isRestoring)
         .accessibilityHint("Restores a previous Pro purchase")
         .accessibilityInputLabels(["Restore", "Restore purchases"])
         if let error = pro.lastError, !pro.isRestoring {

@@ -70,7 +70,7 @@ extension ContentView {
             Text("\(metronome.bpm)")
                 .font(.system(size: vSizeClass == .compact ? min(bigBpmSize, 84) : bigBpmSize,
                               weight: .bold, design: .rounded))
-                .monospacedDigit()
+                .leeoRolling(metronome.bpm)
                 .lineLimit(1)
                 .minimumScaleFactor(0.4)
                 .foregroundStyle(beatScale > 1.0 ? cue : Color.primary)
