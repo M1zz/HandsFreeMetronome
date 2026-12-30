@@ -92,7 +92,7 @@ struct ComebackReminderRows: View {
             Button("Notifications are off. Turn them on in Settings.") {
                 if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
             }
-            .font(.footnote)
+            .font(.body)
         }
     }
 

@@ -666,7 +666,7 @@ struct ContentView: View {
     var pedalHint: some View {
         Label("Page-turn pedal: right is faster, left is slower. Keyboard: → ← and Space to start or stop.",
               systemImage: "keyboard")
-            .font(.footnote)
+            .font(.body)
             .foregroundStyle(Color(.label).opacity(0.7))
             .fixedSize(horizontal: false, vertical: true)
             .frame(maxWidth: .infinity, alignment: .leading)

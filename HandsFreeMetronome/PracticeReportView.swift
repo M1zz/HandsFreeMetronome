@@ -173,7 +173,7 @@ struct PracticeReportView: View {
             VStack(alignment: .trailing, spacing: 2) {
                 Text(value).font(.body.weight(.semibold)).monospacedDigit()
                 if let detail {
-                    Text(detail).font(.footnote).foregroundStyle(.secondary)
+                    Text(detail).font(.body).foregroundStyle(.secondary)
                 }
             }
             .multilineTextAlignment(.trailing)
@@ -207,7 +207,7 @@ struct PracticeLogView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(session.date.formatted(date: .abbreviated, time: .shortened))
                         Text(verbatim: bpmRange(r.startBPM, r.peakBPM))
-                            .font(.footnote).foregroundStyle(.secondary).monospacedDigit()
+                            .font(.body).foregroundStyle(.secondary).monospacedDigit()
                     }
                 }
             }

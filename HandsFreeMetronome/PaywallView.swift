@@ -118,7 +118,7 @@ struct PaywallView: View {
             comparisonTable.padding(.top, 12)
         } label: {
             Text("Compare all features")
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundStyle(.secondary)
         }
         .tint(.secondary)
@@ -131,7 +131,7 @@ struct PaywallView: View {
                 Text("Free").gridColumnAlignment(.center)
                 Text(verbatim: "Pro").gridColumnAlignment(.center)
             }
-            .font(.subheadline.weight(.semibold))
+            .font(.body.weight(.semibold))
             .foregroundStyle(.secondary)
             .accessibilityHidden(true)
             Divider().gridCellColumns(3)
@@ -171,7 +171,7 @@ struct PaywallView: View {
                     .font(.body.weight(.bold))
                     .foregroundStyle(cue)
             } else {
-                Text(verbatim: "–").foregroundStyle(.secondary)
+                Text(verbatim: "-").foregroundStyle(.secondary)
             }
         }
         .frame(minWidth: 48)
@@ -219,7 +219,7 @@ struct PaywallView: View {
                         .font(.body.weight(.semibold))
                     if let note = caption(t) {
                         Text(note)
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -267,13 +267,13 @@ struct PaywallView: View {
         VStack(spacing: 10) {
             // Opened again from the member card: nothing left to sell.
             if store.isPro {
-                Label("Pro unlocked — thank you!", systemImage: "checkmark.seal.fill").font(.headline)
+                Label("Pro unlocked. Thank you!", systemImage: "checkmark.seal.fill").font(.headline)
             } else {
                 buyButton
             }
             if let error = store.lastError {
                 Text(error)
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -366,7 +366,7 @@ struct PaywallView: View {
     private var renewalDisclosure: some View {
         if let yearly {
             Text("The yearly plan auto-renews at \(yearly.displayPrice)/year until cancelled at least 24 hours before renewal, in Settings > Apple Account > Subscriptions. Lifetime is a single one-time charge.")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -406,7 +406,7 @@ struct PaywallView: View {
                 Link("Terms of Use (EULA)", destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!)
             }
         }
-        .font(.subheadline)
+        .font(.body)
         .tint(cue)
         .padding(.bottom, 6)
     }

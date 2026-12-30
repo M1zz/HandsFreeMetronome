@@ -38,7 +38,7 @@ extension ContentView {
                 .accessibilityInputLabels(["Tempo"])
                 .accessibilityAction(named: "Tap tempo") { tapTempo() }   // VoiceOver keeps tap-tempo
             Text(tempoSubtitle)
-                .font(isStand ? .system(size: standTempoSize * 0.3, weight: .semibold, design: .rounded) : .subheadline)
+                .font(isStand ? .system(size: standTempoSize * 0.3, weight: .semibold, design: .rounded) : .body)
                 .multilineTextAlignment(.center)
                 .lineLimit(2)
                 .fixedSize(horizontal: false, vertical: true)
@@ -136,8 +136,8 @@ extension ContentView {
         return NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
-                    Text("Every click of the measure is its own cell — \(beats * sub) clicks in all. Tap a cell to cycle it: high → low → silent.")
-                        .font(.footnote)
+                    Text("Every click of the measure is its own cell, \(beats * sub) clicks in all. Tap a cell to cycle it: high → low → silent.")
+                        .font(.body)
                         .foregroundStyle(.secondary)
                     if sub == 1 {
                         // Undivided: a single row, one cell per beat, numbered below.
@@ -254,7 +254,7 @@ extension ContentView {
     var presetsSection: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text("Presets")
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
             if metronome.accentPresets.isEmpty {
                 // Empty state with its own way out: the save button lives inside it.
                 ContentUnavailableView {
@@ -273,13 +273,13 @@ extension ContentView {
                     } label: {
                         VStack(alignment: .leading, spacing: 1) {
                             Text(preset.name)
-                                .font(.subheadline.weight(.semibold))
+                                .font(.body.weight(.semibold))
                                 .foregroundStyle(.primary)
                                 // Long song names keep their start and end ("Bossa … outro").
                                 .lineLimit(2)
                                 .truncationMode(.middle)
                             Text("\(preset.beats)/4 · \(MetronomeEngine.subdivisionName(for: preset.sub))")
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -315,7 +315,7 @@ extension ContentView {
             showSavePreset = true
         } label: {
             Label("Save current pattern…", systemImage: "plus.circle.fill")
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundStyle(cue)
         }
         .accessibilityInputLabels(["Save pattern", "Save preset"])
@@ -338,7 +338,7 @@ extension ContentView {
             Text(voice.isListening
                  ? (lastCommandText.isEmpty ? String(localized: "Listening…") : lastCommandText)
                  : micMessage)
-                .font(.subheadline.weight(voice.isListening && !lastCommandText.isEmpty ? .semibold : .regular))
+                .font(.body.weight(voice.isListening && !lastCommandText.isEmpty ? .semibold : .regular))
                 // Mic off: this line is the instruction for turning it back on,
                 // so it reads at full contrast (the audit flagged grey-on-card).
                 .foregroundStyle(voice.isListening
@@ -560,12 +560,12 @@ extension ContentView {
             VStack {
                 HStack(spacing: 12) {
                     Label("Say \u{201C}\(voiceWord(.close))\u{201D} or tap to dismiss", systemImage: "xmark.circle")
-                        .font(.footnote.weight(.medium)).foregroundStyle(.white)
+                        .font(.body.weight(.medium)).foregroundStyle(.white)
                         .lineLimit(2).minimumScaleFactor(0.8)
                     Spacer(minLength: 8)
                     Button { dismissHelpMarks(); present(.commands) } label: {
                         Text("All commands")
-                            .font(.footnote.weight(.bold))
+                            .font(.body.weight(.bold))
                             .foregroundStyle(Color.onCue)
                             .padding(.horizontal, 12).padding(.vertical, 7)
                             .background(Capsule().fill(cue))
@@ -584,8 +584,8 @@ extension ContentView {
     /// A small "say …" callout tag placed next to a highlighted control.
     func helpPill(_ phrase: String) -> some View {
         VStack(alignment: .leading, spacing: 1) {
-            Text("say").font(.caption2.weight(.bold)).foregroundStyle(cue)
-            Text(phrase).font(.footnote.weight(.semibold)).foregroundStyle(.primary)
+            Text("say").font(.body.weight(.bold)).foregroundStyle(cue)
+            Text(phrase).font(.body.weight(.semibold)).foregroundStyle(.primary)
         }
         .padding(.horizontal, 12).padding(.vertical, 8)
         .background(RoundedRectangle(cornerRadius: 12, style: .continuous)

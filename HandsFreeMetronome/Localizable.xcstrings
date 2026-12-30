@@ -3165,7 +3165,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schlag und Tempo ganz groß, aus einem Meter Entfernung lesbar – direkt neben deiner Noten-App. Das Tempo änderst du mit dem Blätterpedal."
+            "value" : "Schlag und Tempo ganz groß, aus einem Meter Entfernung lesbar, direkt neben deiner Noten-App. Das Tempo änderst du mit dem Blätterpedal."
           }
         },
         "el" : {
@@ -3249,7 +3249,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Крупные доли и темп видны с метра — прямо рядом с приложением для нот. Темп меняется педалью перелистывания."
+            "value" : "Крупные доли и темп видны с метра, прямо рядом с приложением для нот. Темп меняется педалью перелистывания."
           }
         },
         "sv" : {
@@ -3313,7 +3313,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Etwas unter der Stelle, wo es schwer wurde – so kommst du aufgewärmt dort an."
+            "value" : "Etwas unter der Stelle, wo es schwer wurde, so kommst du aufgewärmt dort an."
           }
         },
         "el" : {
@@ -5277,7 +5277,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pyydä Siriä käynnistämään klikki tai vaihtamaan tempoa – sovelluksen nimeä ei tarvitse sanoa."
+            "value" : "Pyydä Siriä käynnistämään klikki tai vaihtamaan tempoa. Sovelluksen nimeä ei tarvitse sanoa."
           }
         },
         "fr" : {
@@ -9389,7 +9389,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Команды — английские слова"
+            "value" : "Команды: английские слова"
           }
         },
         "sv" : {
@@ -10435,7 +10435,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Только счётчики — например, сколько устройств используют приложение, — и отчёты о сбоях. Никакого звука, настроек и личных данных. Вступает в силу со следующего запуска."
+            "value" : "Только счётчики (например, сколько устройств используют приложение) и отчёты о сбоях. Никакого звука, настроек и личных данных. Вступает в силу со следующего запуска."
           }
         },
         "sv" : {
@@ -11074,7 +11074,7 @@
         }
       }
     },
-    "Design every click of the measure — high, low, or silent — and save patterns per song." : {
+    "Design every click of the measure (high, low, or silent) and save patterns per song." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -11085,31 +11085,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nastavte každý klik taktu – vysoký, nízký nebo bez zvuku – a ukládejte vzorce pro jednotlivé skladby."
+            "value" : "Nastavte každý klik taktu (vysoký, nízký nebo bez zvuku) a ukládejte vzorce pro jednotlivé skladby."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Indstil hvert klik i taktten – højt, lavt eller lydløst – og gem mønstre for hver sang."
+            "value" : "Indstil hvert klik i taktten (højt, lavt eller lydløst) og gem mønstre for hver sang."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gestalte jeden Klick im Takt – hoch, tief oder stumm – und sichere Muster für jeden Song."
+            "value" : "Gestalte jeden Klick im Takt (hoch, tief oder stumm) und sichere Muster für jeden Song."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ορίστε κάθε κλικ του μέτρου — υψηλό, χαμηλό ή σιωπηλό — και αποθηκεύστε μοτίβα για κάθε κομμάτι."
+            "value" : "Ορίστε κάθε κλικ του μέτρου (υψηλό, χαμηλό ή σιωπηλό) και αποθηκεύστε μοτίβα για κάθε κομμάτι."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Design every click of the bar — high, low, or silent — and save patterns per song."
+            "value" : "Design every click of the bar (high, low, or silent) and save patterns per song."
           }
         },
         "es" : {
@@ -11127,19 +11127,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Règle chaque clic de la mesure — aigu, grave ou muet — et enregistre un motif par morceau."
+            "value" : "Règle chaque clic de la mesure (aigu, grave ou muet) et enregistre un motif par morceau."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atur setiap klik dalam birama — tinggi, rendah, atau senyap — dan simpan pola untuk tiap lagu."
+            "value" : "Atur setiap klik dalam birama (tinggi, rendah, atau senyap) dan simpan pola untuk tiap lagu."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Definisci ogni click della battuta — acuto, grave o silenzioso — e salva gli schemi per ogni brano."
+            "value" : "Definisci ogni click della battuta (acuto, grave o silenzioso) e salva gli schemi per ogni brano."
           }
         },
         "ja" : {
@@ -11157,37 +11157,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Still inn hvert klikk i takten – høyt, lavt eller stille – og lagre mønstre for hver sang."
+            "value" : "Still inn hvert klikk i takten (høyt, lavt eller stille) og lagre mønstre for hver sang."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stel elke klik van de maat in — hoog, laag of stil — en bewaar patronen per nummer."
+            "value" : "Stel elke klik van de maat in (hoog, laag of stil) en bewaar patronen per nummer."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ustaw każde kliknięcie taktu — wysokie, niskie lub wyciszone — i zapisuj wzorce dla każdego utworu."
+            "value" : "Ustaw każde kliknięcie taktu (wysokie, niskie lub wyciszone) i zapisuj wzorce dla każdego utworu."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Defina cada clique do compasso — agudo, grave ou mudo — e salve padrões para cada música."
+            "value" : "Defina cada clique do compasso (agudo, grave ou mudo) e salve padrões para cada música."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Настройте каждый клик такта — высокий, низкий или без звука — и сохраняйте рисунки для каждой пьесы."
+            "value" : "Настройте каждый клик такта (высокий, низкий или без звука) и сохраняйте рисунки для каждой пьесы."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Utforma varje klick i takten – högt, lågt eller tyst – och spara mönster för varje låt."
+            "value" : "Utforma varje klick i takten (högt, lågt eller tyst) och spara mönster för varje låt."
           }
         },
         "th" : {
@@ -11205,7 +11205,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thiết kế từng tiếng gõ trong ô nhịp — cao, thấp hoặc im lặng — và lưu mẫu cho từng bài hát."
+            "value" : "Thiết kế từng tiếng gõ trong ô nhịp (cao, thấp hoặc im lặng) và lưu mẫu cho từng bài hát."
           }
         },
         "zh-Hans" : {
@@ -11819,7 +11819,7 @@
         }
       }
     },
-    "Double-tap here to open the accent grid — set every click of the measure high, low, or silent, and save patterns as presets." : {
+    "Double-tap here to open the accent grid. Set every click of the measure high, low, or silent, and save patterns as presets." : {
       "comment" : "A hint that instructs the user to double-tap on the accent grid to set the accent for each note in a measure.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -11844,7 +11844,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe hier doppelt, um das Akzentraster zu öffnen – stelle jeden Klick im Takt auf hoch, tief oder stumm und sichere Muster als Presets."
+            "value" : "Tippe hier doppelt, um das Akzentraster zu öffnen. Stelle jeden Klick im Takt auf hoch, tief oder stumm und sichere Muster als Presets."
           }
         },
         "el" : {
@@ -11856,7 +11856,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Double-tap here to open the accent grid — set every click of the bar high, low, or silent, and save patterns as presets."
+            "value" : "Double-tap here to open the accent grid. Set every click of the bar high, low, or silent, and save patterns as presets."
           }
         },
         "es" : {
@@ -11874,7 +11874,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Touche deux fois ici pour ouvrir la grille d’accents — règle chaque clic de la mesure en aigu, grave ou muet, et enregistre tes motifs en préréglages."
+            "value" : "Touche deux fois ici pour ouvrir la grille d’accents. Règle chaque clic de la mesure en aigu, grave ou muet, et enregistre tes motifs en préréglages."
           }
         },
         "id" : {
@@ -11922,7 +11922,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toque duas vezes aqui para abrir a grade de acentos — deixe cada clique do compasso agudo, grave ou mudo e salve os padrões como presets."
+            "value" : "Toque duas vezes aqui para abrir a grade de acentos. Deixe cada clique do compasso agudo, grave ou mudo e salve os padrões como presets."
           }
         },
         "ru" : {
@@ -11934,7 +11934,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dubbeltryck här för att öppna accentrutnätet – ställ in varje klick i takten som högt, lågt eller tyst och spara mönster som förinställningar."
+            "value" : "Dubbeltryck här för att öppna accentrutnätet. Ställ in varje klick i takten som högt, lågt eller tyst och spara mönster som förinställningar."
           }
         },
         "th" : {
@@ -11969,7 +11969,7 @@
         }
       }
     },
-    "Double-tap the subdivision card to edit the full measure — each cell cycles high → low → silent, and patterns can be saved as named presets." : {
+    "Double-tap the subdivision card to edit the full measure. Each cell cycles high → low → silent, and patterns can be saved as named presets." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -11992,7 +11992,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe doppelt auf die Unterteilungskarte, um den ganzen Takt zu bearbeiten – jede Zelle wechselt hoch → tief → stumm, und Muster lassen sich als benannte Presets sichern."
+            "value" : "Tippe doppelt auf die Unterteilungskarte, um den ganzen Takt zu bearbeiten. Jede Zelle wechselt hoch → tief → stumm, und Muster lassen sich als benannte Presets sichern."
           }
         },
         "el" : {
@@ -12004,7 +12004,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Double-tap the subdivision card to edit the full bar — each cell cycles high → low → silent, and patterns can be saved as named presets."
+            "value" : "Double-tap the subdivision card to edit the full bar. Each cell cycles high → low → silent, and patterns can be saved as named presets."
           }
         },
         "es" : {
@@ -12022,7 +12022,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Touche deux fois la carte de subdivision pour modifier toute la mesure — chaque case alterne aigu → grave → muet, et tes motifs s’enregistrent en préréglages nommés."
+            "value" : "Touche deux fois la carte de subdivision pour modifier toute la mesure. Chaque case alterne aigu → grave → muet, et tes motifs s’enregistrent en préréglages nommés."
           }
         },
         "id" : {
@@ -12070,7 +12070,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toque duas vezes no cartão de subdivisão para editar o compasso inteiro — cada célula alterna agudo → grave → mudo, e os padrões podem ser salvos como presets com nome."
+            "value" : "Toque duas vezes no cartão de subdivisão para editar o compasso inteiro. Cada célula alterna agudo → grave → mudo, e os padrões podem ser salvos como presets com nome."
           }
         },
         "ru" : {
@@ -12082,7 +12082,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dubbeltryck på underdelningskortet för att redigera hela takten – varje ruta växlar hög → låg → tyst, och mönster kan sparas som förinställningar med namn."
+            "value" : "Dubbeltryck på underdelningskortet för att redigera hela takten. Varje ruta växlar hög → låg → tyst, och mönster kan sparas som förinställningar med namn."
           }
         },
         "th" : {
@@ -12112,7 +12112,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "連點兩下細分卡片即可編輯整個小節——每個格子會依「高音 → 低音 → 靜音」循環，節奏型態還能命名並存成預設組。"
+            "value" : "連點兩下細分卡片即可編輯整個小節。每個格子會依「高音 → 低音 → 靜音」循環，節奏型態還能命名並存成預設組。"
           }
         }
       }
@@ -14012,7 +14012,7 @@
         }
       }
     },
-    "Every click of the measure is its own cell — %lld clicks in all. Tap a cell to cycle it: high → low → silent." : {
+    "Every click of the measure is its own cell, %lld clicks in all. Tap a cell to cycle it: high → low → silent." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -14023,31 +14023,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Každý klik taktu má vlastní políčko – celkem jich je %lld. Klepnutím na políčko ho přepnete: vysoký → nízký → bez zvuku."
+            "value" : "Každý klik taktu má vlastní políčko, celkem jich je %lld. Klepnutím na políčko ho přepnete: vysoký → nízký → bez zvuku."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvert klik i taktten har sin egen celle – i alt %lld klik. Tryk på en celle for at skifte: høj → lav → lydløs."
+            "value" : "Hvert klik i taktten har sin egen celle, i alt %lld klik. Tryk på en celle for at skifte: høj → lav → lydløs."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeder Klick im Takt ist eine eigene Zelle – insgesamt %lld Klicks. Tippe auf eine Zelle, um sie zu wechseln: hoch → tief → stumm."
+            "value" : "Jeder Klick im Takt ist eine eigene Zelle, insgesamt %lld Klicks. Tippe auf eine Zelle, um sie zu wechseln: hoch → tief → stumm."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κάθε κλικ του μέτρου έχει το δικό του κελί — %lld κλικ συνολικά. Πατήστε ένα κελί για εναλλαγή: υψηλό → χαμηλό → σιωπηλό."
+            "value" : "Κάθε κλικ του μέτρου έχει το δικό του κελί, %lld κλικ συνολικά. Πατήστε ένα κελί για εναλλαγή: υψηλό → χαμηλό → σιωπηλό."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Every click of the bar is its own cell — %lld clicks in all. Tap a cell to cycle it: high → low → silent."
+            "value" : "Every click of the bar is its own cell, %lld clicks in all. Tap a cell to cycle it: high → low → silent."
           }
         },
         "es" : {
@@ -14059,19 +14059,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tahdin jokaisella klikillä on oma ruutunsa – klikkejä on yhteensä %lld. Vaihda ruudun ääntä napauttamalla: korkea → matala → äänetön."
+            "value" : "Tahdin jokaisella klikillä on oma ruutunsa, klikkejä on yhteensä %lld. Vaihda ruudun ääntä napauttamalla: korkea → matala → äänetön."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaque clic de la mesure a sa case — %lld clics en tout. Touche une case pour la faire changer : aigu → grave → muet."
+            "value" : "Chaque clic de la mesure a sa case, %lld clics en tout. Touche une case pour la faire changer : aigu → grave → muet."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Setiap klik dalam birama punya selnya sendiri — total %lld klik. Ketuk sel untuk menggantinya: tinggi → rendah → senyap."
+            "value" : "Setiap klik dalam birama punya selnya sendiri, total %lld klik. Ketuk sel untuk menggantinya: tinggi → rendah → senyap."
           }
         },
         "it" : {
@@ -14095,37 +14095,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvert klikk i takten har sin egen rute – %lld klikk til sammen. Trykk på en rute for å bytte: høy → lav → stille."
+            "value" : "Hvert klikk i takten har sin egen rute, %lld klikk til sammen. Trykk på en rute for å bytte: høy → lav → stille."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elke klik van de maat heeft een eigen cel — %lld klikken in totaal. Tik op een cel om te wisselen: hoog → laag → stil."
+            "value" : "Elke klik van de maat heeft een eigen cel, %lld klikken in totaal. Tik op een cel om te wisselen: hoog → laag → stil."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Każde kliknięcie taktu ma własną komórkę — łącznie %lld. Dotknij komórki, aby ją przełączyć: wysoki → niski → wyciszony."
+            "value" : "Każde kliknięcie taktu ma własną komórkę, łącznie %lld. Dotknij komórki, aby ją przełączyć: wysoki → niski → wyciszony."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada clique do compasso tem sua própria célula — %lld cliques no total. Toque numa célula para alternar: agudo → grave → mudo."
+            "value" : "Cada clique do compasso tem sua própria célula, %lld cliques no total. Toque numa célula para alternar: agudo → grave → mudo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Каждый клик такта — отдельная ячейка, всего их %lld. Нажимайте на ячейку, чтобы переключать: высокий → низкий → тишина."
+            "value" : "Каждый клик такта занимает отдельную ячейку, всего их %lld. Нажимайте на ячейку, чтобы переключать: высокий → низкий → тишина."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Varje klick i takten har sin egen ruta – %lld klick totalt. Tryck på en ruta för att växla: hög → låg → tyst."
+            "value" : "Varje klick i takten har sin egen ruta, %lld klick totalt. Tryck på en ruta för att växla: hög → låg → tyst."
           }
         },
         "th" : {
@@ -14143,7 +14143,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mỗi tiếng gõ trong ô nhịp là một ô riêng — tổng cộng %lld tiếng. Chạm vào ô để đổi: cao → thấp → im lặng."
+            "value" : "Mỗi tiếng gõ trong ô nhịp là một ô riêng, tổng cộng %lld tiếng. Chạm vào ô để đổi: cao → thấp → im lặng."
           }
         },
         "zh-Hans" : {
@@ -14308,7 +14308,7 @@
         }
       }
     },
-    "Everything here also works by voice — see the commands below." : {
+    "Everything here also works by voice. See the commands below." : {
       "comment" : "A description of the commands that can be spoken.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -14321,31 +14321,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vše zde funguje i hlasem – příkazy najdete níže."
+            "value" : "Vše zde funguje i hlasem. Příkazy najdete níže."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alt her virker også med stemmen – se kommandoerne nedenfor."
+            "value" : "Alt her virker også med stemmen. Se kommandoerne nedenfor."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles hier geht auch per Stimme – die Befehle stehen unten."
+            "value" : "Alles hier geht auch per Stimme. Die Befehle stehen unten."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Όλα εδώ λειτουργούν και με τη φωνή — δείτε τις εντολές παρακάτω."
+            "value" : "Όλα εδώ λειτουργούν και με τη φωνή. Δείτε τις εντολές παρακάτω."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Everything here also works by voice — see the commands below."
+            "value" : "Everything here also works by voice. See the commands below."
           }
         },
         "es" : {
@@ -14357,19 +14357,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaikki tämä toimii myös äänellä – komennot ovat alla."
+            "value" : "Kaikki tämä toimii myös äänellä. Komennot ovat alla."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tout cela marche aussi à la voix — les commandes sont juste en dessous."
+            "value" : "Tout cela marche aussi à la voix. Les commandes sont juste en dessous."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Semua ini juga bisa dengan suara — lihat perintah di bawah."
+            "value" : "Semua ini juga bisa dengan suara. Lihat perintah di bawah."
           }
         },
         "it" : {
@@ -14393,37 +14393,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alt her fungerer også med stemmen – se kommandoene nedenfor."
+            "value" : "Alt her fungerer også med stemmen. Se kommandoene nedenfor."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles hier werkt ook met je stem — zie de commando’s hieronder."
+            "value" : "Alles hier werkt ook met je stem. Zie de commando’s hieronder."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wszystko tutaj działa też głosem — polecenia znajdziesz poniżej."
+            "value" : "Wszystko tutaj działa też głosem. Polecenia znajdziesz poniżej."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tudo aqui também funciona por voz — veja os comandos abaixo."
+            "value" : "Tudo aqui também funciona por voz. Veja os comandos abaixo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Всё это работает и голосом — команды ниже."
+            "value" : "Всё это работает и голосом. Команды ниже."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Allt här fungerar även med rösten – se kommandona nedan."
+            "value" : "Allt här fungerar även med rösten. Se kommandona nedan."
           }
         },
         "th" : {
@@ -14441,7 +14441,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mọi thứ ở đây đều dùng được bằng giọng nói — xem các lệnh bên dưới."
+            "value" : "Mọi thứ ở đây đều dùng được bằng giọng nói. Xem các lệnh bên dưới."
           }
         },
         "zh-Hans" : {
@@ -14928,7 +14928,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spür den Takt als lautloses Tippen am Handgelenk und ändere das Tempo mit der Digital Crown – auch ohne iPhone."
+            "value" : "Spür den Takt als lautloses Tippen am Handgelenk und ändere das Tempo mit der Digital Crown, auch ohne iPhone."
           }
         },
         "el" : {
@@ -15012,7 +15012,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ощущайте доли как беззвучную вибрацию на запястье и меняйте темп колёсиком Digital Crown — даже без iPhone."
+            "value" : "Ощущайте доли как беззвучную вибрацию на запястье и меняйте темп колёсиком Digital Crown, даже без iPhone."
           }
         },
         "sv" : {
@@ -16563,7 +16563,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du hast einen Code für Pro? Gib ihn direkt in der App ein – im Pro-Bildschirm oder unter Sprachbefehle."
+            "value" : "Du hast einen Code für Pro? Gib ihn direkt in der App ein: im Pro-Bildschirm oder unter Sprachbefehle."
           }
         },
         "el" : {
@@ -16635,7 +16635,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Masz kod do Pro? Wpisz go prosto w aplikacji — na ekranie Pro lub w Poleceniach głosowych."
+            "value" : "Masz kod do Pro? Wpisz go prosto w aplikacji: na ekranie Pro lub w Poleceniach głosowych."
           }
         },
         "pt-BR" : {
@@ -16647,7 +16647,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Есть код для Pro? Введите его прямо в приложении — на экране Pro или в разделе «Голосовые команды»."
+            "value" : "Есть код для Pro? Введите его прямо в приложении: на экране Pro или в разделе «Голосовые команды»."
           }
         },
         "sv" : {
@@ -17091,7 +17091,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Голосовые команды — руки свободны"
+            "value" : "Голосовые команды: руки свободны"
           }
         },
         "sv" : {
@@ -18326,7 +18326,7 @@
         }
       }
     },
-    "In orbit view, tap the ring while playing — every click (including subdivisions) is a target. The moving dot leaves a ghost where your tap landed, and coloured counters tally Perfect / Good / Bad until you stop." : {
+    "In orbit view, tap the ring while playing. Every click (including subdivisions) is a target. The moving dot leaves a ghost where your tap landed, and coloured counters tally Perfect / Good / Bad until you stop." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -18337,31 +18337,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V zobrazení oběžné dráhy během hraní klepejte na kruh – cílem je každý klik, včetně dělení. Pohybující se tečka zanechá stopu v místě vašeho klepnutí a barevná počítadla sčítají Perfektně / Dobře / Špatně, dokud nezastavíte."
+            "value" : "V zobrazení oběžné dráhy během hraní klepejte na kruh. Cílem je každý klik, včetně dělení. Pohybující se tečka zanechá stopu v místě vašeho klepnutí a barevná počítadla sčítají Perfektně / Dobře / Špatně, dokud nezastavíte."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I kredsløbsvisningen trykker du på ringen, mens metronomen spiller – hvert klik (også underdelinger) er et mål. Den bevægelige prik efterlader et spor, hvor dit tryk landede, og farvede tællere summerer Perfekt / Godt / Dårligt, indtil du stopper."
+            "value" : "I kredsløbsvisningen trykker du på ringen, mens metronomen spiller. Hvert klik (også underdelinger) er et mål. Den bevægelige prik efterlader et spor, hvor dit tryk landede, og farvede tællere summerer Perfekt / Godt / Dårligt, indtil du stopper."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe in der Orbit-Ansicht bei laufendem Metronom auf den Ring – jeder Klick (auch Unterteilungen) ist ein Ziel. Der wandernde Punkt hinterlässt eine Spur an der Stelle, an der du getippt hast, und farbige Zähler erfassen Perfekt / Gut / Daneben, bis du stoppst."
+            "value" : "Tippe in der Orbit-Ansicht bei laufendem Metronom auf den Ring. Jeder Klick (auch Unterteilungen) ist ein Ziel. Der wandernde Punkt hinterlässt eine Spur an der Stelle, an der du getippt hast, und farbige Zähler erfassen Perfekt / Gut / Daneben, bis du stoppst."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Στην προβολή τροχιάς, πατήστε τον δακτύλιο όσο παίζει ο μετρονόμος — κάθε κλικ (και οι υποδιαιρέσεις) είναι στόχος. Η κινούμενη τελεία αφήνει ίχνος εκεί που πατήσατε και έγχρωμοι μετρητές καταγράφουν Τέλεια / Καλά / Άστοχα μέχρι να σταματήσετε."
+            "value" : "Στην προβολή τροχιάς, πατήστε τον δακτύλιο όσο παίζει ο μετρονόμος. Κάθε κλικ (και οι υποδιαιρέσεις) είναι στόχος. Η κινούμενη τελεία αφήνει ίχνος εκεί που πατήσατε και έγχρωμοι μετρητές καταγράφουν Τέλεια / Καλά / Άστοχα μέχρι να σταματήσετε."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In orbit view, tap the ring while playing — every click (including subdivisions) is a target. The moving dot leaves a ghost where your tap landed, and coloured counters tally Perfect / Good / Bad until you stop."
+            "value" : "In orbit view, tap the ring while playing. Every click (including subdivisions) is a target. The moving dot leaves a ghost where your tap landed, and coloured counters tally Perfect / Good / Bad until you stop."
           }
         },
         "es" : {
@@ -18373,19 +18373,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Napauta ratanäkymässä rengasta metronomin soidessa – jokainen klikki (myös alajaot) on kohde. Liikkuva piste jättää jäljen siihen, mihin napautuksesi osui, ja värilliset laskurit laskevat osumat (Täydellinen / Hyvä / Huono), kunnes pysäytät metronomin."
+            "value" : "Napauta ratanäkymässä rengasta metronomin soidessa. Jokainen klikki (myös alajaot) on kohde. Liikkuva piste jättää jäljen siihen, mihin napautuksesi osui, ja värilliset laskurit laskevat osumat (Täydellinen / Hyvä / Huono), kunnes pysäytät metronomin."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En vue orbite, touche l’anneau pendant la lecture — chaque clic (subdivisions comprises) est une cible. Le point en mouvement laisse une trace là où ton doigt a frappé, et des compteurs en couleur font le total Parfait / Bien / Raté jusqu’à l’arrêt."
+            "value" : "En vue orbite, touche l’anneau pendant la lecture. Chaque clic (subdivisions comprises) est une cible. Le point en mouvement laisse une trace là où ton doigt a frappé, et des compteurs en couleur font le total Parfait / Bien / Raté jusqu’à l’arrêt."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Di tampilan orbit, ketuk cincin saat metronom berbunyi — setiap klik (termasuk subdivisi) adalah target. Titik yang bergerak meninggalkan jejak di tempat ketukanmu mendarat, dan penghitung berwarna menghitung Sempurna / Bagus / Meleset sampai kamu berhenti."
+            "value" : "Di tampilan orbit, ketuk cincin saat metronom berbunyi. Setiap klik (termasuk subdivisi) adalah target. Titik yang bergerak meninggalkan jejak di tempat ketukanmu mendarat, dan penghitung berwarna menghitung Sempurna / Bagus / Meleset sampai kamu berhenti."
           }
         },
         "it" : {
@@ -18409,7 +18409,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I banevisningen trykker du på ringen mens metronomen spiller – hvert klikk (også underdelinger) er et mål. Den bevegelige prikken legger igjen et spor der trykket ditt traff, og fargede tellere summerer Perfekt / Bra / Dårlig til du stopper."
+            "value" : "I banevisningen trykker du på ringen mens metronomen spiller. Hvert klikk (også underdelinger) er et mål. Den bevegelige prikken legger igjen et spor der trykket ditt traff, og fargede tellere summerer Perfekt / Bra / Dårlig til du stopper."
           }
         },
         "nl" : {
@@ -18421,13 +18421,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W widoku orbity dotykaj pierścienia, gdy metronom gra — celem jest każde kliknięcie, także podziały. Poruszający się punkt zostawia ślad w miejscu dotknięcia, a kolorowe liczniki zliczają Idealnie / Dobrze / Źle, dopóki nie zatrzymasz metronomu."
+            "value" : "W widoku orbity dotykaj pierścienia, gdy metronom gra. Celem jest każde kliknięcie, także podziały. Poruszający się punkt zostawia ślad w miejscu dotknięcia, a kolorowe liczniki zliczają Idealnie / Dobrze / Źle, dopóki nie zatrzymasz metronomu."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No visual de órbita, toque no anel enquanto o clique toca — cada clique (inclusive as subdivisões) é um alvo. A bolinha deixa uma marca onde seu toque caiu, e contadores coloridos somam Perfeito / Bom / Ruim até você parar."
+            "value" : "No visual de órbita, toque no anel enquanto o clique toca. Cada clique (inclusive as subdivisões) é um alvo. A bolinha deixa uma marca onde seu toque caiu, e contadores coloridos somam Perfeito / Bom / Ruim até você parar."
           }
         },
         "ru" : {
@@ -18439,7 +18439,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I omloppsvyn trycker du på ringen medan metronomen går – varje klick (även underdelningar) är ett mål. Den rörliga pricken lämnar ett spår där du tryckte, och färgade räknare summerar Perfekt / Bra / Dåligt tills du stoppar."
+            "value" : "I omloppsvyn trycker du på ringen medan metronomen går. Varje klick (även underdelningar) är ett mål. Den rörliga pricken lämnar ett spår där du tryckte, och färgade räknare summerar Perfekt / Bra / Dåligt tills du stoppar."
           }
         },
         "th" : {
@@ -18457,7 +18457,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ở chế độ quỹ đạo, hãy chạm vào vòng khi máy đang chạy — mỗi tiếng gõ (kể cả phần chia nhỏ) là một mục tiêu. Chấm di chuyển để lại dấu ở nơi bạn chạm, và các bộ đếm màu cộng dồn Hoàn hảo / Tốt / Trượt cho đến khi bạn dừng."
+            "value" : "Ở chế độ quỹ đạo, hãy chạm vào vòng khi máy đang chạy. Mỗi tiếng gõ (kể cả phần chia nhỏ) là một mục tiêu. Chấm di chuyển để lại dấu ở nơi bạn chạm, và các bộ đếm màu cộng dồn Hoàn hảo / Tốt / Trượt cho đến khi bạn dừng."
           }
         },
         "zh-Hans" : {
@@ -18469,7 +18469,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在軌道檢視中，播放時點選圓環——每一下（包含細分）都是目標。移動的圓點會在你點選的位置留下殘影，彩色計數器會統計 Perfect／Good／Bad，直到你停止為止。"
+            "value" : "在軌道檢視中，播放時點選圓環。每一下（包含細分）都是目標。移動的圓點會在你點選的位置留下殘影，彩色計數器會統計 Perfect／Good／Bad，直到你停止為止。"
           }
         }
       }
@@ -21611,7 +21611,7 @@
         }
       }
     },
-    "Mic/Speech blocked — enable in Settings" : {
+    "Mic/Speech blocked. Enable in Settings" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -21622,31 +21622,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon nebo rozpoznávání řeči je blokováno – povolte v Nastavení"
+            "value" : "Mikrofon nebo rozpoznávání řeči je blokováno. Povolte v Nastavení"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon/tale blokeret – slå til i Indstillinger"
+            "value" : "Mikrofon/tale blokeret. Slå til i Indstillinger"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikro/Sprache gesperrt – in Einstellungen erlauben"
+            "value" : "Mikro/Sprache gesperrt. In Einstellungen erlauben"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Μικρόφωνο/αναγνώριση ομιλίας σε αποκλεισμό — ενεργοποιήστε τα στις Ρυθμίσεις"
+            "value" : "Μικρόφωνο/αναγνώριση ομιλίας σε αποκλεισμό. Ενεργοποιήστε τα στις Ρυθμίσεις"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mic/Speech blocked — enable in Settings"
+            "value" : "Mic/Speech blocked. Enable in Settings"
           }
         },
         "es" : {
@@ -21658,19 +21658,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofoni/puheentunnistus estetty – salli Asetuksissa"
+            "value" : "Mikrofoni/puheentunnistus estetty. Salli Asetuksissa"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Micro ou reconnaissance vocale bloqués — voir Réglages"
+            "value" : "Micro ou reconnaissance vocale bloqués. Voir Réglages"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon/pengenalan ucapan diblokir — aktifkan di Pengaturan"
+            "value" : "Mikrofon/pengenalan ucapan diblokir. Aktifkan di Pengaturan"
           }
         },
         "it" : {
@@ -21682,67 +21682,67 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "マイク/音声認識がオフです — 設定で許可してください"
+            "value" : "マイク/音声認識がオフです。設定で許可してください"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "마이크/음성 인식이 차단됨 — 설정에서 켜 주세요"
+            "value" : "마이크/음성 인식이 차단됨. 설정에서 켜 주세요"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon/talegjenkjenning blokkert – slå på i Innstillinger"
+            "value" : "Mikrofon/talegjenkjenning blokkert. Slå på i Innstillinger"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Microfoon/spraak geblokkeerd — zet aan in Instellingen"
+            "value" : "Microfoon/spraak geblokkeerd. Zet aan in Instellingen"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon/mowa zablokowane — włącz w Ustawieniach"
+            "value" : "Mikrofon/mowa zablokowane. Włącz w Ustawieniach"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Microfone/fala bloqueados — ative em Ajustes"
+            "value" : "Microfone/fala bloqueados. Ative em Ajustes"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нет доступа к микрофону или распознаванию речи — включите в «Настройках»"
+            "value" : "Нет доступа к микрофону или распознаванию речи. Включите в «Настройках»"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon/taligenkänning blockerad – aktivera i Inställningar"
+            "value" : "Mikrofon/taligenkänning blockerad. Aktivera i Inställningar"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ไมค์/เสียงพูดถูกบล็อก — เปิดใช้ในการตั้งค่า"
+            "value" : "ไมค์/เสียงพูดถูกบล็อก เปิดใช้ในการตั้งค่า"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon/Konuşma engellendi — Ayarlar’dan açın"
+            "value" : "Mikrofon/Konuşma engellendi. Ayarlar’dan açın"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Micrô/giọng nói bị chặn — bật trong Cài đặt"
+            "value" : "Micrô/giọng nói bị chặn. Bật trong Cài đặt"
           }
         },
         "zh-Hans" : {
@@ -21754,7 +21754,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "麥克風／語音辨識已封鎖——請至「設定」開啟"
+            "value" : "麥克風／語音辨識已封鎖。請至「設定」開啟"
           }
         }
       }
@@ -22358,7 +22358,7 @@
         }
       }
     },
-    "Needs this app’s mic — turn off “I use iOS Voice Control” to use it." : {
+    "Needs this app’s mic. Turn off “I use iOS Voice Control” to use it." : {
       "comment" : "A description of why the user needs to allow the app to use the microphone.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -22371,31 +22371,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Potřebuje mikrofon této aplikace – vypněte „Používám Hlasové ovládání v iOS“."
+            "value" : "Potřebuje mikrofon této aplikace. Vypněte „Používám Hlasové ovládání v iOS“."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kræver appens mikrofon – slå “Jeg bruger Stemmekontrol i iOS” fra for at bruge den."
+            "value" : "Kræver appens mikrofon. Slå “Jeg bruger Stemmekontrol i iOS” fra for at bruge den."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Braucht das Mikro dieser App – schalte dafür „Ich nutze die iOS-Sprachsteuerung“ aus."
+            "value" : "Braucht das Mikro dieser App. Schalte dafür „Ich nutze die iOS-Sprachsteuerung“ aus."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρειάζεται το μικρόφωνο της εφαρμογής — απενεργοποιήστε το «Χρησιμοποιώ τον Φωνητικό έλεγχο του iOS» για να το χρησιμοποιήσετε."
+            "value" : "Χρειάζεται το μικρόφωνο της εφαρμογής. Απενεργοποιήστε το «Χρησιμοποιώ τον Φωνητικό έλεγχο του iOS» για να το χρησιμοποιήσετε."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Needs this app’s mic — turn off “I use iOS Voice Control” to use it."
+            "value" : "Needs this app’s mic. Turn off “I use iOS Voice Control” to use it."
           }
         },
         "es" : {
@@ -22407,19 +22407,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarvitsee sovelluksen mikrofonin – poista käytöstä ”Käytän iOS:n Ääniohjausta”, jotta voit käyttää sitä."
+            "value" : "Tarvitsee sovelluksen mikrofonin. Poista käytöstä ”Käytän iOS:n Ääniohjausta”, jotta voit käyttää sitä."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nécessite le micro de l’app — désactive « J’utilise le Contrôle vocal d’iOS » pour t’en servir."
+            "value" : "Nécessite le micro de l’app. Désactive « J’utilise le Contrôle vocal d’iOS » pour t’en servir."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Memerlukan mikrofon aplikasi ini — matikan “Saya memakai Kontrol Suara iOS” untuk menggunakannya."
+            "value" : "Memerlukan mikrofon aplikasi ini. Matikan “Saya memakai Kontrol Suara iOS” untuk menggunakannya."
           }
         },
         "it" : {
@@ -22443,43 +22443,43 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trenger appens mikrofon – slå av «Jeg bruker Talekontroll i iOS» for å bruke den."
+            "value" : "Trenger appens mikrofon. Slå av «Jeg bruker Talekontroll i iOS» for å bruke den."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Heeft de microfoon van deze app nodig — zet “Ik gebruik Stembediening van iOS” uit om dit te gebruiken."
+            "value" : "Heeft de microfoon van deze app nodig. Zet “Ik gebruik Stembediening van iOS” uit om dit te gebruiken."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wymaga mikrofonu tej aplikacji — wyłącz „Używam Sterowania głosowego iOS”, aby z tego korzystać."
+            "value" : "Wymaga mikrofonu tej aplikacji. Wyłącz „Używam Sterowania głosowego iOS”, aby z tego korzystać."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Precisa do microfone deste app — desative “Uso o Controle por Voz do iOS” para usar."
+            "value" : "Precisa do microfone deste app. Desative “Uso o Controle por Voz do iOS” para usar."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нужен микрофон приложения — выключите «Я использую „Управление голосом“ iOS»."
+            "value" : "Нужен микрофон приложения. Выключите «Я использую „Управление голосом“ iOS»."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kräver appens mikrofon – stäng av ”Jag använder röststyrning i iOS” för att använda den."
+            "value" : "Kräver appens mikrofon. Stäng av ”Jag använder röststyrning i iOS” för att använda den."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ต้องใช้ไมค์ของแอปนี้ — ปิด “ฉันใช้การสั่งการด้วยเสียงของ iOS” เพื่อใช้งาน"
+            "value" : "ต้องใช้ไมค์ของแอปนี้ ปิด “ฉันใช้การสั่งการด้วยเสียงของ iOS” เพื่อใช้งาน"
           }
         },
         "tr" : {
@@ -22491,7 +22491,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cần micrô của ứng dụng này — hãy tắt “Tôi dùng Khẩu lệnh của iOS” để dùng."
+            "value" : "Cần micrô của ứng dụng này. Hãy tắt “Tôi dùng Khẩu lệnh của iOS” để dùng."
           }
         },
         "zh-Hans" : {
@@ -22503,7 +22503,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要使用本 App 的麥克風——請關閉「我使用 iOS 語音控制」。"
+            "value" : "需要使用本 App 的麥克風。請關閉「我使用 iOS 語音控制」。"
           }
         }
       }
@@ -22976,7 +22976,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kein Ton erkannt – spiel einen Ton"
+            "value" : "Kein Ton erkannt. Spiel einen Ton"
           }
         },
         "el" : {
@@ -26482,7 +26482,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Педаль перелистывания: правая быстрее, левая медленнее. Клавиатура: → ← и пробел — старт и стоп."
+            "value" : "Педаль перелистывания: правая быстрее, левая медленнее. Клавиатура: → ← и пробел для старта и остановки."
           }
         },
         "sv" : {
@@ -27440,7 +27440,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spiel deine Phrase, um den Klick zu starten oder zu stoppen – auch mitten im Song. Halte jeden Ton etwa eine halbe Sekunde, damit schnelle Töne beim Spielen ihn nicht auslösen. Funktioniert, solange „Zuhören“ an ist."
+            "value" : "Spiel deine Phrase, um den Klick zu starten oder zu stoppen, auch mitten im Song. Halte jeden Ton etwa eine halbe Sekunde, damit schnelle Töne beim Spielen ihn nicht auslösen. Funktioniert, solange „Zuhören“ an ist."
           }
         },
         "el" : {
@@ -27512,7 +27512,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zagraj swoją frazę, aby włączyć lub zatrzymać klik — nawet w środku utworu. Każdy dźwięk graj przez około pół sekundy, żeby krótkie dźwięki podczas gry go nie uruchamiały. Działa, gdy włączona jest opcja Słuchaj."
+            "value" : "Zagraj swoją frazę, aby włączyć lub zatrzymać klik, nawet w środku utworu. Każdy dźwięk graj przez około pół sekundy, żeby krótkie dźwięki podczas gry go nie uruchamiały. Działa, gdy włączona jest opcja Słuchaj."
           }
         },
         "pt-BR" : {
@@ -27524,7 +27524,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сыграйте свою фразу, чтобы запустить или остановить клик — даже посреди пьесы. Держите каждую ноту около полусекунды, чтобы быстрые ноты в игре не вызывали срабатывания. Работает, пока включено прослушивание."
+            "value" : "Сыграйте свою фразу, чтобы запустить или остановить клик, даже посреди пьесы. Держите каждую ноту около полусекунды, чтобы быстрые ноты в игре не вызывали срабатывания. Работает, пока включено прослушивание."
           }
         },
         "sv" : {
@@ -29947,7 +29947,7 @@
         }
       }
     },
-    "Pro unlocked — thank you!" : {
+    "Pro unlocked. Thank you!" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -29958,31 +29958,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro je odemčeno – děkujeme!"
+            "value" : "Pro je odemčeno. Děkujeme!"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro er låst op – tak!"
+            "value" : "Pro er låst op. Tak!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro freigeschaltet – danke!"
+            "value" : "Pro freigeschaltet. Danke!"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Pro ξεκλειδώθηκε — ευχαριστούμε!"
+            "value" : "Το Pro ξεκλειδώθηκε. Ευχαριστούμε!"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro unlocked — thank you!"
+            "value" : "Pro unlocked. Thank you!"
           }
         },
         "es" : {
@@ -29994,19 +29994,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro avattu – kiitos!"
+            "value" : "Pro avattu. Kiitos!"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro débloqué — merci !"
+            "value" : "Pro débloqué. Merci !"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro terbuka — terima kasih!"
+            "value" : "Pro terbuka. Terima kasih!"
           }
         },
         "it" : {
@@ -30030,37 +30030,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro er låst opp – takk!"
+            "value" : "Pro er låst opp. Takk!"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro ontgrendeld — bedankt!"
+            "value" : "Pro ontgrendeld. Bedankt!"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro odblokowane — dziękujemy!"
+            "value" : "Pro odblokowane. Dziękujemy!"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro desbloqueado — obrigado!"
+            "value" : "Pro desbloqueado. Obrigado!"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro разблокирован — спасибо!"
+            "value" : "Pro разблокирован. Спасибо!"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro upplåst – tack!"
+            "value" : "Pro upplåst. Tack!"
           }
         },
         "th" : {
@@ -30072,13 +30072,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro açıldı — teşekkürler!"
+            "value" : "Pro açıldı. Teşekkürler!"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã mở khóa Pro — cảm ơn bạn!"
+            "value" : "Đã mở khóa Pro. Cảm ơn bạn!"
           }
         },
         "zh-Hans" : {
@@ -30090,7 +30090,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro 已解鎖——謝謝你！"
+            "value" : "Pro 已解鎖。謝謝你！"
           }
         }
       }
@@ -30391,7 +30391,7 @@
         }
       }
     },
-    "Raise the tempo automatically every few bars — push a passage faster, hands-free." : {
+    "Raise the tempo automatically every few bars: push a passage faster, hands-free." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -30402,31 +30402,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tempo se každých pár taktů samo zvýší – pasáž postupně zrychlujete a ruce zůstávají na nástroji."
+            "value" : "Tempo se každých pár taktů samo zvýší: pasáž postupně zrychlujete a ruce zůstávají na nástroji."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hæv tempoet automatisk med få takters mellemrum – få mere fart på en passage uden at slippe instrumentet."
+            "value" : "Hæv tempoet automatisk med få takters mellemrum: få mere fart på en passage uden at slippe instrumentet."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erhöhe das Tempo automatisch alle paar Takte – bring eine Passage auf Tempo, ohne die Hände zu brauchen."
+            "value" : "Erhöhe das Tempo automatisch alle paar Takte: Bring eine Passage auf Tempo, ohne die Hände zu brauchen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αυξάνει αυτόματα το τέμπο κάθε λίγα μέτρα — επιταχύνετε ένα πέρασμα χωρίς να αφήσετε το όργανο."
+            "value" : "Αυξάνει αυτόματα το τέμπο κάθε λίγα μέτρα: επιταχύνετε ένα πέρασμα χωρίς να αφήσετε το όργανο."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Raise the tempo automatically every few bars — push a passage faster, hands-free."
+            "value" : "Raise the tempo automatically every few bars: push a passage faster, hands-free."
           }
         },
         "es" : {
@@ -30444,13 +30444,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le tempo monte tout seul, par paliers de quelques mesures — pour accélérer un passage, sans les mains."
+            "value" : "Le tempo monte tout seul, par paliers de quelques mesures : pour accélérer un passage, sans les mains."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Naikkan tempo otomatis setiap beberapa birama — percepat satu bagian tanpa melepas instrumen."
+            "value" : "Naikkan tempo otomatis setiap beberapa birama: percepat satu bagian tanpa melepas instrumen."
           }
         },
         "it" : {
@@ -30474,7 +30474,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Øk tempoet automatisk med noen få takters mellomrom – få opp farten i et parti uten å slippe instrumentet."
+            "value" : "Øk tempoet automatisk med noen få takters mellomrom: få opp farten i et parti uten å slippe instrumentet."
           }
         },
         "nl" : {
@@ -30486,13 +30486,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tempo rośnie samo co kilka taktów — rozpędzaj pasaż bez odrywania rąk od instrumentu."
+            "value" : "Tempo rośnie samo co kilka taktów: rozpędzaj pasaż bez odrywania rąk od instrumentu."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suba o andamento sozinho a cada poucos compassos — acelere um trecho sem tirar as mãos do instrumento."
+            "value" : "Suba o andamento sozinho a cada poucos compassos: acelere um trecho sem tirar as mãos do instrumento."
           }
         },
         "ru" : {
@@ -30504,7 +30504,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Höj tempot automatiskt var några takter – få upp farten i ett parti utan att släppa instrumentet."
+            "value" : "Höj tempot automatiskt var några takter: få upp farten i ett parti utan att släppa instrumentet."
           }
         },
         "th" : {
@@ -30522,7 +30522,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tự tăng tốc độ sau mỗi vài ô nhịp — đẩy nhanh một đoạn nhạc mà không cần rời tay khỏi nhạc cụ."
+            "value" : "Tự tăng tốc độ sau mỗi vài ô nhịp: đẩy nhanh một đoạn nhạc mà không cần rời tay khỏi nhạc cụ."
           }
         },
         "zh-Hans" : {
@@ -30534,12 +30534,12 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每隔幾小節自動加快速度——讓樂段越練越快，完全不用動手。"
+            "value" : "每隔幾小節自動加快速度：讓樂段越練越快，完全不用動手。"
           }
         }
       }
     },
-    "Raises the tempo automatically every few bars while you play — for gradually pushing a passage faster. Stops at the target. Say “%@” anytime to open this." : {
+    "Raises the tempo automatically every few bars while you play, for gradually pushing a passage faster. Stops at the target. Say “%@” anytime to open this." : {
       "comment" : "A description of the practice mode.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -30558,25 +30558,25 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hæver tempoet automatisk med få takters mellemrum, mens du spiller – så du trin for trin øger farten i en passage. Stopper ved målet. Sig “%@” når som helst for at åbne den."
+            "value" : "Hæver tempoet automatisk med få takters mellemrum, mens du spiller, så du trin for trin øger farten i en passage. Stopper ved målet. Sig “%@” når som helst for at åbne den."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erhöht das Tempo alle paar Takte automatisch, während du spielst – so bringst du eine Passage Schritt für Schritt auf Tempo. Stoppt beim Zieltempo. Sag jederzeit „%@“, um das hier zu öffnen."
+            "value" : "Erhöht das Tempo alle paar Takte automatisch, während du spielst, so bringst du eine Passage Schritt für Schritt auf Tempo. Stoppt beim Zieltempo. Sag jederzeit „%@“, um das hier zu öffnen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αυξάνει αυτόματα το τέμπο κάθε λίγα μέτρα ενώ παίζετε — για να επιταχύνετε σταδιακά ένα πέρασμα. Σταματά στον στόχο. Πείτε «%@» όποτε θέλετε για να το ανοίξετε."
+            "value" : "Αυξάνει αυτόματα το τέμπο κάθε λίγα μέτρα ενώ παίζετε, για να επιταχύνετε σταδιακά ένα πέρασμα. Σταματά στον στόχο. Πείτε «%@» όποτε θέλετε για να το ανοίξετε."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Raises the tempo automatically every few bars while you play — for gradually pushing a passage faster. Stops at the target. Say “%@” anytime to open this."
+            "value" : "Raises the tempo automatically every few bars while you play, for gradually pushing a passage faster. Stops at the target. Say “%@” anytime to open this."
           }
         },
         "es" : {
@@ -30594,13 +30594,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Monte le tempo tout seul par paliers de quelques mesures pendant que tu joues — pour accélérer un passage petit à petit. S’arrête à l’objectif. Dis « %@ » à tout moment pour l’ouvrir."
+            "value" : "Monte le tempo tout seul par paliers de quelques mesures pendant que tu joues, pour accélérer un passage petit à petit. S’arrête à l’objectif. Dis « %@ » à tout moment pour l’ouvrir."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Menaikkan tempo otomatis setiap beberapa birama saat kamu bermain — untuk mempercepat satu bagian secara bertahap. Berhenti di tempo target. Ucapkan “%@” kapan saja untuk membukanya."
+            "value" : "Menaikkan tempo otomatis setiap beberapa birama saat kamu bermain, untuk mempercepat satu bagian secara bertahap. Berhenti di tempo target. Ucapkan “%@” kapan saja untuk membukanya."
           }
         },
         "it" : {
@@ -30624,7 +30624,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Øker tempoet automatisk med noen få takters mellomrom mens du spiller – slik at du steg for steg øker farten i et parti. Stopper ved målet. Si «%@» når som helst for å åpne dette."
+            "value" : "Øker tempoet automatisk med noen få takters mellomrom mens du spiller, slik at du steg for steg øker farten i et parti. Stopper ved målet. Si «%@» når som helst for å åpne dette."
           }
         },
         "nl" : {
@@ -30642,19 +30642,19 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobe o andamento automaticamente a cada poucos compassos enquanto você toca — para acelerar um trecho aos poucos. Para ao chegar na meta. Diga “%@” a qualquer momento para abrir."
+            "value" : "Sobe o andamento automaticamente a cada poucos compassos enquanto você toca, para acelerar um trecho aos poucos. Para ao chegar na meta. Diga “%@” a qualquer momento para abrir."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пока вы играете, темп автоматически растёт каждые несколько тактов — так удобно постепенно разгонять пассаж. На целевом темпе рост останавливается. Скажите «%@» в любой момент, чтобы открыть этот режим."
+            "value" : "Пока вы играете, темп автоматически растёт каждые несколько тактов, так удобно постепенно разгонять пассаж. На целевом темпе рост останавливается. Скажите «%@» в любой момент, чтобы открыть этот режим."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Höjer tempot automatiskt var några takter medan du spelar – för att steg för steg öka farten i ett parti. Stannar vid målet. Säg ”%@” när som helst för att öppna det här."
+            "value" : "Höjer tempot automatiskt var några takter medan du spelar, för att steg för steg öka farten i ett parti. Stannar vid målet. Säg ”%@” när som helst för att öppna det här."
           }
         },
         "th" : {
@@ -30672,7 +30672,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tự tăng tốc độ sau mỗi vài ô nhịp khi bạn chơi — để đẩy nhanh dần một đoạn nhạc. Dừng khi đạt mục tiêu. Hãy nói “%@” bất cứ lúc nào để mở."
+            "value" : "Tự tăng tốc độ sau mỗi vài ô nhịp khi bạn chơi, để đẩy nhanh dần một đoạn nhạc. Dừng khi đạt mục tiêu. Hãy nói “%@” bất cứ lúc nào để mở."
           }
         },
         "zh-Hans" : {
@@ -33824,7 +33824,7 @@
         }
       }
     },
-    "Save a pattern per song — recalling it also restores its meter and subdivision." : {
+    "Save a pattern per song. Recalling it also restores its meter and subdivision." : {
       "comment" : "A description of the saved patterns feature.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -33837,31 +33837,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukládejte vzorec pro každou skladbu – po vyvolání se obnoví i takt a dělení."
+            "value" : "Ukládejte vzorec pro každou skladbu. Po vyvolání se obnoví i takt a dělení."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gem et mønster for hver sang – når du henter det, gendannes også taktart og underdeling."
+            "value" : "Gem et mønster for hver sang. Når du henter det, gendannes også taktart og underdeling."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sichere ein Muster pro Song – beim Abrufen kommen auch Taktart und Unterteilung zurück."
+            "value" : "Sichere ein Muster pro Song. Beim Abrufen kommen auch Taktart und Unterteilung zurück."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αποθηκεύστε ένα μοτίβο για κάθε κομμάτι — όταν το ανακαλείτε, επανέρχονται και το μέτρο και η υποδιαίρεσή του."
+            "value" : "Αποθηκεύστε ένα μοτίβο για κάθε κομμάτι. Όταν το ανακαλείτε, επανέρχονται και το μέτρο και η υποδιαίρεσή του."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Save a pattern per song — recalling it also restores its metre and subdivision."
+            "value" : "Save a pattern per song. Recalling it also restores its metre and subdivision."
           }
         },
         "es" : {
@@ -33873,19 +33873,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tallenna jokaiselle kappaleelle oma kuvio – kun haet sen, myös tahtilaji ja alajako palautuvat."
+            "value" : "Tallenna jokaiselle kappaleelle oma kuvio. Kun haet sen, myös tahtilaji ja alajako palautuvat."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enregistre un motif par morceau — le rappeler rétablit aussi sa mesure et sa subdivision."
+            "value" : "Enregistre un motif par morceau. Le rappeler rétablit aussi sa mesure et sa subdivision."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Simpan satu pola untuk tiap lagu — saat dipanggil, birama dan subdivisinya ikut kembali."
+            "value" : "Simpan satu pola untuk tiap lagu. Saat dipanggil, birama dan subdivisinya ikut kembali."
           }
         },
         "it" : {
@@ -33909,25 +33909,25 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lagre et mønster for hver sang – når du henter det frem, gjenopprettes også taktart og underdeling."
+            "value" : "Lagre et mønster for hver sang. Når du henter det frem, gjenopprettes også taktart og underdeling."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bewaar een patroon per nummer — als je het oproept, komen ook de maatsoort en onderverdeling terug."
+            "value" : "Bewaar een patroon per nummer. Als je het oproept, komen ook de maatsoort en onderverdeling terug."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapisuj wzorzec dla każdego utworu — po wywołaniu wróci też jego metrum i podział."
+            "value" : "Zapisuj wzorzec dla każdego utworu. Po wywołaniu wróci też jego metrum i podział."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salve um padrão para cada música — ao carregá-lo, o compasso e a subdivisão voltam junto."
+            "value" : "Salve um padrão para cada música. Ao carregá-lo, o compasso e a subdivisão voltam junto."
           }
         },
         "ru" : {
@@ -33939,7 +33939,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spara ett mönster per låt – när du hämtar det återställs även taktart och underdelning."
+            "value" : "Spara ett mönster per låt. När du hämtar det återställs även taktart och underdelning."
           }
         },
         "th" : {
@@ -33957,7 +33957,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lưu một mẫu cho mỗi bài hát — khi gọi lại, nhịp và cách chia nhỏ cũng được khôi phục."
+            "value" : "Lưu một mẫu cho mỗi bài hát. Khi gọi lại, nhịp và cách chia nhỏ cũng được khôi phục."
           }
         },
         "zh-Hans" : {
@@ -33969,7 +33969,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "依歌曲儲存節奏型態——叫出時也會一併還原拍號與細分。"
+            "value" : "依歌曲儲存節奏型態。叫出時也會一併還原拍號與細分。"
           }
         }
       }
@@ -35463,7 +35463,7 @@
         }
       }
     },
-    "Say “%@” and play — note, cents, and an in-tune zone." : {
+    "Say “%@” and play: note, cents, and an in-tune zone." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -35474,31 +35474,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Řekněte „%@“ a hrajte – uvidíte tón, centy a pásmo, ve kterém je tón naladěný."
+            "value" : "Řekněte „%@“ a hrajte: uvidíte tón, centy a pásmo, ve kterém je tón naladěný."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sig “%@”, og spil – tone, cent og en zone for ren stemning."
+            "value" : "Sig “%@”, og spil: tone, cent og en zone for ren stemning."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sag „%@“ und spiel – Ton, Cent und ein Zielbereich."
+            "value" : "Sag „%@“ und spiel: Ton, Cent und ein Zielbereich."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πείτε «%@» και παίξτε — νότα, σεντ και ζώνη σωστού κουρδίσματος."
+            "value" : "Πείτε «%@» και παίξτε: νότα, σεντ και ζώνη σωστού κουρδίσματος."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Say “%@” and play — note, cents, and an in-tune zone."
+            "value" : "Say “%@” and play: note, cents, and an in-tune zone."
           }
         },
         "es" : {
@@ -35510,19 +35510,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sano ”%@” ja soita – sävel, sentit ja puhtaan vireen alue."
+            "value" : "Sano ”%@” ja soita: sävel, sentit ja puhtaan vireen alue."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dis « %@ » et joue — note, cents et zone de justesse."
+            "value" : "Dis « %@ » et joue : note, cents et zone de justesse."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ucapkan “%@” lalu mainkan instrumenmu — muncul nama nada, cent, dan zona nada pas."
+            "value" : "Ucapkan “%@” lalu mainkan instrumenmu: muncul nama nada, cent, dan zona nada pas."
           }
         },
         "it" : {
@@ -35546,7 +35546,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si «%@» og spill – tone, cent og en sone for ren stemming."
+            "value" : "Si «%@» og spill: tone, cent og en sone for ren stemming."
           }
         },
         "nl" : {
@@ -35564,7 +35564,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diga “%@” e toque — aparecem a nota, os cents e a zona em que o som está afinado."
+            "value" : "Diga “%@” e toque: aparecem a nota, os cents e a zona em que o som está afinado."
           }
         },
         "ru" : {
@@ -35576,7 +35576,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Säg ”%@” och spela – ton, cent och en zon för ren stämning."
+            "value" : "Säg ”%@” och spela: ton, cent och en zon för ren stämning."
           }
         },
         "th" : {
@@ -35594,7 +35594,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nói “%@” rồi chơi — hiển thị nốt, cent và vùng đúng cao độ."
+            "value" : "Nói “%@” rồi chơi: hiển thị nốt, cent và vùng đúng cao độ."
           }
         },
         "zh-Hans" : {
@@ -35606,12 +35606,12 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "說「%@」並演奏——會顯示音名、音分與音準區間。"
+            "value" : "說「%@」並演奏：會顯示音名、音分與音準區間。"
           }
         }
       }
     },
-    "Say “%@” anytime — or tap here — to see every command you can say, then “%@” to dismiss." : {
+    "Say “%@” anytime (or tap here) to see every command you can say, then “%@” to dismiss." : {
       "comment" : "A message that appears when the user taps the \"Help\" button.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -35624,31 +35624,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kdykoli řekněte „%1$@“ – nebo klepněte sem – a uvidíte všechny příkazy, pak řekněte „%2$@“ pro zavření."
+            "value" : "Kdykoli řekněte „%1$@“ (nebo klepněte sem) a uvidíte všechny příkazy, pak řekněte „%2$@“ pro zavření."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sig “%1$@” når som helst – eller tryk her – for at se alle de kommandoer, du kan sige, og derefter “%2$@” for at lukke."
+            "value" : "Sig “%1$@” når som helst (eller tryk her) for at se alle de kommandoer, du kan sige, og derefter “%2$@” for at lukke."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sag jederzeit „%1$@“ – oder tippe hier –, um alle Befehle zu sehen, und dann „%2$@“ zum Schließen."
+            "value" : "Sag jederzeit „%1$@“ (oder tippe hier), um alle Befehle zu sehen, und dann „%2$@“ zum Schließen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πείτε «%1$@» όποτε θέλετε — ή πατήστε εδώ — για να δείτε όλες τις εντολές και μετά «%2$@» για κλείσιμο."
+            "value" : "Πείτε «%1$@» όποτε θέλετε (ή πατήστε εδώ) για να δείτε όλες τις εντολές και μετά «%2$@» για κλείσιμο."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Say “%1$@” anytime — or tap here — to see every command you can say, then “%2$@” to dismiss."
+            "value" : "Say “%1$@” anytime (or tap here) to see every command you can say, then “%2$@” to dismiss."
           }
         },
         "es" : {
@@ -35660,19 +35660,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sano ”%1$@” milloin tahansa – tai napauta tästä – nähdäksesi kaikki komennot ja sulje sitten sanomalla ”%2$@”."
+            "value" : "Sano ”%1$@” milloin tahansa (tai napauta tästä) nähdäksesi kaikki komennot ja sulje sitten sanomalla ”%2$@”."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dis « %1$@ » à tout moment — ou touche ici — pour voir toutes les commandes possibles, puis « %2$@ » pour fermer."
+            "value" : "Dis « %1$@ » à tout moment (ou touche ici) pour voir toutes les commandes possibles, puis « %2$@ » pour fermer."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ucapkan “%1$@” kapan saja — atau ketuk di sini — untuk melihat semua perintah yang bisa diucapkan, lalu “%2$@” untuk menutup."
+            "value" : "Ucapkan “%1$@” kapan saja (atau ketuk di sini) untuk melihat semua perintah yang bisa diucapkan, lalu “%2$@” untuk menutup."
           }
         },
         "it" : {
@@ -35696,25 +35696,25 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si «%1$@» når som helst – eller trykk her – for å se alle kommandoene du kan si, og deretter «%2$@» for å lukke."
+            "value" : "Si «%1$@» når som helst (eller trykk her) for å se alle kommandoene du kan si, og deretter «%2$@» for å lukke."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zeg op elk moment “%1$@” — of tik hier — om alle commando’s te zien, en daarna “%2$@” om te sluiten."
+            "value" : "Zeg op elk moment “%1$@” (of tik hier) om alle commando’s te zien, en daarna “%2$@” om te sluiten."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Powiedz „%1$@” w dowolnej chwili — lub dotknij tutaj — aby zobaczyć wszystkie polecenia, a potem „%2$@”, aby zamknąć."
+            "value" : "Powiedz „%1$@” w dowolnej chwili (lub dotknij tutaj), aby zobaczyć wszystkie polecenia, a potem „%2$@”, aby zamknąć."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diga “%1$@” a qualquer momento — ou toque aqui — para ver todos os comandos que você pode dizer, e depois “%2$@” para fechar."
+            "value" : "Diga “%1$@” a qualquer momento (ou toque aqui) para ver todos os comandos que você pode dizer, e depois “%2$@” para fechar."
           }
         },
         "ru" : {
@@ -35726,7 +35726,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Säg ”%1$@” när som helst – eller tryck här – för att se alla kommandon du kan säga, och sedan ”%2$@” för att stänga."
+            "value" : "Säg ”%1$@” när som helst (eller tryck här) för att se alla kommandon du kan säga, och sedan ”%2$@” för att stänga."
           }
         },
         "th" : {
@@ -35744,7 +35744,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nói “%1$@” bất cứ lúc nào — hoặc chạm vào đây — để xem mọi lệnh có thể nói, rồi nói “%2$@” để đóng."
+            "value" : "Nói “%1$@” bất cứ lúc nào (hoặc chạm vào đây) để xem mọi lệnh có thể nói, rồi nói “%2$@” để đóng."
           }
         },
         "zh-Hans" : {
@@ -35756,7 +35756,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隨時說「%1$@」——或點選這裡——即可查看所有能說的指令，再說「%2$@」關閉。"
+            "value" : "隨時說「%1$@」（或點選這裡）即可查看所有能說的指令，再說「%2$@」關閉。"
           }
         }
       }
@@ -36357,7 +36357,7 @@
         }
       }
     },
-    "Say “%@” to raise the tempo automatically every few bars while you play — great for speed drills." : {
+    "Say “%@” to raise the tempo automatically every few bars while you play, great for speed drills." : {
       "comment" : "A description of the practice tip.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -36370,31 +36370,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Řekněte „%@“ a tempo bude během hraní samo růst každých pár taktů – skvělé na cvičení rychlosti."
+            "value" : "Řekněte „%@“ a tempo bude během hraní samo růst každých pár taktů, skvělé na cvičení rychlosti."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sig “%@” for at hæve tempoet automatisk med få takters mellemrum, mens du spiller – perfekt til hastighedsøvelser."
+            "value" : "Sig “%@” for at hæve tempoet automatisk med få takters mellemrum, mens du spiller, perfekt til hastighedsøvelser."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sag „%@“, und das Tempo steigt beim Spielen alle paar Takte automatisch – ideal fürs Tempotraining."
+            "value" : "Sag „%@“, und das Tempo steigt beim Spielen alle paar Takte automatisch, ideal fürs Tempotraining."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πείτε «%@» για αυτόματη αύξηση του τέμπο κάθε λίγα μέτρα ενώ παίζετε — ιδανικό για ασκήσεις ταχύτητας."
+            "value" : "Πείτε «%@» για αυτόματη αύξηση του τέμπο κάθε λίγα μέτρα ενώ παίζετε, ιδανικό για ασκήσεις ταχύτητας."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Say “%@” to raise the tempo automatically every few bars while you play — great for speed drills."
+            "value" : "Say “%@” to raise the tempo automatically every few bars while you play, great for speed drills."
           }
         },
         "es" : {
@@ -36406,19 +36406,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sano ”%@”, niin tempo nousee automaattisesti muutaman tahdin välein soittaessasi – loistava nopeusharjoituksiin."
+            "value" : "Sano ”%@”, niin tempo nousee automaattisesti muutaman tahdin välein soittaessasi, loistava nopeusharjoituksiin."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dis « %@ » pour faire monter le tempo par paliers de quelques mesures pendant que tu joues — idéal pour travailler la vitesse."
+            "value" : "Dis « %@ » pour faire monter le tempo par paliers de quelques mesures pendant que tu joues, idéal pour travailler la vitesse."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ucapkan “%@” untuk menaikkan tempo otomatis setiap beberapa birama saat bermain — cocok untuk latihan kecepatan."
+            "value" : "Ucapkan “%@” untuk menaikkan tempo otomatis setiap beberapa birama saat bermain, cocok untuk latihan kecepatan."
           }
         },
         "it" : {
@@ -36442,37 +36442,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si «%@» for å øke tempoet automatisk med noen få takters mellomrom mens du spiller – flott til hastighetsøvelser."
+            "value" : "Si «%@» for å øke tempoet automatisk med noen få takters mellomrom mens du spiller, flott til hastighetsøvelser."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zeg “%@” om het tempo tijdens het spelen automatisch om de paar maten te verhogen — ideaal voor snelheidsoefeningen."
+            "value" : "Zeg “%@” om het tempo tijdens het spelen automatisch om de paar maten te verhogen, ideaal voor snelheidsoefeningen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Powiedz „%@”, aby tempo rosło samo co kilka taktów podczas gry — świetne do ćwiczeń szybkości."
+            "value" : "Powiedz „%@”, aby tempo rosło samo co kilka taktów podczas gry, świetne do ćwiczeń szybkości."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diga “%@” para subir o andamento automaticamente a cada poucos compassos enquanto você toca — ótimo para treinar velocidade."
+            "value" : "Diga “%@” para subir o andamento automaticamente a cada poucos compassos enquanto você toca, ótimo para treinar velocidade."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скажите «%@», чтобы темп автоматически рос каждые несколько тактов, пока вы играете, — отлично для скоростных упражнений."
+            "value" : "Скажите «%@», чтобы темп автоматически рос каждые несколько тактов, пока вы играете. Отлично подходит для скоростных упражнений."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Säg ”%@” för att höja tempot automatiskt var några takter medan du spelar – perfekt för snabbhetsövningar."
+            "value" : "Säg ”%@” för att höja tempot automatiskt var några takter medan du spelar, perfekt för snabbhetsövningar."
           }
         },
         "th" : {
@@ -36490,7 +36490,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nói “%@” để tự tăng tốc độ sau mỗi vài ô nhịp khi bạn chơi — rất hợp để luyện tốc độ."
+            "value" : "Nói “%@” để tự tăng tốc độ sau mỗi vài ô nhịp khi bạn chơi, rất hợp để luyện tốc độ."
           }
         },
         "zh-Hans" : {
@@ -36502,7 +36502,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "說「%@」，演奏時就會每隔幾小節自動加快速度——非常適合速度練習。"
+            "value" : "說「%@」，演奏時就會每隔幾小節自動加快速度，非常適合速度練習。"
           }
         }
       }
@@ -36679,7 +36679,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sag „%1$@“, „%2$@“, „%3$@“ oder „%4$@“ – beide Hände bleiben am Instrument."
+            "value" : "Sag „%1$@“, „%2$@“, „%3$@“ oder „%4$@“, und beide Hände bleiben am Instrument."
           }
         },
         "el" : {
@@ -36763,7 +36763,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скажите «%1$@», «%2$@», «%3$@» или «%4$@» — обе руки остаются на инструменте."
+            "value" : "Скажите «%1$@», «%2$@», «%3$@» или «%4$@», и обе руки остаются на инструменте."
           }
         },
         "sv" : {
@@ -45639,7 +45639,7 @@
         }
       }
     },
-    "Tap the view icon (top-right of the beat card) — bounce → orbit → ring sweep." : {
+    "Tap the view icon (top-right of the beat card): bounce → orbit → ring sweep." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -45662,7 +45662,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe auf das Ansichtssymbol (oben rechts auf der Beat-Karte) – Ball → Orbit → Ring."
+            "value" : "Tippe auf das Ansichtssymbol (oben rechts auf der Beat-Karte): Ball → Orbit → Ring."
           }
         },
         "el" : {
@@ -45674,7 +45674,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap the view icon (top-right of the beat card) — bounce → orbit → ring sweep."
+            "value" : "Tap the view icon (top-right of the beat card): bounce → orbit → ring sweep."
           }
         },
         "es" : {
@@ -45692,7 +45692,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Touche l’icône de vue (en haut à droite de la carte des temps) — rebond → orbite → anneau."
+            "value" : "Touche l’icône de vue (en haut à droite de la carte des temps) : rebond → orbite → anneau."
           }
         },
         "id" : {
@@ -45740,7 +45740,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toque no ícone de visual (canto superior direito do cartão) — bola quicando → órbita → anel."
+            "value" : "Toque no ícone de visual (canto superior direito do cartão): bola quicando → órbita → anel."
           }
         },
         "ru" : {
@@ -45782,12 +45782,12 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "點選檢視圖示（拍子卡片右上角）——彈跳 → 軌道 → 環形掃描。"
+            "value" : "點選檢視圖示（拍子卡片右上角）：彈跳 → 軌道 → 環形掃描。"
           }
         }
       }
     },
-    "Tap to switch between the bouncing ball and the orbit ring — or say “%@” / “%@”." : {
+    "Tap to switch between the bouncing ball and the orbit ring, or say “%@” / “%@”." : {
       "comment" : "A description of the action to take to switch between the bouncing ball and the orbit ring.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -45800,31 +45800,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klepnutím přepnete mezi skákajícím míčkem a oběžným kruhem – nebo řekněte „%1$@“ / „%2$@“."
+            "value" : "Klepnutím přepnete mezi skákajícím míčkem a oběžným kruhem, nebo řekněte „%1$@“ / „%2$@“."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tryk for at skifte mellem den hoppende bold og kredsløbsringen – eller sig “%1$@” / “%2$@”."
+            "value" : "Tryk for at skifte mellem den hoppende bold og kredsløbsringen, eller sig “%1$@” / “%2$@”."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tippe, um zwischen hüpfendem Ball und Orbit-Ring zu wechseln – oder sag „%1$@“ / „%2$@“."
+            "value" : "Tippe, um zwischen hüpfendem Ball und Orbit-Ring zu wechseln, oder sag „%1$@“ / „%2$@“."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πατήστε για εναλλαγή μεταξύ της μπάλας που αναπηδά και του δακτυλίου τροχιάς — ή πείτε «%1$@» / «%2$@»."
+            "value" : "Πατήστε για εναλλαγή μεταξύ της μπάλας που αναπηδά και του δακτυλίου τροχιάς, ή πείτε «%1$@» / «%2$@»."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap to switch between the bouncing ball and the orbit ring — or say “%1$@” / “%2$@”."
+            "value" : "Tap to switch between the bouncing ball and the orbit ring, or say “%1$@” / “%2$@”."
           }
         },
         "es" : {
@@ -45836,19 +45836,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vaihda pomppivan pallon ja ratarenkaan välillä napauttamalla – tai sano ”%1$@” / ”%2$@”."
+            "value" : "Vaihda pomppivan pallon ja ratarenkaan välillä napauttamalla, tai sano ”%1$@” / ”%2$@”."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Touche pour passer de la balle qui rebondit à l’anneau en orbite — ou dis « %1$@ » / « %2$@ »."
+            "value" : "Touche pour passer de la balle qui rebondit à l’anneau en orbite, ou dis « %1$@ » / « %2$@ »."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ketuk untuk beralih antara bola memantul dan cincin orbit — atau ucapkan “%1$@” / “%2$@”."
+            "value" : "Ketuk untuk beralih antara bola memantul dan cincin orbit, atau ucapkan “%1$@” / “%2$@”."
           }
         },
         "it" : {
@@ -45872,25 +45872,25 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trykk for å bytte mellom den sprettende ballen og baneringen – eller si «%1$@» / «%2$@»."
+            "value" : "Trykk for å bytte mellom den sprettende ballen og baneringen, eller si «%1$@» / «%2$@»."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tik om te wisselen tussen de stuiterende bal en de baanring — of zeg “%1$@” / “%2$@”."
+            "value" : "Tik om te wisselen tussen de stuiterende bal en de baanring, of zeg “%1$@” / “%2$@”."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dotknij, aby przełączać między skaczącą kulką a pierścieniem orbity — lub powiedz „%1$@” / „%2$@”."
+            "value" : "Dotknij, aby przełączać między skaczącą kulką a pierścieniem orbity, lub powiedz „%1$@” / „%2$@”."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toque para alternar entre a bola quicando e o anel de órbita — ou diga “%1$@” / “%2$@”."
+            "value" : "Toque para alternar entre a bola quicando e o anel de órbita, ou diga “%1$@” / “%2$@”."
           }
         },
         "ru" : {
@@ -45902,7 +45902,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tryck för att växla mellan den studsande bollen och omloppsringen – eller säg ”%1$@” / ”%2$@”."
+            "value" : "Tryck för att växla mellan den studsande bollen och omloppsringen, eller säg ”%1$@” / ”%2$@”."
           }
         },
         "th" : {
@@ -45920,7 +45920,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chạm để chuyển giữa quả bóng nảy và vòng quỹ đạo — hoặc nói “%1$@” / “%2$@”."
+            "value" : "Chạm để chuyển giữa quả bóng nảy và vòng quỹ đạo, hoặc nói “%1$@” / “%2$@”."
           }
         },
         "zh-Hans" : {
@@ -45932,7 +45932,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "點選即可在彈跳球與軌道圓環之間切換——或說「%1$@」／「%2$@」。"
+            "value" : "點選即可在彈跳球與軌道圓環之間切換，或說「%1$@」／「%2$@」。"
           }
         }
       }
@@ -46793,7 +46793,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Это ваш темп в виде классического термина. Нажмите, чтобы увидеть число BPM, и ещё раз — чтобы вернуться."
+            "value" : "Это ваш темп в виде классического термина. Нажмите, чтобы увидеть число BPM, и ещё раз, чтобы вернуться."
           }
         },
         "sv" : {
@@ -47133,7 +47133,7 @@
         }
       }
     },
-    "The mic is already listening — say “%@”, “%@”, or “%@”. Use iOS Voice Control? Open Voice Commands to switch." : {
+    "The mic is already listening. Say “%@”, “%@”, or “%@”. Use iOS Voice Control? Open Voice Commands to switch." : {
       "comment" : "A tip for users who are using a mic for the first time.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -47146,31 +47146,31 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon už poslouchá – řekněte „%1$@“, „%2$@“ nebo „%3$@“. Používáte Hlasové ovládání v iOS? Přepněte v Hlasových příkazech."
+            "value" : "Mikrofon už poslouchá. Řekněte „%1$@“, „%2$@“ nebo „%3$@“. Používáte Hlasové ovládání v iOS? Přepněte v Hlasových příkazech."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofonen lytter allerede – sig “%1$@”, “%2$@” eller “%3$@”. Bruger du Stemmekontrol i iOS? Åbn Stemmekommandoer for at skifte."
+            "value" : "Mikrofonen lytter allerede. Sig “%1$@”, “%2$@” eller “%3$@”. Bruger du Stemmekontrol i iOS? Åbn Stemmekommandoer for at skifte."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das Mikro hört schon zu – sag „%1$@“, „%2$@“ oder „%3$@“. Du nutzt die iOS-Sprachsteuerung? Öffne die Sprachbefehle, um umzustellen."
+            "value" : "Das Mikro hört schon zu. Sag „%1$@“, „%2$@“ oder „%3$@“. Du nutzt die iOS-Sprachsteuerung? Öffne die Sprachbefehle, um umzustellen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το μικρόφωνο ακούει ήδη — πείτε «%1$@», «%2$@» ή «%3$@». Χρησιμοποιείτε τον Φωνητικό έλεγχο του iOS; Ανοίξτε τις Φωνητικές εντολές για εναλλαγή."
+            "value" : "Το μικρόφωνο ακούει ήδη. Πείτε «%1$@», «%2$@» ή «%3$@». Χρησιμοποιείτε τον Φωνητικό έλεγχο του iOS; Ανοίξτε τις Φωνητικές εντολές για εναλλαγή."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The mic is already listening — say “%1$@”, “%2$@”, or “%3$@”. Use iOS Voice Control? Open Voice Commands to switch."
+            "value" : "The mic is already listening. Say “%1$@”, “%2$@”, or “%3$@”. Use iOS Voice Control? Open Voice Commands to switch."
           }
         },
         "es" : {
@@ -47182,19 +47182,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofoni kuuntelee jo – sano ”%1$@”, ”%2$@” tai ”%3$@”. Käytätkö iOS:n Ääniohjausta? Vaihda avaamalla Äänikomennot."
+            "value" : "Mikrofoni kuuntelee jo. Sano ”%1$@”, ”%2$@” tai ”%3$@”. Käytätkö iOS:n Ääniohjausta? Vaihda avaamalla Äänikomennot."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le micro écoute déjà — dis « %1$@ », « %2$@ » ou « %3$@ ». Tu utilises le Contrôle vocal d’iOS ? Ouvre Commandes vocales pour basculer."
+            "value" : "Le micro écoute déjà. Dis « %1$@ », « %2$@ » ou « %3$@ ». Tu utilises le Contrôle vocal d’iOS ? Ouvre Commandes vocales pour basculer."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon sudah mendengarkan — ucapkan “%1$@”, “%2$@”, atau “%3$@”. Memakai Kontrol Suara iOS? Buka Perintah Suara untuk beralih."
+            "value" : "Mikrofon sudah mendengarkan. Ucapkan “%1$@”, “%2$@”, atau “%3$@”. Memakai Kontrol Suara iOS? Buka Perintah Suara untuk beralih."
           }
         },
         "it" : {
@@ -47218,25 +47218,25 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofonen lytter allerede – si «%1$@», «%2$@» eller «%3$@». Bruker du Talekontroll i iOS? Åpne Stemmekommandoer for å bytte."
+            "value" : "Mikrofonen lytter allerede. Si «%1$@», «%2$@» eller «%3$@». Bruker du Talekontroll i iOS? Åpne Stemmekommandoer for å bytte."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De microfoon luistert al — zeg “%1$@”, “%2$@” of “%3$@”. Gebruik je Stembediening van iOS? Open Spraakcommando’s om te wisselen."
+            "value" : "De microfoon luistert al. Zeg “%1$@”, “%2$@” of “%3$@”. Gebruik je Stembediening van iOS? Open Spraakcommando’s om te wisselen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofon już słucha — powiedz „%1$@”, „%2$@” lub „%3$@”. Używasz Sterowania głosowego iOS? Otwórz Polecenia głosowe, aby przełączyć."
+            "value" : "Mikrofon już słucha. Powiedz „%1$@”, „%2$@” lub „%3$@”. Używasz Sterowania głosowego iOS? Otwórz Polecenia głosowe, aby przełączyć."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O microfone já está ouvindo — diga “%1$@”, “%2$@” ou “%3$@”. Usa o Controle por Voz do iOS? Abra Comandos de voz para trocar."
+            "value" : "O microfone já está ouvindo. Diga “%1$@”, “%2$@” ou “%3$@”. Usa o Controle por Voz do iOS? Abra Comandos de voz para trocar."
           }
         },
         "ru" : {
@@ -47248,7 +47248,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mikrofonen lyssnar redan – säg ”%1$@”, ”%2$@” eller ”%3$@”. Använder du röststyrning i iOS? Öppna Röstkommandon för att byta."
+            "value" : "Mikrofonen lyssnar redan. Säg ”%1$@”, ”%2$@” eller ”%3$@”. Använder du röststyrning i iOS? Öppna Röstkommandon för att byta."
           }
         },
         "th" : {
@@ -47266,7 +47266,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Micrô đang nghe — hãy nói “%1$@”, “%2$@” hoặc “%3$@”. Bạn dùng Khẩu lệnh của iOS? Mở Lệnh giọng nói để chuyển."
+            "value" : "Micrô đang nghe. Hãy nói “%1$@”, “%2$@” hoặc “%3$@”. Bạn dùng Khẩu lệnh của iOS? Mở Lệnh giọng nói để chuyển."
           }
         },
         "zh-Hans" : {
@@ -47278,7 +47278,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "麥克風已在聆聽——請說「%1$@」「%2$@」或「%3$@」。使用 iOS 語音控制嗎？請開啟「語音指令」進行切換。"
+            "value" : "麥克風已在聆聽。請說「%1$@」「%2$@」或「%3$@」。使用 iOS 語音控制嗎？請開啟「語音指令」進行切換。"
           }
         }
       }
@@ -47754,7 +47754,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das Jahresabo verlängert sich automatisch für %@/Jahr, sofern es nicht spätestens 24 Stunden vor der Verlängerung gekündigt wird – unter Einstellungen > Apple Account > Abonnements. Lebenslang wird nur einmal berechnet."
+            "value" : "Das Jahresabo verlängert sich automatisch für %@/Jahr, sofern es nicht spätestens 24 Stunden vor der Verlängerung gekündigt wird, und zwar unter Einstellungen > Apple Account > Abonnements. Lebenslang wird nur einmal berechnet."
           }
         },
         "el" : {
@@ -47838,7 +47838,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Годовая подписка продлевается автоматически по цене %@ в год, пока вы не отмените её не позднее чем за 24 часа до продления в «Настройки» > «Аккаунт Apple» > «Подписки». Покупка «навсегда» — единовременный платёж."
+            "value" : "Годовая подписка продлевается автоматически по цене %@ в год, пока вы не отмените её не позднее чем за 24 часа до продления в «Настройки» > «Аккаунт Apple» > «Подписки». Покупка «навсегда» оплачивается один раз."
           }
         },
         "sv" : {
@@ -61767,7 +61767,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Starte bei %lld BPM – so empfiehlt es deine letzte Übungseinheit."
+            "value" : "Starte bei %lld BPM. So empfiehlt es deine letzte Übungseinheit."
           }
         },
         "el" : {
@@ -61791,7 +61791,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aloita tempossa %lld BPM – sitä edellinen harjoituksesi suositteli."
+            "value" : "Aloita tempossa %lld BPM. Sitä edellinen harjoituksesi suositteli."
           }
         },
         "fr" : {
@@ -61839,7 +61839,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zacznij od %lld BPM – tak podpowiedziała ostatnia sesja."
+            "value" : "Zacznij od %lld BPM, tak podpowiedziała ostatnia sesja."
           }
         },
         "pt-BR" : {
@@ -61851,7 +61851,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Начните с %lld BPM — как подсказало прошлое занятие."
+            "value" : "Начните с %lld BPM, как подсказало прошлое занятие."
           }
         },
         "sv" : {

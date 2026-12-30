@@ -95,10 +95,10 @@ final class PitchDetectionTests: XCTestCase {
     }
 
     func testGarbageFrequencyNeverTraps() {
-        XCTAssertEqual(TunerEngine.noteInfo(0).0, "—")
-        XCTAssertEqual(TunerEngine.noteInfo(-5).0, "—")
-        XCTAssertEqual(TunerEngine.noteInfo(.nan).0, "—")
-        XCTAssertEqual(TunerEngine.noteInfo(.infinity).0, "—")
+        XCTAssertEqual(TunerEngine.noteInfo(0).0, "-")
+        XCTAssertEqual(TunerEngine.noteInfo(-5).0, "-")
+        XCTAssertEqual(TunerEngine.noteInfo(.nan).0, "-")
+        XCTAssertEqual(TunerEngine.noteInfo(.infinity).0, "-")
     }
 
     func testSignalPhraseNames() {

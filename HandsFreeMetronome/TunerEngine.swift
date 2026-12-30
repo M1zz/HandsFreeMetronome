@@ -8,7 +8,7 @@ import Accelerate
 final class TunerEngine: ObservableObject {
 
     @Published private(set) var active = false
-    @Published private(set) var noteName = "—"
+    @Published private(set) var noteName = "-"
     @Published private(set) var cents = 0.0
     @Published private(set) var frequency = 0.0
 
@@ -41,7 +41,7 @@ final class TunerEngine: ObservableObject {
 
     func start() {
         active = true
-        noteName = "—"; cents = 0; frequency = 0
+        noteName = "-"; cents = 0; frequency = 0
         analysisQueue.async { [weak self] in
             self?.window.removeAll(keepingCapacity: true)
             self?.smoothedFreq = 0
@@ -168,10 +168,10 @@ final class TunerEngine: ObservableObject {
     static func noteInfo(_ freq: Double, referenceA: Double = 440) -> (String, Double) {
         // log2 of a non-positive frequency is NaN/-inf, and Int(NaN) below would
         // trap. detectPitch already filters, but never trust the input here.
-        guard freq.isFinite, freq > 0, referenceA > 0 else { return ("—", 0) }
+        guard freq.isFinite, freq > 0, referenceA > 0 else { return ("-", 0) }
         let names = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"]
         let midi = 69 + 12 * log2(freq / referenceA)
-        guard midi.isFinite else { return ("—", 0) }
+        guard midi.isFinite else { return ("-", 0) }
         let nearest = midi.rounded()
         let cents = (midi - nearest) * 100
         let idx = ((Int(nearest) % 12) + 12) % 12

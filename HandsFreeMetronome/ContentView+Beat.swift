@@ -48,7 +48,7 @@ extension ContentView {
         // Hint sits at the bottom edge as an overlay so it never nudges the content.
         .overlay(alignment: .bottom) {
             Text("\(metronome.beatsPerMeasure)/4  ·  tap dots to set beats")
-                .font(.caption)
+                .font(.body)
                 // Small print needs 4.5:1 — system grey at this size falls just
                 // short (accessibility audit), so a darker ink of the label colour.
                 .foregroundStyle(Color(.label).opacity(0.7))

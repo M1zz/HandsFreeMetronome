@@ -153,7 +153,7 @@ extension View {
 /// subdivision card — the gesture leaves no visible trace, so point it out once.
 struct AccentGridTip: Tip {
     var title: Text { Text("Customize accents") }
-    var message: Text? { Text("Double-tap here to open the accent grid — set every click of the measure high, low, or silent, and save patterns as presets.") }
+    var message: Text? { Text("Double-tap here to open the accent grid. Set every click of the measure high, low, or silent, and save patterns as presets.") }
     var image: Image? { Image(systemName: "hand.tap") }
     var rules: [Rule] { #Rule(AppTips.$snoozed) { $0 == false } }
 }
@@ -169,7 +169,7 @@ struct TempoDisplayTip: Tip {
 /// Guided-tour stop: two beat visualizations to choose from.
 struct VizModeTip: Tip {
     var title: Text { Text("Two beat views") }
-    var message: Text? { Text("Tap to switch between the bouncing ball and the orbit ring — or say \u{201C}\(voiceWord(.bounce))\u{201D} / \u{201C}\(voiceWord(.orbit))\u{201D}.") }
+    var message: Text? { Text("Tap to switch between the bouncing ball and the orbit ring, or say \u{201C}\(voiceWord(.bounce))\u{201D} / \u{201C}\(voiceWord(.orbit))\u{201D}.") }
     var image: Image? { Image(systemName: "circle.circle") }
     var rules: [Rule] { #Rule(AppTips.$snoozed) { $0 == false } }
 }
@@ -177,7 +177,7 @@ struct VizModeTip: Tip {
 /// Guided-tour stop: the speed trainer, which is voice-first and easy to miss.
 struct PracticeTip: Tip {
     var title: Text { Text("Speed trainer") }
-    var message: Text? { Text("Say \u{201C}\(voiceWord(.practice))\u{201D} to raise the tempo automatically every few bars while you play — great for speed drills.") }
+    var message: Text? { Text("Say \u{201C}\(voiceWord(.practice))\u{201D} to raise the tempo automatically every few bars while you play, great for speed drills.") }
     var image: Image? { Image(systemName: "chart.line.uptrend.xyaxis") }
     var rules: [Rule] { #Rule(AppTips.$snoozed) { $0 == false } }
 }
@@ -193,7 +193,7 @@ struct TunerTip: Tip {
 /// One-time hint that the voice "help" command exists.
 struct HelpVoiceTip: Tip {
     var title: Text { Text("Forget a command?") }
-    var message: Text? { Text("Say \u{201C}\(voiceWord(.help))\u{201D} anytime — or tap here — to see every command you can say, then \u{201C}\(voiceWord(.close))\u{201D} to dismiss.") }
+    var message: Text? { Text("Say \u{201C}\(voiceWord(.help))\u{201D} anytime (or tap here) to see every command you can say, then \u{201C}\(voiceWord(.close))\u{201D} to dismiss.") }
     var image: Image? { Image(systemName: "questionmark.circle.fill") }
     var rules: [Rule] { #Rule(AppTips.$snoozed) { $0 == false } }
 }
@@ -212,7 +212,7 @@ enum AppTips {
 struct MicListeningTip: Tip {
     var title: Text { Text("Control it by voice") }
     var message: Text? {
-        Text("The mic is already listening — say \u{201C}\(voiceWord(.start))\u{201D}, \u{201C}\(voiceWord(.faster))\u{201D}, or \u{201C}\(voiceWord(.help))\u{201D}. Use iOS Voice Control? Open Voice Commands to switch.")
+        Text("The mic is already listening. Say \u{201C}\(voiceWord(.start))\u{201D}, \u{201C}\(voiceWord(.faster))\u{201D}, or \u{201C}\(voiceWord(.help))\u{201D}. Use iOS Voice Control? Open Voice Commands to switch.")
     }
     var image: Image? { Image(systemName: "mic.fill") }
     var rules: [Rule] {
@@ -303,7 +303,7 @@ struct TipRow: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(LeeoTipText.entry)
                         Text(LeeoTipText.entrySubtitle)
-                            .font(.footnote)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                         LeeoSupporterBadge(tipJar: tipJar)
                             .padding(.top, 4)
