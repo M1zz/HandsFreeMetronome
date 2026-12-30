@@ -373,6 +373,7 @@ struct GiftPage: View {
                 LeeoGiftRedeemView<HandsFreeMetronomeSpec>(gift: gift, onContactSupport: { showSupport = true })
             }
         }
+        .leeoDepth(showSupport)   // 피사계 심도: 문의 창이 앞, 선물 화면이 뒤.
         .navigationTitle(LeeoGiftText.sendEntry)
         .navigationBarTitleDisplayMode(.inline)
         .sheet(isPresented: $showSupport) {

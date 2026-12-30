@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 // MARK: - Content
 
@@ -90,6 +91,7 @@ struct WhatsNewView: View {
                             .foregroundStyle(.secondary)
                     }
                     .padding(.top, 28)
+                    .leeoStagger(0)   // 컷의 호흡: 제목이 먼저, 바뀐 것이 그다음.
 
                     VStack(alignment: .leading, spacing: 20) {
                         ForEach(WhatsNewContent.rows) { row in
@@ -112,6 +114,7 @@ struct WhatsNewView: View {
                         }
                     }
                     .padding(.horizontal, 24)
+                    .leeoStagger(1)
                 }
                 .padding(.bottom, 16)
             }

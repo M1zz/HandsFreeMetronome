@@ -26,6 +26,7 @@ struct PracticeReportView: View {
                     // Low enough that the first screen ends on a whole card, not a row cut by Save.
                     .frame(height: 180)
                     .padding(.vertical, 8)
+                    .leeoStagger(0)   // 컷의 호흡: 그래프 → 핵심 숫자 → 다음 연습.
             } header: {
                 Text(session.date.formatted(date: .abbreviated, time: .shortened)
                      + " · " + duration(session.seconds))
@@ -55,23 +56,25 @@ struct PracticeReportView: View {
                         }
                     }
                     .accessibilityElement(children: .combine)
+                    .leeoStagger(2)
                 }
             }
             Section {
-                row("Tempo", value: "\(report.startBPM) → \(report.endBPM) BPM")
+                row("Tempo", value: "\(report.startBPM) → \(report.endBPM) BPM").leeoStagger(1)
                 row("Top speed", value: "\(report.peakBPM) BPM",
-                    detail: String(localized: "Held for \(duration(report.peakSeconds))", locale: .app))
-                flow
+                    detail: String(localized: "Held for \(duration(report.peakSeconds))", locale: .app)).leeoStagger(1)
+                flow.leeoStagger(1)
             }
             Section {
                 row("Next time", value: String(localized: "Start at \(report.nextStart) BPM", locale: .app),
-                    detail: adviceText)
+                    detail: adviceText).leeoStagger(2)
                 Button {
                     onUseTempo(report.nextStart)
                 } label: {
                     Label("Set this tempo", systemImage: "metronome")
                 }
                 .tint(cue)
+                .leeoStagger(2)
             }
         }
         // Save stays in reach at the bottom, however long the report runs.

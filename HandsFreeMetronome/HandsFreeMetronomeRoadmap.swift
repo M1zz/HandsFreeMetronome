@@ -82,6 +82,7 @@ struct RoadmapScreen: View {
 
     var body: some View {
         LeeoRoadmapView<HandsFreeMetronomeSpec>(onSuggest: { showFeedback = true })
+            .leeoDepth(showFeedback)   // 피사계 심도: 제안 창이 앞, 목록이 뒤.
             .sheet(isPresented: $showFeedback) {
                 NavigationStack {
                     LeeoFeedbackView<HandsFreeMetronomeSpec>(initialType: .feature)
