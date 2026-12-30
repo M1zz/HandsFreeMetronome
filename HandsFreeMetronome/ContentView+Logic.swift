@@ -76,7 +76,7 @@ extension ContentView {
             return voice.lastHeard.isEmpty
                 ? String(localized: "Say \u{201C}\(voiceWord(.start))\u{201D}, \u{201C}\(voiceWord(.faster))\u{201D}, or \u{201C}\(voiceWord(.help))\u{201D}")
                 : String(localized: "Heard: \(voice.lastHeard)")
-        case .denied: return String(localized: "Mic/Speech blocked — enable in Settings")
+        case .denied: return String(localized: "Mic/Speech blocked. Enable in Settings")
         case .unavailable: return String(localized: "Speech recognition unavailable here")
         }
     }

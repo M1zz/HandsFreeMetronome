@@ -86,7 +86,7 @@ struct WhatsNewView: View {
                             .font(.title.weight(.bold))
                             .accessibilityAddTraits(.isHeader)
                         Text("Version \(WhatsNewContent.version)")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                     .padding(.top, 28)
@@ -102,7 +102,7 @@ struct WhatsNewView: View {
                                 VStack(alignment: .leading, spacing: 3) {
                                     Text(row.title).font(.headline)
                                     Text(row.detail)
-                                        .font(.subheadline)
+                                        .font(.body)
                                         .foregroundStyle(.secondary)
                                         .fixedSize(horizontal: false, vertical: true)
                                 }

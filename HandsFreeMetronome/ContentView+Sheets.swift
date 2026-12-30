@@ -19,8 +19,8 @@ extension ContentView {
                         usageRow("hand.tap", "Tap tempo", "Tap the big BPM number in rhythm to set the tempo.")
                         usageRow("slider.horizontal.3", "Tempo", "Drag the tempo slider, or tap the − / + buttons.")
                         usageRow("music.note", "Subdivision", "Tap 1/4, 1/8, Trip, or 1/16. Double-tap the card to open Accents and set every click of the measure high, low, or silent.")
-                        usageRow("circle.circle", "Switch view", "Tap the view icon (top-right of the beat card) — bounce → orbit → ring sweep.")
-                        usageRow("target", "Timing check", "In orbit view, tap the ring while playing — every click (including subdivisions) is a target. The moving dot leaves a ghost where your tap landed, and coloured counters tally Perfect / Good / Bad until you stop.")
+                        usageRow("circle.circle", "Switch view", "Tap the view icon (top-right of the beat card): bounce → orbit → ring sweep.")
+                        usageRow("target", "Timing check", "In orbit view, tap the ring while playing. Every click (including subdivisions) is a target. The moving dot leaves a ghost where your tap landed, and coloured counters tally Perfect / Good / Bad until you stop.")
                         usageRow("chart.line.uptrend.xyaxis", "Practice mode", "Open it from Beat view below, or say \u{201C}\(voiceWord(.practice))\u{201D}.")
                         usageRow("play.fill", "Play", "Tap Start / Stop at the bottom.")
                         usageRow("timer", "Practice timer", "Tap Practice timer above Start, or say \u{201C}\(voiceWord(.timer5))\u{201D}. It counts down while the click plays, then stops and chimes.")
@@ -56,7 +56,7 @@ extension ContentView {
                         } label: {
                             HStack {
                                 Label("Open practice mode", systemImage: "chart.line.uptrend.xyaxis")
-                                    .font(.subheadline.weight(.semibold))
+                                    .font(.body.weight(.semibold))
                                     .foregroundStyle(cue)
                                 if !pro.isPro { proLockBadge }
                             }
@@ -73,7 +73,7 @@ extension ContentView {
                         } label: {
                             HStack {
                                 Label("Open accent editor", systemImage: "waveform.path")
-                                    .font(.subheadline.weight(.semibold))
+                                    .font(.body.weight(.semibold))
                                     .foregroundStyle(cue)
                                 if !pro.isPro { proLockBadge }
                             }
@@ -90,7 +90,7 @@ extension ContentView {
                         } label: {
                             HStack {
                                 Label("Open tuner", systemImage: "tuningfork")
-                                    .font(.subheadline.weight(.semibold))
+                                    .font(.body.weight(.semibold))
                                     .foregroundStyle(cue)
                                 if !pro.isPro { proLockBadge }
                             }
@@ -134,9 +134,9 @@ extension ContentView {
                 Section {
                     Toggle(isOn: $usesVoiceControl) {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("I use iOS Voice Control").font(.subheadline.weight(.semibold))
+                            Text("I use iOS Voice Control").font(.body.weight(.semibold))
                             Text("Turns off this app\u{2019}s mic so the two don\u{2019}t clash. Control it by saying \u{201C}Tap Start\u{201D}, \u{201C}Tap Faster\u{201D}, \u{201C}Tap 3 beats\u{201D}.")
-                                .font(.footnote).foregroundStyle(.secondary)
+                                .font(.body).foregroundStyle(.secondary)
                         }
                     }
                     .tint(cue)
@@ -208,7 +208,7 @@ extension ContentView {
                         .font(.title2)
                         .foregroundStyle(Color.onMark)
                         .accessibilityHidden(true)
-                    Text("Pro unlocked — thank you!")
+                    Text("Pro unlocked. Thank you!")
                         .font(.headline)
                 }
                 .accessibilityElement(children: .combine)
@@ -237,7 +237,7 @@ extension ContentView {
                             .font(.headline)
                             .foregroundStyle(.primary)
                         Text("Practice mode · accent editor & presets · tuner")
-                            .font(.footnote).foregroundStyle(.secondary)
+                            .font(.body).foregroundStyle(.secondary)
                     }
                 }
             }
@@ -266,7 +266,7 @@ extension ContentView {
         .accessibilityInputLabels(["Restore", "Restore purchases"])
         if let error = pro.lastError, !pro.isRestoring {
             Text(error)
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }
@@ -290,11 +290,11 @@ extension ContentView {
         Section {
             Toggle(isOn: $noteSignal.enabled) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Start / stop with my instrument").font(.subheadline.weight(.semibold))
+                    Text("Start / stop with my instrument").font(.body.weight(.semibold))
                     Text(noteSignal.pattern.isEmpty
                          ? "Record a short phrase first."
                          : "Signal: \(NoteSignalDetector.phrase(noteSignal.pattern))")
-                        .font(.footnote).foregroundStyle(.secondary)
+                        .font(.body).foregroundStyle(.secondary)
                 }
             }
             .tint(cue)
@@ -302,14 +302,14 @@ extension ContentView {
             if noteSignal.mode == .recording {
                 VStack(alignment: .leading, spacing: 6) {
                     Label("Listening… hold each note", systemImage: "waveform")
-                        .font(.subheadline.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(cue)
                     Text(noteSignal.recorded.isEmpty
                          ? String(localized: "Play 2–5 notes, about half a second each.")
                          : NoteSignalDetector.phrase(noteSignal.recorded))
                         // Only the note names are monospaced: the hint is prose, and a
                         // monospaced face has no Arabic letters (they fall apart).
-                        .font(noteSignal.recorded.isEmpty ? .footnote : .footnote.monospaced())
+                        .font(noteSignal.recorded.isEmpty ? .body : .body.monospaced())
                         .foregroundStyle(.secondary)
                     HStack {
                         Button("Cancel", role: .cancel) { noteSignal.cancelRecording() }
@@ -328,7 +328,7 @@ extension ContentView {
                 } label: {
                     Label(noteSignal.pattern.isEmpty ? "Record signal" : "Record again",
                           systemImage: "record.circle")
-                        .font(.subheadline.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(cue)
                 }
                 .disabled(usesVoiceControl)
@@ -338,7 +338,7 @@ extension ContentView {
             Text("Instrument signal")
         } footer: {
             Text(usesVoiceControl
-                 ? "Needs this app\u{2019}s mic — turn off \u{201C}I use iOS Voice Control\u{201D} to use it."
+                 ? "Needs this app\u{2019}s mic. Turn off \u{201C}I use iOS Voice Control\u{201D} to use it."
                  : "Play your phrase to start or stop the click, even mid-song. Hold each note about half a second so quick notes in your playing don\u{2019}t set it off. Works while Listen is on.")
         }
     }
@@ -360,8 +360,8 @@ extension ContentView {
                 .foregroundStyle(cue)
                 .frame(width: 22)
             VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.subheadline.weight(.semibold))
-                Text(detail).font(.footnote).foregroundStyle(.secondary)
+                Text(title).font(.body.weight(.semibold))
+                Text(detail).font(.body).foregroundStyle(.secondary)
             }
         }
         .accessibilityElement(children: .combine)
@@ -384,7 +384,7 @@ extension ContentView {
                     Stepper("Every \(metronome.trainerBars) bars", value: $metronome.trainerBars, in: 1...16)
                     Stepper("Up to \(metronome.trainerTarget) BPM", value: $metronome.trainerTarget, in: 40...260, step: 5)
                 } footer: {
-                    Text("Raises the tempo automatically every few bars while you play — for gradually pushing a passage faster. Stops at the target. Say \u{201C}\(voiceWord(.practice))\u{201D} anytime to open this.")
+                    Text("Raises the tempo automatically every few bars while you play, for gradually pushing a passage faster. Stops at the target. Say \u{201C}\(voiceWord(.practice))\u{201D} anytime to open this.")
                 }
             }
             .navigationTitle("Practice")
@@ -572,7 +572,7 @@ extension ContentView {
                 referenceControl
                 Spacer()
                 Text("Say \u{201C}\(voiceWord(.close))\u{201D} to exit")
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)

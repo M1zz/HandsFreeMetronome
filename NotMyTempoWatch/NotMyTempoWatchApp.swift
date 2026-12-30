@@ -88,7 +88,7 @@ struct WristMetronomeView: View {
             // 손목 진동이 따라올 수 있는 끝에 닿으면 정직하게 말한다.
             (metronome.bpm >= WristTempo.range.upperBound
                 ? Text("Wrist taps go up to \(WristTempo.range.upperBound) BPM") : Text("BPM"))
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
                 .lineLimit(2)

@@ -194,7 +194,7 @@ extension ContentView {
             if voice.isListening {
                 VoiceWaveform(level: voice.level, color: cue).frame(width: 40, height: 16)
                 Text(lastCommandText.isEmpty ? String(localized: "Listening…") : lastCommandText)
-                    .font(.subheadline.weight(lastCommandText.isEmpty ? .regular : .semibold))
+                    .font(.body.weight(lastCommandText.isEmpty ? .regular : .semibold))
                     .foregroundStyle(lastCommandText.isEmpty ? Color(.label).opacity(0.7) : cue)
             } else if blocked {
                 Image(systemName: "mic.slash.fill")
@@ -202,7 +202,7 @@ extension ContentView {
                     .foregroundStyle(.secondary)
                     .accessibilityHidden(true)
                 Text(micMessage)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.primary)
             }
             Spacer(minLength: 0)

@@ -54,12 +54,12 @@ struct TempoComplicationView: View {
             default:
                 HStack(spacing: 8) {
                     VStack(alignment: .leading, spacing: 0) {
-                        Text("Not My Tempo").font(.caption2).foregroundStyle(.secondary).lineLimit(1)
+                        // 본문 크기로는 두 줄이 한도라, 누르면 시작한다는 안내 줄은 뺐다(오른쪽 재생 그림이 말한다).
+                        Text("Not My Tempo").font(.body).foregroundStyle(.secondary).lineLimit(1)
                         Text("\(entry.bpm) BPM")
                             .font(.system(.title2, design: .rounded).weight(.bold))
                             .monospacedDigit()
                             .widgetAccentable()
-                        Text("Tap to start on your wrist").font(.caption2).lineLimit(1).minimumScaleFactor(0.8)
                     }
                     Spacer(minLength: 0)
                     Image(systemName: "play.fill").font(.title3).widgetAccentable()
