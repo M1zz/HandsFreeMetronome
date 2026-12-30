@@ -1,5 +1,6 @@
 import SwiftUI
 import Charts
+import LeeoKit
 
 /// How a timed run went: the tempo over time, the top speed, where the climb got
 /// stuck, and where to start next time — with Save, for the runs worth keeping.
@@ -82,7 +83,11 @@ struct PracticeReportView: View {
         return Button {
             log.save(session)
         } label: {
-            Label(saved ? "Saved" : "Save", systemImage: saved ? "checkmark" : "square.and.arrow.down")
+            Label {
+                saved ? Text("Saved") : Text("Save")
+            } icon: {
+                LeeoPhaseIcon(saved ? .done : .idle, idle: "square.and.arrow.down")
+            }
                 .font(.headline)
                 .foregroundStyle(saved ? Color.secondary : Color.onCue)
                 .frame(maxWidth: .infinity, minHeight: 52)

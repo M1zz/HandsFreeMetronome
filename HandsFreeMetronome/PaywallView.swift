@@ -42,6 +42,7 @@ struct PaywallView: View {
                 EmptyView()
             } plans: {
                 options
+                    .animation(.easeOut(duration: 0.3), value: store.products.isEmpty)
             } button: {
                 purchaseBar
             } details: {
@@ -198,6 +199,7 @@ struct PaywallView: View {
                 optionRow(.lifetime, lifetime)
                 if chosenTerm == .lifetime { LeeoLifetimePriceNotice() }
             }
+            .transition(.leeoBlur)
         }
     }
 
@@ -276,6 +278,8 @@ struct PaywallView: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
         }
+        // 결제 · 복원이 안 됐다는 글이 뜰 때 단추 줄을 살짝 흔든다.
+        .leeoShake(trigger: store.lastError, when: store.lastError != nil)
     }
 
     private var buyButton: some View {
@@ -325,10 +329,14 @@ struct PaywallView: View {
     private var plansStatus: some View {
         VStack(alignment: .leading, spacing: 10) {
             if store.lastError == nil {
-                HStack(spacing: 10) {
-                    ProgressView()
-                    Text("Loading prices…").foregroundStyle(.secondary)
+                // 곧 올 두 줄의 뼈대. 읽어 주는 말은 그대로다.
+                VStack(spacing: 10) {
+                    optionRow(.yearly, nil)
+                    optionRow(.lifetime, nil)
                 }
+                .leeoSkeleton(true)
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("Loading prices…")
             } else {
                 Text("Couldn\u{2019}t load prices from the App Store.")
                     .foregroundStyle(.secondary)

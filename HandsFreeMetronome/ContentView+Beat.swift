@@ -335,7 +335,7 @@ extension ContentView {
     func statBubble(_ count: Int, color: Color, symbol: String) -> some View {
         Text("\(count)")
             .font(.system(.headline, design: .rounded).weight(.bold))
-            .monospacedDigit()
+            .leeoRolling(count)
             .minimumScaleFactor(0.5)   // three-digit counts shrink to stay inside
             .foregroundStyle(ink(on: color))
             .frame(width: 34, height: 34)
