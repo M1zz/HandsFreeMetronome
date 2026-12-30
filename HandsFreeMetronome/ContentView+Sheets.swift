@@ -682,6 +682,8 @@ extension ContentView {
     func commandRow(_ phrase: String, _ effect: LocalizedStringKey) -> some View {
         HStack {
             Text(phrase).fontWeight(.medium)
+                // 옆으로 돌리기: 명령 언어를 바꾸면 새 말이 그 언어가 있는 쪽에서 들어온다.
+                .leeoPan(voiceLanguage == VoiceLanguage.english.rawValue ? 0 : 1)
             Spacer()
             Text(effect).foregroundStyle(.secondary)
         }

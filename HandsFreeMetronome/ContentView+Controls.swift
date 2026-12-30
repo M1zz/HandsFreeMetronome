@@ -175,6 +175,8 @@ extension ContentView {
                 .padding(20)
                 .animation(.easeInOut(duration: 0.15), value: metronome.accentLevels)
             }
+            // 피사계 심도: 이름 입력창이 뜬 동안 패턴이 뒤로 물러난다.
+            .leeoDepth(showSavePreset)
             .navigationTitle("Accents")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
