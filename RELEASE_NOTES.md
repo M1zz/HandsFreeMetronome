@@ -1,5 +1,137 @@
 # Release Notes — Not My Tempo
 
+## 2026.53.2
+
+### 앱스토어 (한국어)
+
+작던 글자를 키워 더 읽기 편해졌어요
+알림을 눌러도 앱이 꺼지지 않아요
+
+### App Store (Arabic)
+
+أصبحت النصوص الصغيرة أكبر وأوضح
+لم يعد التطبيق يُغلق عند فتح إشعار
+
+### App Store (en)
+
+Small text is now larger, easier to read
+Tapping a notification no longer crashes
+
+### App Store (en-GB)
+
+Small text is now larger, easier to read
+Tapping a notification no longer crashes
+
+### App Store (zh-Hans)
+
+放大了小号文字，阅读更轻松
+修复了点按通知后闪退的问题
+
+### App Store (zh-Hant)
+
+放大了較小的文字，閱讀更輕鬆
+修正點按通知後閃退的問題
+
+### App Store (ja)
+
+小さかった文字を大きく読みやすくしました
+通知をタップすると落ちる問題を直しました
+
+### App Store (Russian)
+
+Мелкий текст стал крупнее
+Уведомления больше не вызывают сбой
+
+### App Store (Spanish)
+
+El texto pequeño ahora es más grande
+Tocar un aviso ya no cierra la app
+
+### App Store (es-MX)
+
+El texto pequeño ahora es más grande
+Tocar un aviso ya no cierra la app
+
+### App Store (German)
+
+Kleine Texte sind jetzt größer
+Tippen auf Mitteilungen ohne Absturz
+
+### App Store (French)
+
+Les petits textes sont plus grands
+Plus de plantage en ouvrant une alerte
+
+### App Store (Italian)
+
+I testi piccoli ora sono più grandi
+Le notifiche non chiudono più l’app
+
+### App Store (pt-BR)
+
+Os textos pequenos agora estão maiores
+Notificações não fecham mais o app
+
+### App Store (Thai)
+
+ขยายตัวหนังสือเล็กให้อ่านง่ายขึ้น
+แตะการแจ้งเตือนแล้วแอปไม่ปิดเองอีก
+
+### App Store (Vietnamese)
+
+Chữ nhỏ nay to và dễ đọc hơn
+Chạm thông báo không còn làm thoát app
+
+### App Store (Czech)
+
+Malé texty jsou teď větší
+Klepnutí na oznámení už aplikaci neshodí
+
+### App Store (Danish)
+
+Små tekster er nu større
+Notifikationer lukker ikke længere appen
+
+### App Store (Greek)
+
+Τα μικρά γράμματα έγιναν μεγαλύτερα
+Οι ειδοποιήσεις δεν κλείνουν πια το app
+
+### App Store (Finnish)
+
+Pienet tekstit ovat nyt suurempia
+Ilmoituksen napautus ei enää kaada appia
+
+### App Store (Indonesian)
+
+Teks kecil kini lebih besar
+Mengetuk notifikasi tak lagi menutup app
+
+### App Store (Norwegian Bokmål)
+
+Små tekster er nå større
+Trykk på varsel lukker ikke appen
+
+### App Store (Dutch)
+
+Kleine teksten zijn nu groter
+Een melding sluit de app niet meer af
+
+### App Store (Polish)
+
+Małe teksty są teraz większe
+Powiadomienia nie zamykają już aplikacji
+
+### App Store (Swedish)
+
+Små texter är nu större
+Notiser kraschar inte längre appen
+
+### App Store (Turkish)
+
+Küçük yazılar artık daha büyük
+Bildirimler uygulamayı artık kapatmıyor
+
 ## 2026.53.1
 
 ### App Store (en)
